@@ -1,0 +1,287 @@
+{% extends 'base.html' %}
+
+{% block title %}Customer Support — Daily Brew{% endblock %}
+{% block page_title %}Customer Support{% endblock %}
+{% block page_subtitle %}Manage support tickets, monitor multiple-ticket alerts, and draft customer replies{% endblock %}
+
+{% block content %}
+<section class="stats-grid" aria-label="Live support metrics">
+    <article class="card stat-card">
+        <div class="stat-body">
+            <span class="stat-label">Open Tickets</span>
+            <strong class="stat-value stat-value-warn" id="support-open-tickets">{{ ticket_counts.open }}</strong>
+            <span class="stat-sub">Awaiting response</span>
+        </div>
+        <span class="stat-icon stat-icon-warn" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="12" y1="8" x2="12" y2="12"/>
+                <line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+        </span>
+    </article>
+
+    <article class="card stat-card">
+        <div class="stat-body">
+            <span class="stat-label">Pending Tickets</span>
+            <strong class="stat-value" id="support-pending-tickets">{{ ticket_counts.pending }}</strong>
+            <span class="stat-sub">In progress</span>
+        </div>
+        <span class="stat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+            </svg>
+        </span>
+    </article>
+
+    <article class="card stat-card">
+        <div class="stat-body">
+            <span class="stat-label">Resolved Tickets</span>
+            <strong class="stat-value" id="support-resolved-tickets">{{ ticket_counts.resolved }}</strong>
+            <span class="stat-sub">Resolved &amp; closed</span>
+        </div>
+        <span class="stat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+        </span>
+    </article>
+
+    <article class="card stat-card">
+        <div class="stat-body">
+            <span class="stat-label">Multiple Open Ticket Alerts</span>
+            <strong class="stat-value" id="support-multi-tickets">{{ dashboard.customers_multiple_open_tickets_count }}</strong>
+            <span class="stat-sub">Customers w/ &gt;1 open</span>
+        </div>
+        <span class="stat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+        </span>
+    </article>
+</section>
+
+<section class="card" aria-label="Ticket filters">
+    <form method="get" action="{% url 'customer_support' %}" class="search-form">
+        <div class="card-header mb-sm">
+            <div>
+                <h2 class="card-title">Support Tickets &amp; Complaints</h2>
+                <p class="muted-note">Filter by status (Open, Pending, Resolved) or search by customer phone, Ticket ID, Order ID, or subject</p>
+            </div>
+        </div>
+        <div class="search-row">
+            <div class="search-input-wrap">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+                <input
+                    id="support-search-input"
+                    type="text"
+                    name="q"
+                    value="{{ query }}"
+                    placeholder="Filter by phone (e.g. 9384602384), Ticket ID (TKT-2001), or Order ID"
+                >
+            </div>
+            <select id="support-status-filter" name="status" aria-label="Ticket status filter">
+                <option value="all" {% if status_filter == 'all' %}selected{% endif %}>All Statuses</option>
+                <option value="open" {% if status_filter == 'open' %}selected{% endif %}>Open</option>
+                <option value="pending" {% if status_filter == 'pending' %}selected{% endif %}>Pending</option>
+                <option value="resolved" {% if status_filter == 'resolved' %}selected{% endif %}>Resolved</option>
+            </select>
+            <button type="submit" class="btn btn-accent">Filter</button>
+            <a href="{% url 'customer_support' %}" class="btn btn-secondary">Clear</a>
+        </div>
+    </form>
+
+    {% if ticket_error %}
+        <div class="alert alert-error mt-sm" role="alert">{{ ticket_error }}</div>
+    {% endif %}
+
+    <details class="mt-md">
+        <summary class="chip">+ Create New Support Ticket</summary>
+        <form method="post" action="{% url 'create_ticket' %}" class="mt-sm">
+            {% csrf_token %}
+            <div class="module-grid">
+                <div class="form-group">
+                    <label for="new-ticket-phone">Customer Phone *</label>
+                    <input id="new-ticket-phone" type="text" name="customer_phone" placeholder="e.g. 9876543210" required>
+                </div>
+                <div class="form-group">
+                    <label for="new-ticket-order">Order ID (Optional)</label>
+                    <input id="new-ticket-order" type="text" name="order_id" placeholder="e.g. ORD-1001">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="new-ticket-subject">Subject *</label>
+                <input id="new-ticket-subject" type="text" name="subject" placeholder="Brief summary of customer complaint" required>
+            </div>
+            <div class="form-group">
+                <label for="new-ticket-desc">Description</label>
+                <textarea id="new-ticket-desc" name="description" rows="2" placeholder="Optional details..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent btn-sm">Create Support Ticket</button>
+        </form>
+    </details>
+</section>
+
+<section class="module-grid">
+    <article class="card" aria-label="Customer complaints list">
+        <div class="card-header mb-sm">
+            <div>
+                <h2 class="card-title">Ticket Queue</h2>
+                <p class="muted-note">Update status between Open, Pending, and Resolved or draft a reply for the linked order</p>
+            </div>
+            <span class="badge">{{ tickets|length }} shown</span>
+        </div>
+
+        {% if tickets %}
+            <div class="ticket-cards">
+                {% for ticket in tickets %}
+                    <article class="ticket-card {% if ticket.customer_phone in multi_open_phones %}ticket-card-flagged{% endif %}" data-ticket-card="{{ ticket.ticket_id }}">
+                        <div class="ticket-top">
+                            <strong>{{ ticket.ticket_id }}</strong>
+                            {% if ticket.status == 'open' %}
+                                <span class="badge badge-ticket-open" data-ticket-badge="{{ ticket.ticket_id }}">Open</span>
+                            {% elif ticket.status == 'in_progress' %}
+                                <span class="badge badge-ticket-in_progress" data-ticket-badge="{{ ticket.ticket_id }}">Pending</span>
+                            {% else %}
+                                <span class="badge badge-ticket-resolved" data-ticket-badge="{{ ticket.ticket_id }}">Resolved</span>
+                            {% endif %}
+                            {% if ticket.customer_phone in multi_open_phones %}
+                                <span class="badge badge-danger">Multiple Open Tickets</span>
+                            {% endif %}
+                            <span class="cell-sub">{{ ticket.created_at|date:"Y-m-d H:i" }}</span>
+                        </div>
+
+                        <p class="ticket-subject"><strong>{{ ticket.subject }}</strong></p>
+                        {% if ticket.description %}
+                            <p class="cell-sub">{{ ticket.description }}</p>
+                        {% endif %}
+
+                        <div class="ticket-links mt-xs">
+                            <a href="{% url 'customer_support' %}?q={{ ticket.customer_phone }}" class="chip">Phone: {{ ticket.customer_phone }}</a>
+                            {% if ticket.order %}
+                                <a href="{% url 'order_tracking:index' %}?q={{ ticket.order.order_id }}&amp;type=order_id" class="chip">
+                                    View Order {{ ticket.order.order_id }} ({{ ticket.order.status|upper }})
+                                </a>
+                                <button
+                                    type="button"
+                                    class="chip support-draft-btn"
+                                    data-order-id="{{ ticket.order.order_id }}"
+                                    data-reply-api="{% url 'order_tracking:suggest_reply_api' %}"
+                                >
+                                    Draft Reply
+                                </button>
+                            {% endif %}
+                        </div>
+
+                        <form
+                            method="post"
+                            action="{% url 'update_ticket_status' ticket.ticket_id %}"
+                            class="ticket-status-form mt-sm"
+                            data-ticket-id="{{ ticket.ticket_id }}"
+                        >
+                            {% csrf_token %}
+                            <label for="status-{{ ticket.ticket_id }}" class="muted-note">Status:</label>
+                            <select id="status-{{ ticket.ticket_id }}" name="status" class="ticket-status-select">
+                                <option value="open" {% if ticket.status == 'open' %}selected{% endif %}>Open</option>
+                                <option value="pending" {% if ticket.status == 'in_progress' %}selected{% endif %}>Pending</option>
+                                <option value="resolved" {% if ticket.status == 'resolved' or ticket.status == 'closed' %}selected{% endif %}>Resolved</option>
+                            </select>
+                            <button type="submit" class="btn btn-secondary btn-sm">Update</button>
+                        </form>
+                    </article>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="empty-state">No support tickets matched your filter.</div>
+        {% endif %}
+    </article>
+
+    <div class="stack-col">
+        <article class="card" aria-label="Multiple open ticket alerts">
+            <div class="card-header mb-sm">
+                <div>
+                    <h2 class="card-title">Multiple Open Ticket Alerts</h2>
+                    <p class="muted-note">Customers with more than one open support ticket</p>
+                </div>
+                <span class="badge badge-danger">{{ dashboard.customers_multiple_open_tickets_count }}</span>
+            </div>
+
+            {% if multi_open_customers %}
+                <div class="alert alert-warning mb-sm" role="status">
+                    <div>
+                        <strong>Multiple Open Tickets Warning:</strong>
+                        {{ dashboard.customers_multiple_open_tickets_count }} customer(s) currently have &gt;1 open ticket. Click a customer below to filter their tickets.
+                    </div>
+                </div>
+                <ul class="alert-list">
+                    {% for item in multi_open_customers %}
+                        <li class="multi-ticket-row">
+                            <a href="{% url 'customer_support' %}?q={{ item.customer_phone }}">{{ item.customer_phone }}</a>
+                            <span class="badge badge-ticket-open">{{ item.open_ticket_count }} open tickets</span>
+                        </li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <div class="empty-state">No customers currently have multiple open tickets.</div>
+            {% endif %}
+        </article>
+
+        <article class="card" id="customer-responses-section" aria-label="Editable suggested customer replies">
+            <div class="card-header mb-xs">
+                <div>
+                    <h2 class="card-title">Suggested Customer Reply</h2>
+                    <p class="muted-note">Editable draft generated from order status, courier, and AWB</p>
+                </div>
+                <span class="badge" id="reply-order-label">
+                    {% if selected_order %}
+                        {{ selected_order.order_id }} ({{ selected_order.status|upper }})
+                    {% else %}
+                        Select an order
+                    {% endif %}
+                </span>
+            </div>
+
+            <div class="mb-sm">
+                <label for="support-order-picker" class="muted-note">Load draft for order:</label>
+                <div class="search-row mt-xs">
+                    <select id="support-order-picker" data-reply-api="{% url 'order_tracking:suggest_reply_api' %}">
+                        <option value="">Choose an order...</option>
+                        {% for ord in recent_orders %}
+                            <option value="{{ ord.order_id }}" {% if selected_order and selected_order.order_id == ord.order_id %}selected{% endif %}>
+                                {{ ord.order_id }} — {{ ord.customer_name }} ({{ ord.status|upper }})
+                            </option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <div class="reply-panel" id="suggested-reply-panel">
+                <label for="suggested-reply-textarea" class="sr-only">Editable suggested reply</label>
+                <textarea
+                    id="suggested-reply-textarea"
+                    class="suggested-reply-textarea"
+                    rows="5"
+                    placeholder="Click Draft Reply on a ticket or choose an order above to load an editable customer reply..."
+                >{% if initial_reply %}{{ initial_reply.draft_message }}{% endif %}</textarea>
+                <div class="reply-actions">
+                    <small class="muted-note" id="reply-disclaimer">
+                        Suggested reply draft only — review or edit before copying. No message has been sent.
+                    </small>
+                    <div class="btn-group">
+                        <button type="button" class="btn btn-secondary btn-sm" id="reset-reply-draft-btn">Reset Draft</button>
+                        <button type="button" class="btn btn-accent btn-sm" id="copy-selected-reply-btn">Copy Response</button>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,124 @@
+{% extends 'base.html' %}
+
+{% block title %}Analytics — Daily Brew{% endblock %}
+{% block page_title %}Analytics &amp; Evaluation{% endblock %}
+{% block page_subtitle %}Live SQLite sales metrics and Part B Brew Buddy evaluation benchmarks{% endblock %}
+
+{% block content %}
+<section class="module-grid">
+    <article class="card">
+        <div class="card-header mb-sm">
+            <div>
+                <h2 class="card-title">Revenue Breakdown by Status</h2>
+                <p class="muted-note">Calculated directly from SQLite orders</p>
+            </div>
+            <span class="badge">Rs. {{ charts.total_revenue|floatformat:2 }}</span>
+        </div>
+        {% if charts.revenue_bars %}
+            <div class="bar-chart-list">
+                {% for bar in charts.revenue_bars %}
+                    <div class="bar-row">
+                        <div class="bar-meta">
+                            <span><strong>{{ bar.label }}</strong> ({{ bar.count }})</span>
+                            <span>Rs. {{ bar.revenue|floatformat:2 }}</span>
+                        </div>
+                        <div class="bar-track">
+                            <div
+                                class="bar-fill {% if bar.status == 'shipped' %}bar-fill-secondary{% elif bar.status == 'packed' %}bar-fill-gold{% elif bar.status == 'returned' %}bar-fill-coral{% endif %}"
+                                style="width: {{ bar.pct }}%;"
+                            ></div>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="empty-state">No order data available.</div>
+        {% endif %}
+    </article>
+
+    <article class="card">
+        <div class="card-header mb-sm">
+            <div>
+                <h2 class="card-title">Recent Daily Order Volume</h2>
+                <p class="muted-note">Last 7 active order dates in SQLite</p>
+            </div>
+            <span class="badge">{{ dashboard.total_orders }} Total Orders</span>
+        </div>
+        {% if charts.daily_bars %}
+            <div class="daily-columns">
+                {% for day in charts.daily_bars %}
+                    <div class="daily-col" title="{{ day.date }}: Rs. {{ day.revenue|floatformat:2 }}">
+                        <span class="daily-col-val">{{ day.count }}</span>
+                        <div class="daily-col-track">
+                            <div class="daily-col-fill" style="height: {{ day.pct }}%;"></div>
+                        </div>
+                        <span class="daily-col-label">{{ day.date }}</span>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="empty-state">No daily order history found.</div>
+        {% endif %}
+    </article>
+</section>
+
+<section class="card">
+    <div class="card-header mb-sm">
+        <div>
+            <h2 class="card-title">Part B AI Evaluation Summary</h2>
+            <p class="muted-note">Measured from <code>eval/evaluation_summary.json</code></p>
+        </div>
+        {% if eval_summary %}
+            <span class="badge badge-api">{{ eval_summary.model }}</span>
+        {% endif %}
+    </div>
+
+    {% if eval_summary %}
+        <div class="table-responsive">
+            <table class="orders-table">
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Baseline (<code>baseline.py</code>)</th>
+                        <th>Improved (<code>improved.py</code>)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Execution Breakdown</strong></td>
+                        <td>{{ eval_summary.baseline.api_calls }} API / {{ eval_summary.baseline.error_calls }} Errors</td>
+                        <td>{{ eval_summary.improved.api_calls }} API / {{ eval_summary.improved.guardrail_calls }} Guardrail / {{ eval_summary.improved.error_calls }} Errors</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Average Input Tokens</strong></td>
+                        <td>{{ eval_summary.baseline.avg_input_tokens|default:"Unavailable" }}</td>
+                        <td>{{ eval_summary.improved.avg_input_tokens|default:"Unavailable" }}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Average Output Tokens</strong></td>
+                        <td>{{ eval_summary.baseline.avg_output_tokens|default:"Unavailable" }}</td>
+                        <td>{{ eval_summary.improved.avg_output_tokens|default:"Unavailable" }}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Est. Cost / 1,000 Questions</strong></td>
+                        <td>{% if eval_summary.baseline.estimated_cost_per_1000_questions_usd is not None %}${{ eval_summary.baseline.estimated_cost_per_1000_questions_usd }}{% else %}Unavailable{% endif %}</td>
+                        <td>{% if eval_summary.improved.estimated_cost_per_1000_questions_usd is not None %}${{ eval_summary.improved.estimated_cost_per_1000_questions_usd }}{% else %}Unavailable{% endif %}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Average API Latency (ms)</strong></td>
+                        <td>{{ eval_summary.baseline.avg_latency_ms|default:"Unavailable" }}</td>
+                        <td>{{ eval_summary.improved.avg_latency_ms|default:"Unavailable" }}</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Good Answers</strong></td>
+                        <td>{{ eval_summary.baseline.good_answers|default:"Pending review" }}</td>
+                        <td>{{ eval_summary.improved.good_answers|default:"Pending review" }}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <div class="empty-state">Run <code>python eval/run_eval.py</code> to generate evaluation metrics.</div>
+    {% endif %}
+</section>
+{% endblock %}

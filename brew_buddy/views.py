@@ -6,14 +6,15 @@ from django.views.decorators.http import require_POST
 
 from .baseline import ask_baseline
 from .improved import ask_improved
+from .kb_loader import load_kb_entries
 from .llm_service import is_api_configured
 
 
-def _run_chat(question: str, approach: str = 'improved') -> dict:
+def _run_chat(question: str, approach: str = 'improved', previous_question: str | None = None) -> dict:
     """Dispatch chatbot query to improved or baseline pipeline."""
     if approach == 'baseline':
         return ask_baseline(question)
-    return ask_improved(question)
+    return ask_improved(question, previous_question=previous_question)
 
 
 def index(request):
@@ -29,6 +30,11 @@ def index(request):
             approach = 'improved'
         result = _run_chat(question, approach=approach)
 
+    try:
+        kb_count = len(load_kb_entries())
+    except (FileNotFoundError, ValueError):
+        kb_count = 0
+
     return render(
         request,
         'brew_buddy/index.html',
@@ -37,6 +43,7 @@ def index(request):
             'approach': approach,
             'result': result,
             'api_configured': is_api_configured(),
+            'kb_count': kb_count,
         },
     )
 
@@ -51,14 +58,16 @@ def ask_api(request):
             return JsonResponse({'error': 'Invalid JSON payload.'}, status=400)
         question = str(payload.get('question', '')).strip()
         approach = str(payload.get('approach', 'improved')).strip() or 'improved'
+        previous_question = str(payload.get('previous_question', '')).strip() or None
     else:
         question = request.POST.get('question', '').strip()
         approach = request.POST.get('approach', 'improved').strip() or 'improved'
+        previous_question = request.POST.get('previous_question', '').strip() or None
 
     if approach not in ('improved', 'baseline'):
         approach = 'improved'
 
-    result = _run_chat(question, approach=approach)
+    result = _run_chat(question, approach=approach, previous_question=previous_question)
     serialized = {
         'question': result['question'],
         'answer': result['answer'],

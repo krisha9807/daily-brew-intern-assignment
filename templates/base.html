@@ -4,31 +4,185 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Daily Brew{% endblock %}</title>
-    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <title>{% block title %}Daily Brew — Support &amp; Operations{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E5D3B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M17 8h1a4 4 0 1 1 0 8h-1'/%3E%3Cpath d='M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}?v=14">
 </head>
 <body>
-    <header class="site-header">
-        <div class="container header-inner">
-            <a class="brand" href="{% url 'home' %}">Daily Brew</a>
-            <nav class="nav-links" aria-label="Main navigation">
-                <a href="{% url 'home' %}" class="nav-link">Home</a>
-                <a href="{% url 'brew_buddy:index' %}" class="nav-link">Brew Buddy</a>
-                <a href="{% url 'order_tracking:index' %}" class="nav-link">Order Tracking</a>
+    <div class="app-shell">
+        <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+        <aside id="sidebar" class="sidebar" aria-label="Primary sidebar">
+            <div class="sidebar-brand">
+                <a href="{% url 'home' %}" class="brand-link">
+                    <span class="brand-mark" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                            <line x1="6" y1="2" x2="6" y2="4"/>
+                            <line x1="10" y1="2" x2="10" y2="4"/>
+                            <line x1="14" y1="2" x2="14" y2="4"/>
+                        </svg>
+                    </span>
+                    <span class="brand-text">
+                        <strong>Daily Brew</strong>
+                        <small>COFFEE. CARE. CONNECT.</small>
+                    </span>
+                </a>
+                <button type="button" id="sidebar-close" class="icon-btn sidebar-close" aria-label="Close navigation">&times;</button>
+            </div>
+
+            <nav class="sidebar-nav" aria-label="Main navigation">
+                <span class="nav-section-label">Core Operations</span>
+
+                <a href="{% url 'home' %}" class="nav-link {% if request.resolver_match.url_name == 'home' %}active{% endif %}" data-nav="dashboard">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="7" height="7" rx="1"/>
+                        <rect x="14" y="3" width="7" height="7" rx="1"/>
+                        <rect x="14" y="14" width="7" height="7" rx="1"/>
+                        <rect x="3" y="14" width="7" height="7" rx="1"/>
+                    </svg>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="{% url 'order_tracking:index' %}" class="nav-link {% if request.resolver_match.app_name == 'order_tracking' and request.resolver_match.url_name == 'index' %}active{% endif %}" data-nav="order-tracking">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/>
+                        <path d="M15 18H9"/>
+                        <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/>
+                        <circle cx="17" cy="18" r="2"/>
+                        <circle cx="7" cy="18" r="2"/>
+                    </svg>
+                    <span>Order Tracking</span>
+                </a>
+
+                <a href="{% url 'customer_support' %}" class="nav-link {% if request.resolver_match.url_name == 'customer_support' %}active{% endif %}" data-nav="customer-support">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+                        <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+                    </svg>
+                    <span>Customer Support</span>
+                </a>
+
+                <a href="{% url 'brew_buddy:index' %}" class="nav-link {% if request.resolver_match.app_name == 'brew_buddy' %}active{% endif %}" data-nav="brew-buddy">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                    <span>Brew Buddy AI</span>
+                </a>
+
+                <span class="nav-section-label">Management</span>
+
+                <a href="{% url 'knowledge_base' %}" class="nav-link {% if request.resolver_match.url_name == 'knowledge_base' %}active{% endif %}" data-nav="knowledge-base">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                    </svg>
+                    <span>Knowledge Base</span>
+                </a>
+
+                <a href="{% url 'analytics' %}" class="nav-link {% if request.resolver_match.url_name == 'analytics' %}active{% endif %}" data-nav="analytics">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" y1="20" x2="18" y2="10"/>
+                        <line x1="12" y1="20" x2="12" y2="4"/>
+                        <line x1="6" y1="20" x2="6" y2="14"/>
+                    </svg>
+                    <span>Analytics</span>
+                </a>
+
+                <a href="{% url 'products' %}" class="nav-link {% if request.resolver_match.url_name == 'products' %}active{% endif %}" data-nav="products">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                        <path d="M3 6h18"/>
+                        <path d="M16 10a4 4 0 0 1-8 0"/>
+                    </svg>
+                    <span>Products</span>
+                </a>
+
+                <a href="{% url 'settings' %}" class="nav-link {% if request.resolver_match.url_name == 'settings' %}active{% endif %}" data-nav="settings">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                    </svg>
+                    <span>Settings</span>
+                </a>
             </nav>
+        </aside>
+
+        <div class="app-main">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button type="button" id="sidebar-toggle" class="icon-btn mobile-menu-btn" aria-label="Open navigation">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="3" y1="6" x2="21" y2="6"/>
+                            <line x1="3" y1="12" x2="21" y2="12"/>
+                            <line x1="3" y1="18" x2="21" y2="18"/>
+                        </svg>
+                    </button>
+                    <div>
+                        <h1 class="topbar-title">{% block page_title %}Dashboard{% endblock %}</h1>
+                        <p class="topbar-subtitle">{% block page_subtitle %}Daily Brew operations &amp; customer support{% endblock %}</p>
+                    </div>
+                </div>
+
+                <div class="topbar-right">
+                    <form method="get" action="{% url 'order_tracking:index' %}" class="topbar-search" role="search" aria-label="Quick order lookup">
+                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                        </svg>
+                        <input type="text" name="q" placeholder="Search phone, ORD-ID, or AWB..." aria-label="Quick order search">
+                    </form>
+
+                    <div class="notif-wrap">
+                        <button type="button" id="nav-notif-btn" class="icon-btn notif-btn" aria-label="View support notifications" aria-expanded="false">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                                <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                            </svg>
+                            {% if nav_alerts.total_alerts > 0 %}
+                                <span class="notif-badge">{{ nav_alerts.total_alerts }}</span>
+                            {% endif %}
+                        </button>
+                        <div id="nav-notif-menu" class="notif-dropdown hidden" role="menu">
+                            <div class="notif-head">Live Alerts</div>
+                            <a href="{% url 'order_tracking:index' %}" class="notif-item">
+                                <span>Delayed Orders (&gt;7d)</span>
+                                <span class="badge badge-warning">{{ nav_alerts.delayed_orders }}</span>
+                            </a>
+                            <a href="{% url 'customer_support' %}?status=open" class="notif-item">
+                                <span>Open Support Tickets</span>
+                                <span class="badge badge-danger">{{ nav_alerts.open_tickets }}</span>
+                            </a>
+                            <a href="{% url 'customer_support' %}" class="notif-item">
+                                <span>Multi-Ticket Customers</span>
+                                <span class="badge">{{ nav_alerts.multi_ticket_customers }}</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="topbar-profile" aria-label="Workspace profile">
+                        <div class="profile-meta">
+                            <span class="profile-name">Support Desk</span>
+                            <span class="profile-role">Daily Brew Ops</span>
+                        </div>
+                        <span class="profile-avatar" aria-hidden="true">DB</span>
+                    </div>
+                </div>
+            </header>
+
+            <main class="page-content">
+                {% block content %}{% endblock %}
+            </main>
+
+            <footer class="site-footer">
+                <p>Daily Brew &middot; COFFEE. CARE. CONNECT. &middot; Django &amp; SQLite</p>
+            </footer>
         </div>
-    </header>
+    </div>
 
-    <main class="container main-content">
-        {% block content %}{% endblock %}
-    </main>
-
-    <footer class="site-footer">
-        <div class="container">
-            <p>Daily Brew Internship Assignment &middot; Django &amp; SQLite</p>
-        </div>
-    </footer>
-
-    <script src="{% static 'js/main.js' %}"></script>
+    <script src="{% static 'js/main.js' %}?v=14"></script>
 </body>
 </html>

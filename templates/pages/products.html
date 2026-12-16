@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block title %}Products — Daily Brew{% endblock %}
+{% block page_title %}Products &amp; Menu Catalog{% endblock %}
+{% block page_subtitle %}Live order popularity from SQLite paired with Daily Brew KB menu entries{% endblock %}
+
+{% block content %}
+<section class="card">
+    <div class="card-header mb-sm">
+        <div>
+            <h2 class="card-title">Top Ordered Products (SQLite)</h2>
+            <p class="muted-note">Aggregated from recorded customer orders</p>
+        </div>
+        <span class="badge">{{ top_items|length }} items shown</span>
+    </div>
+
+    {% if top_items %}
+        <div class="table-responsive">
+            <table class="orders-table">
+                <thead>
+                    <tr>
+                        <th>Product / Order Summary</th>
+                        <th>Order Count</th>
+                        <th>Total Revenue</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in top_items %}
+                        <tr>
+                            <td><strong>{{ item.items_summary }}</strong></td>
+                            <td>{{ item.order_count }}</td>
+                            <td>Rs. {{ item.revenue|floatformat:2 }}</td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <div class="empty-state">No product orders recorded in SQLite yet.</div>
+    {% endif %}
+</section>
+
+<section class="module-grid">
+    {% for entry in product_entries %}
+        <article class="card">
+            <div class="card-header mb-xs">
+                <h3 class="card-title">{{ entry.title }}</h3>
+                <span class="badge">{{ entry.category|upper }}</span>
+            </div>
+            <p style="font-size: 0.92rem;">{{ entry.content }}</p>
+        </article>
+    {% endfor %}
+</section>
+{% endblock %}

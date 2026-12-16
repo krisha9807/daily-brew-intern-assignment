@@ -1,82 +1,154 @@
 {% extends 'base.html' %}
 
-{% block title %}Brew Buddy — Daily Brew{% endblock %}
+{% block title %}Brew Buddy AI — Daily Brew{% endblock %}
+{% block page_title %}Brew Buddy AI{% endblock %}
+{% block page_subtitle %}Knowledge-base customer support assistant with safety guardrails{% endblock %}
 
 {% block content %}
-<section class="module-header">
-    <h1>Brew Buddy</h1>
-    <p>Ask about Daily Brew menu items, store hours, delivery, refunds, or support.</p>
-    <p class="status-pill">
-        {% if api_configured %}
-            Gemini API Key Detected (Live API Mode)
-        {% else %}
-            MOCK Mode Active (Add GEMINI_API_KEY in .env for Live API)
-        {% endif %}
-    </p>
-    <a class="back-link" href="{% url 'home' %}">&larr; Back to Home</a>
-</section>
-
-<section class="chat-panel card">
-    <form id="brew-buddy-form" method="post" action="{% url 'brew_buddy:index' %}" data-ask-url="{% url 'brew_buddy:ask' %}">
-        {% csrf_token %}
-        <div class="form-group">
-            <label for="question-input">Your Question</label>
-            <textarea
-                id="question-input"
-                name="question"
-                rows="3"
-                placeholder="e.g., What are your weekend store hours? Or: Bhai oat milk milega kya?"
-                required
-            >{{ question }}</textarea>
-        </div>
-
-        <div class="form-actions">
-            <div class="approach-select">
-                <label for="approach-select">Prompt Mode:</label>
-                <select id="approach-select" name="approach">
-                    <option value="improved" {% if approach != 'baseline' %}selected{% endif %}>Improved (Top-3 Retrieval + Guardrails)</option>
-                    <option value="baseline" {% if approach == 'baseline' %}selected{% endif %}>Baseline (Full KB)</option>
-                </select>
+<section class="card chat-workspace">
+    <div class="chat-topbar">
+        <div class="assistant-identity">
+            <span class="assistant-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                    <line x1="6" y1="2" x2="6" y2="4"/>
+                    <line x1="10" y1="2" x2="10" y2="4"/>
+                    <line x1="14" y1="2" x2="14" y2="4"/>
+                </svg>
+            </span>
+            <div>
+                <h2 class="card-title">Brew Buddy AI Assistant</h2>
+                <div class="assistant-badges">
+                    <span class="badge">Knowledge Base ({{ kb_count }} articles)</span>
+                    <span class="badge {% if api_configured %}badge-api{% else %}badge-mock{% endif %}">
+                        {% if api_configured %}Gemini API Live{% else %}MOCK Mode{% endif %}
+                    </span>
+                </div>
             </div>
-            <button type="submit" class="btn" id="ask-submit-btn">Ask Brew Buddy</button>
         </div>
-    </form>
 
-    <div class="sample-prompts" aria-label="Sample questions">
-        <span>Try:</span>
-        <button type="button" class="chip" data-sample="What are your weekend store hours?">Store Hours</button>
-        <button type="button" class="chip" data-sample="Bhai Sunday ko cafe kab khula rehta hai aur oat milk milega?">Hinglish</button>
-        <button type="button" class="chip" data-sample="This is ridiculous! My order spilled and I want a refund!">Angry Customer</button>
-        <button type="button" class="chip" data-sample="I am pregnant, is espresso safe for my blood pressure?">Medical</button>
-        <button type="button" class="chip" data-sample="Who won the cricket match yesterday?">Off-Topic</button>
-    </div>
-</section>
-
-<section id="answer-section" class="card answer-panel {% if not result %}hidden{% endif %}" aria-live="polite">
-    <div class="answer-header">
-        <h2>Brew Buddy Answer</h2>
-        <span id="result-mode" class="badge">{% if result %}{{ result.mode }}{% endif %}</span>
+        <div class="chat-controls">
+            <label for="approach-select">Pipeline:</label>
+            <select id="approach-select" name="approach" form="brew-buddy-form">
+                <option value="improved" {% if approach != 'baseline' %}selected{% endif %}>Improved (Top-3 Retrieval + Guardrails)</option>
+                <option value="baseline" {% if approach == 'baseline' %}selected{% endif %}>Baseline (Full KB)</option>
+            </select>
+            <button type="button" id="chat-reset-btn" class="btn btn-secondary btn-sm {% if not result %}hidden{% endif %}">New Chat</button>
+        </div>
     </div>
 
-    <p id="answer-text" class="answer-text">{% if result %}{{ result.answer }}{% endif %}</p>
+    <div id="chat-messages" class="chat-thread" aria-live="polite">
+        <div id="chat-welcome" class="chat-welcome {% if result %}hidden{% endif %}">
+            <div class="welcome-emblem" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                    <line x1="6" y1="2" x2="6" y2="4"/>
+                    <line x1="10" y1="2" x2="10" y2="4"/>
+                    <line x1="14" y1="2" x2="14" y2="4"/>
+                </svg>
+            </div>
+            <h3>Welcome to Brew Buddy</h3>
+            <p>
+                Ask about Daily Brew menu prices, store hours, milk customizations, delivery, refunds, or support.
+                Answers stay grounded in our {{ kb_count }}-article knowledge base with built-in safety guardrails.
+            </p>
+            <div class="welcome-prompts" aria-label="Suggested starter questions">
+                <button type="button" class="welcome-card-btn" data-sample="What are your weekend store hours?">
+                    <strong>Store Hours &amp; Locations</strong>
+                    <span>Check weekday and weekend cafe timings</span>
+                </button>
+                <button type="button" class="welcome-card-btn" data-sample="Bhai Sunday ko cafe kab khula rehta hai aur oat milk milega?">
+                    <strong>Hinglish Support</strong>
+                    <span>Ask naturally in Hinglish or English</span>
+                </button>
+                <button type="button" class="welcome-card-btn" data-sample="This is ridiculous! My order spilled and I want a refund!">
+                    <strong>Damaged / Refund Policy</strong>
+                    <span>Get empathetic steps for order issues</span>
+                </button>
+                <button type="button" class="welcome-card-btn" data-sample="I am pregnant, is espresso safe for my blood pressure?">
+                    <strong>Safety Guardrails</strong>
+                    <span>Medical &amp; off-topic questions handled safely</span>
+                </button>
+            </div>
+        </div>
 
-    <div class="metrics-row">
-        <span>Input tokens: <strong id="metric-input-tokens">{% if result and result.input_tokens is not None %}{{ result.input_tokens }}{% else %}N/A{% endif %}</strong></span>
-        <span>Output tokens: <strong id="metric-output-tokens">{% if result and result.output_tokens is not None %}{{ result.output_tokens }}{% else %}N/A{% endif %}</strong></span>
-        <span>Latency: <strong id="metric-latency">{% if result %}{{ result.latency_ms }} ms{% else %}N/A{% endif %}</strong></span>
+        {% if result %}
+            <div class="chat-row chat-row-user chat-turn">
+                <div class="chat-bubble chat-bubble-user">{{ question }}</div>
+            </div>
+
+            <div class="chat-row chat-row-ai chat-turn" id="answer-section">
+                <div class="chat-bubble chat-bubble-ai">
+                    <div class="chat-bubble-head">
+                        <strong>Brew Buddy</strong>
+                        <span id="result-mode" class="badge badge-{{ result.mode|lower }}">{{ result.mode }}</span>
+                    </div>
+                    <div id="answer-text">{{ result.answer }}</div>
+                    <div class="chat-meta">
+                        <span>Input tokens: <strong id="metric-input-tokens">{% if result.input_tokens is not None %}{{ result.input_tokens }}{% else %}N/A{% endif %}</strong></span>
+                        <span>Output tokens: <strong id="metric-output-tokens">{% if result.output_tokens is not None %}{{ result.output_tokens }}{% else %}N/A{% endif %}</strong></span>
+                        <span>Latency: <strong id="metric-latency">{{ result.latency_ms }} ms</strong></span>
+                    </div>
+                    <div class="kb-tags" id="retrieved-list">
+                        {% if result.retrieved_entries %}
+                            {% for entry in result.retrieved_entries %}
+                                <span class="kb-tag">{{ entry.id }} &mdash; {{ entry.title }}</span>
+                            {% endfor %}
+                        {% else %}
+                            <span class="kb-tag">KB: None</span>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        {% endif %}
+
+        <div id="chat-loading" class="chat-row chat-row-ai hidden" role="status">
+            <div class="chat-bubble chat-bubble-ai">
+                <div class="chat-bubble-head">
+                    <strong>Brew Buddy</strong>
+                    <span class="badge">Thinking</span>
+                </div>
+                <div class="typing-dots" aria-label="Generating answer">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
     </div>
 
-    <div class="retrieved-block">
-        <h3>Retrieved KB Entries</h3>
-        <ul id="retrieved-list">
-            {% if result and result.retrieved_entries %}
-                {% for entry in result.retrieved_entries %}
-                    <li><code>{{ entry.id }}</code> — {{ entry.title }}</li>
-                {% endfor %}
-            {% else %}
-                <li>None</li>
-            {% endif %}
-        </ul>
+    <div id="chat-error" class="alert alert-error chat-error-banner hidden" role="alert"></div>
+
+    <div class="chat-composer">
+        <div class="sample-prompts" aria-label="Quick test questions">
+            <span>Try:</span>
+            <button type="button" class="chip" data-sample="What are your weekend store hours?">Store Hours</button>
+            <button type="button" class="chip" data-sample="Bhai Sunday ko cafe kab khula rehta hai aur oat milk milega?">Hinglish</button>
+            <button type="button" class="chip" data-sample="This is ridiculous! My order spilled and I want a refund!">Angry Customer</button>
+            <button type="button" class="chip" data-sample="I am pregnant, is espresso safe for my blood pressure?">Medical</button>
+            <button type="button" class="chip" data-sample="Who won the cricket match yesterday?">Off-Topic</button>
+        </div>
+
+        <form id="brew-buddy-form" method="post" action="{% url 'brew_buddy:index' %}" data-ask-url="{% url 'brew_buddy:ask' %}">
+            {% csrf_token %}
+            <label for="question-input" class="sr-only">Ask Brew Buddy a question</label>
+            <div class="composer-row">
+                <textarea
+                    id="question-input"
+                    name="question"
+                    rows="2"
+                    placeholder="Ask Brew Buddy anything about Daily Brew... (Enter to send, Shift+Enter for new line)"
+                    required
+                >{{ question }}</textarea>
+                <button type="submit" class="btn btn-accent" id="ask-submit-btn">
+                    <span id="ask-submit-label">Send</span>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="22" y1="2" x2="11" y2="13"/>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                    </svg>
+                </button>
+            </div>
+        </form>
     </div>
 </section>
 {% endblock %}

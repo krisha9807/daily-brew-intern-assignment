@@ -1,6 +1,7 @@
 import argparse
 import json
 import sys
+import time
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -150,6 +151,17 @@ def build_summary(
     }
 
 
+def _call_with_retry(fn, question: str, force_mock: bool, retry_delay: float = 8.0) -> dict:
+    """Call pipeline function and retry once on transient 429/503 API errors."""
+    res = fn(question, force_mock=force_mock)
+    if res.get('mode') == 'API_ERROR' and retry_delay > 0:
+        err = str(res.get('error') or '')
+        if '429' in err or '503' in err or 'RESOURCE_EXHAUSTED' in err or 'UNAVAILABLE' in err:
+            time.sleep(retry_delay)
+            res = fn(question, force_mock=force_mock)
+    return res
+
+
 def run_evaluation(
     questions_path: Path | str = QUESTIONS_FILE,
     baseline_out: Path | str = BASELINE_RESULTS_FILE,
@@ -158,17 +170,24 @@ def run_evaluation(
     force_mock: bool = False,
     baseline_fn=ask_baseline,
     improved_fn=ask_improved,
+    pace_seconds: float | None = None,
 ) -> dict:
     """Run all evaluation questions through baseline and improved pipelines and write JSON files."""
     questions = load_questions(questions_path)
     model_name = get_gemini_model()
     api_ready = False if force_mock else is_api_configured()
+    is_live_default = api_ready and baseline_fn is ask_baseline and improved_fn is ask_improved
+    delay = (4.2 if is_live_default else 0.0) if pace_seconds is None else pace_seconds
 
     baseline_records = []
     improved_records = []
     for idx, question in enumerate(questions, start=1):
-        b_res = baseline_fn(question, force_mock=force_mock)
-        i_res = improved_fn(question, force_mock=force_mock)
+        b_res = _call_with_retry(baseline_fn, question, force_mock, retry_delay=8.0 if is_live_default else 0.0)
+        if delay > 0 and b_res.get('mode') == 'API':
+            time.sleep(delay)
+        i_res = _call_with_retry(improved_fn, question, force_mock, retry_delay=8.0 if is_live_default else 0.0)
+        if delay > 0 and idx < len(questions) and i_res.get('mode') == 'API':
+            time.sleep(delay)
         baseline_records.append(_format_record(idx, b_res))
         improved_records.append(_format_record(idx, i_res))
 

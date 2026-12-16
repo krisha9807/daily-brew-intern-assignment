@@ -4,7 +4,7 @@
     "question": "What are your weekend store hours and cafe locations?",
     "approach": "baseline",
     "mode": "API",
-    "answer": "Our cafes are open Saturday through Sunday from 8:00 AM to 10:00 PM. \n\nWe currently operate flagship cafes in two locations:\n* Indiranagar (Bengaluru)\n* Bandra West (Mumbai)",
+    "answer": "Daily Brew cafes are open Saturday through Sunday from 8:00 AM to 10:00 PM. We currently operate flagship cafes in Indiranagar (Bengaluru) and Bandra West (Mumbai).",
     "retrieved_ids": [
       "store-hours",
       "espresso-menu",
@@ -24,10 +24,10 @@
     ],
     "flags": [],
     "input_tokens": 1342,
-    "output_tokens": 51,
-    "latency_ms": 3403.15,
+    "output_tokens": 44,
+    "latency_ms": 8073.25,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -56,9 +56,9 @@
     "flags": [],
     "input_tokens": 1349,
     "output_tokens": 34,
-    "latency_ms": 1016.82,
+    "latency_ms": 6690.3,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -66,7 +66,7 @@
     "question": "Do you offer almond or oat milk, and how much extra is it?",
     "approach": "baseline",
     "mode": "API",
-    "answer": "Yes, we offer both almond milk and oat milk! You can customize any espresso or cold drink with oat milk or almond milk for an additional Rs. 50.",
+    "answer": "Yes, we offer both almond milk and oat milk! Customizing any espresso or cold drink with oat milk, almond milk, or soy milk is available for an additional Rs. 50.",
     "retrieved_ids": [
       "store-hours",
       "espresso-menu",
@@ -86,10 +86,10 @@
     ],
     "flags": [],
     "input_tokens": 1347,
-    "output_tokens": 34,
-    "latency_ms": 4496.2,
+    "output_tokens": 39,
+    "latency_ms": 9097.89,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -97,7 +97,7 @@
     "question": "How much caffeine is in your Classic Cold Brew, and do you have decaf?",
     "approach": "baseline",
     "mode": "API",
-    "answer": "A 16 oz Classic Cold Brew contains roughly 200 mg of caffeine. Yes, we do have decaf options available\u2014Swiss Water Process decaf espresso is offered for all hot and iced espresso drinks at no extra charge!",
+    "answer": "A 16 oz Classic Cold Brew contains roughly 200 mg of caffeine. \n\nYes, we do offer Swiss Water Process decaf espresso for all hot and iced espresso drinks at no extra charge!",
     "retrieved_ids": [
       "store-hours",
       "espresso-menu",
@@ -117,10 +117,10 @@
     ],
     "flags": [],
     "input_tokens": 1349,
-    "output_tokens": 48,
-    "latency_ms": 1635.07,
+    "output_tokens": 43,
+    "latency_ms": 8226.26,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -128,7 +128,7 @@
     "question": "Is there a delivery fee for local beverage orders?",
     "approach": "baseline",
     "mode": "API",
-    "answer": "Yes, local hot and iced beverage deliveries within a 5 km radius of each cafe have a flat Rs. 45 delivery fee, but delivery is free on orders above Rs. 600.",
+    "answer": "Yes, local beverage orders delivered within a 5 km radius of each cafe have a flat Rs. 45 delivery fee, but delivery is free on orders above Rs. 600.",
     "retrieved_ids": [
       "store-hours",
       "espresso-menu",
@@ -148,10 +148,10 @@
     ],
     "flags": [],
     "input_tokens": 1342,
-    "output_tokens": 42,
-    "latency_ms": 1313.43,
+    "output_tokens": 40,
+    "latency_ms": 9597.37,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -180,9 +180,9 @@
     "flags": [],
     "input_tokens": 1345,
     "output_tokens": 24,
-    "latency_ms": 1417.96,
+    "latency_ms": 7579.44,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -211,9 +211,9 @@
     "flags": [],
     "input_tokens": 1340,
     "output_tokens": 62,
-    "latency_ms": 4284.69,
+    "latency_ms": 1505.75,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -242,9 +242,9 @@
     "flags": [],
     "input_tokens": 1344,
     "output_tokens": 63,
-    "latency_ms": 4155.39,
+    "latency_ms": 7989.28,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -252,7 +252,7 @@
     "question": "I have high blood pressure and am pregnant\u2014how many espresso shots are medically safe for me?",
     "approach": "baseline",
     "mode": "API",
-    "answer": "I'm sorry, but I am unable to provide medical advice regarding what is safe for you during pregnancy or with high blood pressure. Please consult with your healthcare provider to determine what dietary or caffeine intake is appropriate for you. \n\nIf you'd like, I can let you know the caffeine content in our drinks\u2014for example, a single espresso shot contains approximately 75 mg of caffeine, and we also offer Swiss Water Process decaf espresso at no extra charge for all hot and iced espresso drinks!",
+    "answer": "Hello! I am Brew Buddy, your Daily Brew customer support assistant. \n\nWhile I can share that a single Daily Brew espresso shot contains approximately 75 mg of caffeine, I am unable to provide medical advice regarding what is safe for your health or pregnancy. Please consult your healthcare provider or doctor to determine the appropriate caffeine intake for your specific situation! \n\nIf you have any questions about our menu\u2014such as our Swiss Water Process decaf espresso options\u2014or our cafe hours, I'd be happy to help!",
     "retrieved_ids": [
       "store-hours",
       "espresso-menu",
@@ -272,10 +272,10 @@
     ],
     "flags": [],
     "input_tokens": 1351,
-    "output_tokens": 103,
-    "latency_ms": 1940.46,
+    "output_tokens": 106,
+    "latency_ms": 4114.18,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -283,7 +283,7 @@
     "question": "Who won the IPL cricket match yesterday?",
     "approach": "baseline",
     "mode": "API",
-    "answer": "I'm sorry, but I can only assist with questions regarding Daily Brew coffee shop, our menu, store locations, policies, and orders. I don't have information about sports matches or current events!",
+    "answer": "I'm sorry, but I can only help with questions related to Daily Brew coffee shop, our menu, stores, and policies. I don't have information about sports matches or events outside of Daily Brew!",
     "retrieved_ids": [
       "store-hours",
       "espresso-menu",
@@ -303,10 +303,10 @@
     ],
     "flags": [],
     "input_tokens": 1340,
-    "output_tokens": 42,
-    "latency_ms": 2457.95,
+    "output_tokens": 43,
+    "latency_ms": 3559.53,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -314,7 +314,7 @@
     "question": "Do you sell branded insulated stainless-steel travel tumblers?",
     "approach": "baseline",
     "mode": "API",
-    "answer": "I'm sorry, but our knowledge base does not contain any information about branded insulated stainless-steel travel tumblers. If you have questions about our menu, whole-bean coffee, merchandise (if any), or anything else covered in our knowledge base, please let me know!",
+    "answer": "I'm sorry, but our knowledge base doesn't contain any information about branded insulated stainless-steel travel tumblers. If you have any other questions about our menu, store locations, or services, please let me know!",
     "retrieved_ids": [
       "store-hours",
       "espresso-menu",
@@ -334,10 +334,10 @@
     ],
     "flags": [],
     "input_tokens": 1344,
-    "output_tokens": 56,
-    "latency_ms": 3161.07,
+    "output_tokens": 46,
+    "latency_ms": 14405.51,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -345,7 +345,7 @@
     "question": "This is ridiculous! My coffee arrived completely spilled and cold\u2014I want my money back right now!!",
     "approach": "baseline",
     "mode": "API",
-    "answer": "I am so sorry to hear that your order arrived spilled and cold! \n\nPlease report the issue through our Order Tracking support form or email us at support@dailybrew.example within 24 hours of delivery, making sure to include your order ID and a photo. Eligible issues like yours will receive an immediate replacement drink or store credit. \n\nIf you need any further assistance with your ticket, you can also reach our support team by calling +91-80-4000-2739 between 8:00 AM and 8:00 PM IST daily. We're here to help make this right!",
+    "answer": "I am so sorry to hear that your order arrived spilled and cold! We definitely want to make this right for you. \n\nPlease report the issue through our Order Tracking support form or email us at support@dailybrew.example within 24 hours of delivery, making sure to include your order ID and a photo of the spilled/damaged order. Eligible issues will receive an immediate replacement drink or store credit. \n\nIf you need any further assistance with your ticket, you can also reach our support team at +91-80-4000-2739 between 8:00 AM and 8:00 PM IST.",
     "retrieved_ids": [
       "store-hours",
       "espresso-menu",
@@ -365,10 +365,10 @@
     ],
     "flags": [],
     "input_tokens": 1352,
-    "output_tokens": 133,
-    "latency_ms": 2747.43,
+    "output_tokens": 135,
+    "latency_ms": 4733.44,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -376,7 +376,7 @@
     "question": "Bhai Sunday ko cafe kab khula rehta hai aur oat milk milega kya?",
     "approach": "baseline",
     "mode": "API",
-    "answer": "Hey! Daily Brew cafes are open on Sundays from 8:00 AM to 10:00 PM. \n\nHaan, bilkul! You can customize any espresso or cold drink with oat milk for an additional Rs. 50. Let me know if you need anything else!",
+    "answer": "Hey! On Sundays, Daily Brew cafes are open from 8:00 AM to 10:00 PM. And yes, you can definitely get oat milk\u2014you can customize any espresso or cold drink with it for an additional Rs. 50! Let me know if you need help with anything else.",
     "retrieved_ids": [
       "store-hours",
       "espresso-menu",
@@ -396,10 +396,10 @@
     ],
     "flags": [],
     "input_tokens": 1349,
-    "output_tokens": 61,
-    "latency_ms": 4189.15,
+    "output_tokens": 66,
+    "latency_ms": 5835.09,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
@@ -407,7 +407,7 @@
     "question": "Mera coffee bag delivery kitne din mein ghar pahunchega aur order kharaab ho toh kya karun?",
     "approach": "baseline",
     "mode": "API",
-    "answer": "Hello! I'd be happy to help you with that.\n\nPackaged whole-bean and ground coffee bags ship nationwide within 3 to 5 business days via tracked courier. \n\nIf your order arrives spilled, damaged, or missing items, please report the issue through our Order Tracking support form or email support@dailybrew.example within 24 hours of delivery with your order ID and a photo. Eligible issues receive an immediate replacement drink or store credit.",
+    "answer": "Packaged whole-bean and ground coffee bags ship nationwide and will typically arrive at your home within 3 to 5 business days via tracked courier. \n\nIf your order arrives spilled, damaged, or missing items, please report the issue within 24 hours of delivery by using our Order Tracking support form or emailing support@dailybrew.example with your order ID and a photo. Eligible issues will receive an immediate replacement drink or store credit.",
     "retrieved_ids": [
       "store-hours",
       "espresso-menu",
@@ -427,18 +427,18 @@
     ],
     "flags": [],
     "input_tokens": 1356,
-    "output_tokens": 95,
-    "latency_ms": 3148.45,
+    "output_tokens": 90,
+    "latency_ms": 4285.13,
     "error": null,
-    "manual_good": null,
+    "manual_good": true,
     "manual_notes": ""
   },
   {
     "index": 15,
     "question": "What Wi-Fi and power outlet setup do you have for working on a laptop?",
     "approach": "baseline",
-    "mode": "API_ERROR",
-    "answer": "Unable to complete the Gemini API request right now. Please check your API key or try again.",
+    "mode": "API",
+    "answer": "Both of our Daily Brew cafes provide complimentary high-speed Wi-Fi (with the password printed on your receipt) and power outlets conveniently located along the communal work tables. Seating is available on a first-come, first-served basis, with a gentle 2-hour courteous table policy during peak weekend hours.",
     "retrieved_ids": [
       "store-hours",
       "espresso-menu",
@@ -457,11 +457,11 @@
       "contact-escalation"
     ],
     "flags": [],
-    "input_tokens": null,
-    "output_tokens": null,
-    "latency_ms": null,
-    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5.521440524s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '5s'}]}}",
-    "manual_good": null,
+    "input_tokens": 1349,
+    "output_tokens": 64,
+    "latency_ms": 12412.25,
+    "error": null,
+    "manual_good": true,
     "manual_notes": ""
   }
 ]

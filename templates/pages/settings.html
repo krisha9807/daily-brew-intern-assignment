@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block title %}Settings — Daily Brew{% endblock %}
+{% block page_title %}System Settings{% endblock %}
+{% block page_subtitle %}Read-only overview of Django, SQLite, and Gemini configuration{% endblock %}
+
+{% block content %}
+<section class="card">
+    <div class="card-header mb-sm">
+        <div>
+            <h2 class="card-title">Application Configuration</h2>
+            <p class="muted-note">Secrets are loaded from <code>.env</code> and never exposed in the UI</p>
+        </div>
+        <span class="badge {% if config.api_configured %}badge-api{% else %}badge-mock{% endif %}">
+            {% if config.api_configured %}Gemini API Configured{% else %}MOCK Mode{% endif %}
+        </span>
+    </div>
+
+    <div class="table-responsive">
+        <table class="orders-table">
+            <tbody>
+                <tr>
+                    <td><strong>Django Debug Mode</strong></td>
+                    <td>{{ config.debug }}</td>
+                </tr>
+                <tr>
+                    <td><strong>Database Engine</strong></td>
+                    <td><code>{{ config.database_engine }}</code></td>
+                </tr>
+                <tr>
+                    <td><strong>Configured Gemini Model</strong></td>
+                    <td><code>{{ config.gemini_model }}</code></td>
+                </tr>
+                <tr>
+                    <td><strong>Gemini API Key Present</strong></td>
+                    <td>{{ config.api_configured }}</td>
+                </tr>
+                <tr>
+                    <td><strong>Loaded Knowledge Base Articles</strong></td>
+                    <td>{{ config.kb_count }}</td>
+                </tr>
+                <tr>
+                    <td><strong>SQLite Orders / Tickets</strong></td>
+                    <td>{{ config.order_count }} orders &middot; {{ config.ticket_count }} tickets</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+{% endblock %}

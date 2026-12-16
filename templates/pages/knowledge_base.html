@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block title %}Knowledge Base — Daily Brew{% endblock %}
+{% block page_title %}Knowledge Base{% endblock %}
+{% block page_subtitle %}Validated JSON articles powering Brew Buddy AI retrieval ({{ total_count }} articles){% endblock %}
+
+{% block content %}
+<section class="card">
+    <div class="card-header mb-sm">
+        <div>
+            <h2 class="card-title">Brew Buddy Knowledge Articles</h2>
+            <p class="muted-note">Filter by category to inspect stored facts and retrieval keywords</p>
+        </div>
+        <a href="{% url 'brew_buddy:index' %}" class="btn btn-sm">Test in Brew Buddy AI</a>
+    </div>
+
+    <div class="support-pills">
+        <a href="{% url 'knowledge_base' %}" class="chip {% if category_filter == 'all' %}active{% endif %}">All ({{ total_count }})</a>
+        {% for cat in categories %}
+            <a href="?category={{ cat }}" class="chip {% if category_filter == cat %}active{% endif %}">{{ cat|title }}</a>
+        {% endfor %}
+    </div>
+</section>
+
+{% if entries %}
+    <section class="module-grid">
+        {% for entry in entries %}
+            <article class="card">
+                <div class="card-header mb-xs">
+                    <h3 class="card-title">{{ entry.title }}</h3>
+                    <span class="badge">{{ entry.category|upper }}</span>
+                </div>
+                <p class="cell-sub mb-sm"><code>{{ entry.id }}</code></p>
+                <p style="font-size: 0.92rem; margin-bottom: 0.75rem;">{{ entry.content }}</p>
+                <div class="kb-tags">
+                    {% for kw in entry.keywords %}
+                        <span class="kb-tag">{{ kw }}</span>
+                    {% endfor %}
+                </div>
+            </article>
+        {% endfor %}
+    </section>
+{% else %}
+    <div class="empty-state">No knowledge base entries matched this category.</div>
+{% endif %}
+{% endblock %}

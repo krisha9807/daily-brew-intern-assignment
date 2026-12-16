@@ -184,14 +184,24 @@ def _serialize_order(order: Order, as_of_date: date | None = None) -> dict:
     }
 
 
+def _ticket_display_status(status: str) -> str:
+    if status == Ticket.STATUS_OPEN:
+        return 'Open'
+    if status == Ticket.STATUS_IN_PROGRESS:
+        return 'Pending'
+    return 'Resolved'
+
+
 def _serialize_ticket(ticket: Ticket) -> dict:
     return {
         'ticket_id': ticket.ticket_id,
         'order_id': ticket.order.order_id if ticket.order else None,
+        'order_status': ticket.order.status if ticket.order else None,
         'customer_phone': ticket.customer_phone,
         'subject': ticket.subject,
         'description': ticket.description,
         'status': ticket.status,
+        'status_label': _ticket_display_status(ticket.status),
         'created_at': ticket.created_at.isoformat(),
     }
 

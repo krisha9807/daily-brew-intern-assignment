@@ -1,78 +1,109 @@
-# Daily Brew — Customer Support & Order Tracking
+# Daily Brew — Brew Buddy AI & Customer Support Suite
 
-Django web application featuring **Brew Buddy** (AI customer support chatbot with keyword retrieval, guardrails, and Gemini/MOCK support) and **Order Tracking** (customer lookup, date-based delay alerts, open-ticket alerts, and editable reply drafts), backed by SQLite, HTML, CSS, and vanilla JavaScript.
+## Project Overview
+Daily Brew is a Django-based customer operations platform combining **Brew Buddy AI** (an AI-powered customer support assistant grounded in a JSON knowledge base and live SQLite order data), **Order Tracking** (order search and shipment delay monitoring), and **Customer Support** (complaint ticket management and editable suggested reply drafts).
 
 ## Features
+- **Operations Dashboard (`/`):** Live SQLite metrics (`Total Orders`, `Delivered Orders`, `Pending Orders`, `Support Tickets`), Customer Support Overview, Recent Orders table, and quick access to all modules.
+- **Brew Buddy AI (`/brew-buddy/`):**
+  - Separate `baseline.py` (full-KB prompt) and `improved.py` (top-3 keyword/alias retrieval with absolute and relative confidence thresholds).
+  - Natural greetings, clarification fallbacks for unknown/ambiguous queries, session follow-up context, Hinglish support, and live SQLite order lookup (`ORD-xxxx`, AWB, or phone).
+  - Guardrails for `medical`, `off_topic`, `unknown`, and `angry` customer queries.
+- **Order Tracking (`/order-tracking/`):** Search by customer phone, Order ID, or AWB; newest-first customer order history; shipment status badges (`PACKED`, `SHIPPED`, `DELIVERED`, `RETURNED`); and date-calculated `>7` day delay alerts.
+- **Customer Support (`/customer-support/`):** Create support tickets, filter and update ticket statuses (`Open`, `Pending`, `Resolved`), view multiple-open-ticket alerts (`>1` open ticket per customer), and edit/copy status-based suggested customer reply drafts (draft-only; no automatic email/SMS sending).
 
-### Part B — Brew Buddy (`brew_buddy/`)
-- **Knowledge Base (`brew_buddy/kb/`):** 15 validated JSON knowledge base files loaded and checked via `brew_buddy/kb_loader.py`.
-- **Separate Baseline vs. Improved Prompts:**
-  - `brew_buddy/baseline.py`: Full-KB prompt approach preserved separately.
-  - `brew_buddy/improved.py`: Top-3 keyword retrieval (`brew_buddy/retrieval.py`) with Hinglish term expansion and guardrails for `medical`, `off_topic`, `unknown`, `angry`, and `hinglish` queries.
-- **Gemini & MOCK Integration (`brew_buddy/llm_service.py`):** Uses the `google-genai` SDK with `GEMINI_API_KEY` from `.env`, tracks actual `prompt_token_count`, `candidates_token_count`, and latency in API mode, and falls back to `MOCK` mode (with `null` token metrics) when no key is configured.
-- **Web UI:** Server-rendered chatbot page at `/brew-buddy/` with progressive-enhancement JSON endpoint `/brew-buddy/ask/`.
+## Technology Stack
+- **Backend:** Python 3.14, Django 4.2.30, SQLite
+- **AI SDK:** Google GenAI (`google-genai` 2.21.0, `gemini-3.5-flash-lite`)
+- **Configuration:** `python-dotenv` 1.2.3
+- **Frontend:** Server-rendered Django templates, HTML, CSS, vanilla JavaScript
 
-### Part C — Order Tracking (`order_tracking/`)
-- **SQLite Models & Indexes (`order_tracking/models.py`):** `Order` and `Ticket` models with database indexes on `customer_phone`, `order_id`, `awb`, and ticket `customer_phone`.
-- **Reproducible Data & Safe CSV Import:** `order_tracking/generate_data.py` generates 1,000 orders and 160 tickets (`generated_orders.csv`, `generated_tickets.csv`) while preserving the base `orders.csv` and `tickets.csv` samples. `python manage.py import_csv` skips duplicates and invalid CSV rows safely.
-- **Search & Order History (`order_tracking/services.py`):** Search by phone, order ID, or AWB (resolving order ID / AWB to the customer's phone) and display all customer orders sorted newest first.
-- **Editable Suggested Replies:** Generates status-specific drafts (`packed`, `shipped`, `delivered`, `returned`) with courier/AWB details in an editable `<textarea>`, explicitly marked as a draft without fake message sending.
-- **Dynamic Alerts & Live Dashboard:** Computes `>7` day undelivered shipped orders via date arithmetic and flags customers with `>1` open tickets using live ORM queries at `/order-tracking/` and `/order-tracking/api/*`.
-
-## Installation & Setup
+## Installation Instructions
 
 ```powershell
-# 1. Create and activate a virtual environment (recommended)
+# 1. Clone the repository and enter the project folder
+cd daily-brew-intern-assignment
+
+# 2. Create and activate a virtual environment (recommended)
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 
-# 2. Install dependencies
+# 3. Install Python dependencies
 pip install -r requirements.txt
+```
 
-# 3. Configure environment variables
+## Environment Variable Setup
+Copy `.env.example` to `.env` and configure your keys (`.env` is gitignored and never committed):
+
+```powershell
 Copy-Item .env.example .env
-# Edit .env and set DJANGO_SECRET_KEY and GEMINI_API_KEY (optional; runs in MOCK mode without a key)
+```
 
-# 4. Run database migrations
+Variables in `.env`:
+- `DJANGO_SECRET_KEY`: Django secret key for local/prod sessions.
+- `DEBUG`: `True` for local development.
+- `ALLOWED_HOSTS`: Comma-separated allowed hosts (`127.0.0.1,localhost`).
+- `GEMINI_API_KEY`: Google AI Studio Gemini API key. If omitted or left as placeholder, Brew Buddy automatically runs in `MOCK` mode.
+
+## How to Run the Application
+
+```powershell
+# 1. Apply SQLite database migrations
 python manage.py migrate
 
-# 5. Generate ~1,000 orders and import CSV data into SQLite
+# 2. Generate ~1,000 reproducible orders & tickets and import into SQLite
 python order_tracking/generate_data.py
 python manage.py import_csv
 
-# 6. Start the development server
+# 3. Start the Django development server
 python manage.py runserver
 ```
 
-Open `http://127.0.0.1:8000/` to navigate between **Brew Buddy** (`/brew-buddy/`) and **Order Tracking** (`/order-tracking/`).
+Open `http://127.0.0.1:8000/` in your browser:
+- **Dashboard:** `http://127.0.0.1:8000/`
+- **Brew Buddy AI:** `http://127.0.0.1:8000/brew-buddy/`
+- **Order Tracking:** `http://127.0.0.1:8000/order-tracking/`
+- **Customer Support:** `http://127.0.0.1:8000/customer-support/`
 
-## Useful Commands
-- Run all automated tests: `python manage.py test -v 2`
-- Run Django system checks: `python manage.py check`
-- Run Part B evaluation: `python eval/run_eval.py`
-- Interactive manual grading against `eval/expected.md`: `python eval/run_eval.py --grade`
-- Recompute evaluation summary after grading: `python eval/run_eval.py --summarize`
-- Import custom CSVs: `python manage.py import_csv --orders path\to\orders.csv --tickets path\to\tickets.csv`
+### Useful Commands
+- System check: `python manage.py check`
+- Automated tests: `python manage.py test -v 2`
+- Part B 15-question evaluation: `python eval/run_eval.py`
+- Manual grading & summary: `python eval/run_eval.py --grade` and `python eval/run_eval.py --summarize`
 
-## Part B Evaluation Results
+## Knowledge Base Explanation
+- Stored as **15** individual JSON files under `brew_buddy/kb/` (`01_store_hours.json` through `15_contact_escalation.json`).
+- Loaded and schema-validated on startup/query by `brew_buddy/kb_loader.py` (`id`, `title`, `category`, `keywords`, `content`, unique IDs).
+- `brew_buddy/retrieval.py` scores entries using phrase matches, keyword matches, title/category hits, and Hinglish aliases (`HINGLISH_ALIASES`), then filters with `MIN_RELEVANCE_SCORE = 3.0` and `RELATIVE_SCORE_RATIO = 0.40` (max top 3 entries) so unrelated KB entries are excluded.
 
-Evaluation runs the 15 questions in `eval/questions.txt` through both `brew_buddy/baseline.py` and `brew_buddy/improved.py`, generating `eval/results_baseline.json`, `eval/results_improved.json`, and `eval/evaluation_summary.json`.
+## Gemini API Integration
+- Handled exclusively through `brew_buddy/llm_service.py` using `google.genai.Client` (`gemini-3.5-flash-lite` default).
+- Reads `GEMINI_API_KEY` via `python-dotenv` and extracts actual `prompt_token_count`, `candidates_token_count`, and elapsed `latency_ms` from live API responses.
+- Automatically switches to `MOCK` mode (`input_tokens: None`, `output_tokens: None`) when no API key is configured, never fabricating usage metrics.
 
-### Current Run Status: MOCK Mode
-No `GEMINI_API_KEY` is configured in `.env`, so all LLM calls ran in `MOCK` mode (`api_configured: false`). All LLM token, cost, and latency metrics are marked unavailable rather than estimated, and quality scores remain pending manual grading against `eval/expected.md`.
+## Evaluation Results
+Evaluation runs the 15 questions in `eval/questions.txt` through both `brew_buddy/baseline.py` (full KB) and `brew_buddy/improved.py` (top-3 retrieval + guardrails), graded against `eval/expected.md`.
 
-| Metric | Baseline (`baseline.py`) | Improved (`improved.py`) |
-|---|---|---|
-| Questions Evaluated | 15 | 15 |
-| Execution Breakdown | 15 `MOCK` | 12 `MOCK`, 3 `GUARDRAIL` |
-| Average Input Tokens | Unavailable (`MOCK` mode) | Unavailable (`MOCK` mode) |
-| Average Output Tokens | Unavailable (`MOCK` mode) | Unavailable (`MOCK` mode) |
-| Estimated Cost / 1,000 Questions (`gemini-2.5-flash` @ \$0.30/1M in, \$2.50/1M out) | Unavailable (`MOCK` mode) | Unavailable (`MOCK` mode) |
-| Average Latency (ms) | Unavailable (`MOCK` mode) | Unavailable (`MOCK` mode) |
-| Good Answers (out of 15) | Pending manual grading | Pending manual grading |
+| Metric | Baseline (`baseline.py`) | Improved — Before | Improved — After |
+|---|---|---|---|
+| Questions Evaluated | 15 | 15 | 15 |
+| Execution Breakdown | 15 `API`, 0 errors | 11 `API`, 3 `GUARDRAIL`, 1 `API_ERROR` | 12 `API`, 3 `GUARDRAIL`, 0 errors |
+| Average Input Tokens | 1,346.60 | 310.13 | 273.27 |
+| Average Output Tokens | 59.93 | 43.00 | 46.33 |
+| Estimated Cost / 1,000 Questions (`gemini-3.5-flash-lite` @ \$0.30/1M in, \$2.50/1M out) | \$0.5538 | \$0.2005 | \$0.1978 |
+| Average API Latency (ms) | 7,206.98 | 3,367.68 | 6,807.15 *(0 ms on 3 guardrails)* |
+| Good Answers (`eval/expected.md`) | 15/15 | 14/15 (1 transient `503`) | 15/15 |
 
-## Known Limitations
-- **MOCK Mode Active:** Live Gemini API calls and live token/cost/latency measurements were not collected because `GEMINI_API_KEY` is not set in `.env`. API token/latency tracking was tested using a mocked `google-genai` client.
-- **Unverified Assignment Reference Files:** Neither the assignment PDF nor original `orders.csv` / `tickets.csv` files were present in the workspace, so standard sample Daily Brew KB entries, baseline prompt wording, and sample CSV datasets were authored to match all stated requirements.
-- **Keyword Retrieval Scope:** `brew_buddy/retrieval.py` uses deterministic keyword/alias scoring rather than vector embeddings; unseen Hinglish slang not in `HINGLISH_ALIASES` relies on shared English nouns or the LLM when API mode is enabled.
-- **Python 3.14 + Django 4.2.30 Test Client Note:** Django's `test.Client` template signal hits a Python 3.14 `copy(super())` bug on HTML renders, so HTML view tests use `RequestFactory` while JSON API tests use `Client` and live routes are verified against `runserver`.
+## Limitations
+- **No Automated Email/SMS Sending:** Suggested customer replies in `/customer-support/` are editable drafts with a **Copy Response** button; no SMTP or SMS gateway is configured.
+- **Free Tier Rate Limits:** Gemini free tier (`gemini-3.5-flash-lite`) enforces 15 requests/minute, so `eval/run_eval.py` paces live API calls by `4.2s` with retry on transient `429`/`503` responses.
+- **Stateless Single-Turn Backend:** `brew_buddy` does not persist multi-turn chat threads in SQLite; session follow-up context uses the client's `previous_question` within the active page.
+- **Unverified Original Assignment Artifacts:** Neither the original assignment PDF nor original `orders.csv`/`tickets.csv` files were present in the repository directory, so standard Daily Brew sample KB entries, baseline prompt, and sample CSV datasets were created to match all assignment requirements.
+- **Python 3.14 + Django 4.2.30 Test Client:** Django's `test.Client` template-copy signal hits a Python 3.14 `copy(super())` bug on HTML renders, so HTML view tests use `RequestFactory` while JSON APIs use `Client` and live routes are verified against `runserver`.
+
+## Screenshots
+Run `python manage.py runserver` and capture screenshots of the live UI pages if needed for your submission:
+- **Operations Dashboard:** `http://127.0.0.1:8000/`
+- **Brew Buddy AI:** `http://127.0.0.1:8000/brew-buddy/`
+- **Order Tracking:** `http://127.0.0.1:8000/order-tracking/`
+- **Customer Support:** `http://127.0.0.1:8000/customer-support/`

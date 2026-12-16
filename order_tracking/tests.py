@@ -250,8 +250,11 @@ class OrderTrackingBackendTests(TestCase):
         dash_html = views.index(self.factory.get(reverse('order_tracking:index')))
         self.assertEqual(dash_html.status_code, 200)
         self.assertIn(b'id="stat-total-orders">5<', dash_html.content)
-        self.assertIn(b'id="stat-open-tickets">3<', dash_html.content)
+        self.assertIn(b'id="stat-delivered-orders">1<', dash_html.content)
+        self.assertIn(b'id="stat-pending-orders">3<', dash_html.content)
         self.assertIn(b'id="stat-delayed-orders">1<', dash_html.content)
+        self.assertIn(b'data-nav="order-tracking"', dash_html.content)
+        self.assertIn(b'data-nav="customer-support"', dash_html.content)
 
         index_resp = views.index(self.factory.get(reverse('order_tracking:index'), {'q': 'ORD-A1'}))
         self.assertEqual(index_resp.status_code, 200)
@@ -260,14 +263,11 @@ class OrderTrackingBackendTests(TestCase):
         self.assertIn(b'badge-delivered', index_resp.content)
         self.assertIn(b'badge-packed', index_resp.content)
         self.assertIn(b'Delayed Shipment Warning:', index_resp.content)
-        self.assertIn(b'Multiple Open Tickets Warning:', index_resp.content)
-        self.assertIn(b'TKT-A1', index_resp.content)
-        self.assertIn(b'id="suggested-reply-textarea"', index_resp.content)
-        self.assertIn(b'No message has been sent', index_resp.content)
+        self.assertIn(b'Support &amp; Reply', index_resp.content)
 
         empty_resp = views.index(self.factory.get(reverse('order_tracking:index'), {'q': '9999999999'}))
         self.assertEqual(empty_resp.status_code, 200)
-        self.assertIn(b'No orders or support tickets matched', empty_resp.content)
+        self.assertIn(b'No orders matched', empty_resp.content)
 
         err_resp = views.index(self.factory.get(reverse('order_tracking:index'), {'q': ''}))
         self.assertEqual(err_resp.status_code, 200)
@@ -284,9 +284,122 @@ class OrderTrackingBackendTests(TestCase):
         self.assertEqual(dash_resp.status_code, 200)
         self.assertEqual(dash_resp.json()['total_orders'], 5)
 
+    def test_customer_support_module_independently(self):
+        support_url = reverse('customer_support')
+        page_resp = views.customer_support(self.factory.get(support_url))
+        self.assertEqual(page_resp.status_code, 200)
+        self.assertIn(b'id="support-open-tickets">3<', page_resp.content)
+        self.assertIn(b'id="support-pending-tickets">0<', page_resp.content)
+        self.assertIn(b'id="support-resolved-tickets">1<', page_resp.content)
+        self.assertIn(b'id="support-multi-tickets">1<', page_resp.content)
+        self.assertIn(b'Multiple Open Tickets Warning:', page_resp.content)
+        self.assertIn(b'TKT-A1', page_resp.content)
+        self.assertIn(b'id="suggested-reply-textarea"', page_resp.content)
+        self.assertIn(b'No message has been sent', page_resp.content)
+
+        filtered = views.customer_support(
+            self.factory.get(support_url, {'q': '9876543210', 'status': 'open', 'order_id': 'ORD-A1'})
+        )
+        self.assertEqual(filtered.status_code, 200)
+        self.assertIn(b'TKT-A1', filtered.content)
+        self.assertIn(b'BD100001', filtered.content)
+
+        update_url = reverse('update_ticket_status', args=['TKT-A1'])
+        update_resp = self.client.post(
+            update_url,
+            data='{"status": "pending"}',
+            content_type='application/json',
+        )
+        self.assertEqual(update_resp.status_code, 200)
+        payload = update_resp.json()
+        self.assertEqual(payload['status'], Ticket.STATUS_IN_PROGRESS)
+        self.assertEqual(payload['status_label'], 'Pending')
+        self.assertEqual(payload['ticket_counts']['open'], 2)
+        self.assertEqual(payload['ticket_counts']['pending'], 1)
+
+        bad_status = self.client.post(
+            update_url,
+            data='{"status": "bogus"}',
+            content_type='application/json',
+        )
+        self.assertEqual(bad_status.status_code, 400)
+
         reply_resp = self.client.get(reverse('order_tracking:suggest_reply_api'), {'order_id': 'ORD-A1'})
         self.assertEqual(reply_resp.status_code, 200)
         self.assertIn('BD100001', reply_resp.json()['draft_message'])
 
         missing_reply = self.client.get(reverse('order_tracking:suggest_reply_api'), {'order_id': 'DOES-NOT-EXIST'})
         self.assertEqual(missing_reply.status_code, 404)
+
+        create_url = reverse('create_ticket')
+        create_resp = self.client.post(
+            create_url,
+            data='{"customer_phone": "9820112233", "order_id": "ORD-B1", "subject": "Late delivery check", "description": "Checking shipment"}',
+            content_type='application/json',
+        )
+        self.assertEqual(create_resp.status_code, 201)
+        created = create_resp.json()
+        self.assertEqual(created['status'], Ticket.STATUS_OPEN)
+        self.assertEqual(created['order_id'], 'ORD-B1')
+
+        bad_ticket = self.client.post(
+            create_url,
+            data='{"customer_phone": "123", "subject": "Invalid"}',
+            content_type='application/json',
+        )
+        self.assertEqual(bad_ticket.status_code, 400)
+
+    def test_home_dashboard_uses_live_database_and_sidebar_nav(self):
+        from daily_brew.views import home as home_view
+
+        resp = home_view(self.factory.get('/'))
+        self.assertEqual(resp.status_code, 200)
+        self.assertIn(b'COFFEE. CARE. CONNECT.', resp.content)
+        self.assertIn(b'Operations Dashboard', resp.content)
+        self.assertIn(b'Revenue by Order Status', resp.content)
+        self.assertIn(b'Customer Support Overview', resp.content)
+        self.assertIn(b'id="dash-total-orders">5<', resp.content)
+        self.assertIn(b'id="dash-delivered-orders">1<', resp.content)
+        self.assertIn(b'id="dash-pending-orders">3<', resp.content)
+        self.assertIn(b'id="dash-open-tickets">3<', resp.content)
+        self.assertIn(b'id="recent-orders-table"', resp.content)
+        self.assertIn(b'Brew Buddy AI', resp.content)
+        self.assertIn(b'data-nav="order-tracking"', resp.content)
+        self.assertIn(b'data-nav="customer-support"', resp.content)
+        self.assertIn(b'data-nav="knowledge-base"', resp.content)
+        self.assertIn(b'data-nav="analytics"', resp.content)
+        self.assertIn(b'data-nav="products"', resp.content)
+        self.assertIn(b'data-nav="settings"', resp.content)
+        self.assertIn(b'ORD-A3', resp.content)
+        self.assertIn(b'TKT-B1', resp.content)
+
+    def test_management_sidebar_pages_render_real_data(self):
+        from daily_brew import views as db_views
+
+        kb_resp = db_views.knowledge_base_view(self.factory.get('/knowledge-base/'))
+        self.assertEqual(kb_resp.status_code, 200)
+        self.assertIn(b'Store Hours and Locations', kb_resp.content)
+
+        an_resp = db_views.analytics_view(self.factory.get('/analytics/'))
+        self.assertEqual(an_resp.status_code, 200)
+        self.assertIn(b'Revenue Breakdown by Status', an_resp.content)
+
+        pr_resp = db_views.products_view(self.factory.get('/products/'))
+        self.assertEqual(pr_resp.status_code, 200)
+        self.assertIn(b'Arabica 250g', pr_resp.content)
+
+        st_resp = db_views.settings_view(self.factory.get('/settings/'))
+        self.assertEqual(st_resp.status_code, 200)
+        self.assertIn(b'Application Configuration', st_resp.content)
+
+    def test_home_dashboard_empty_states(self):
+        from daily_brew.views import home as home_view
+
+        Ticket.objects.all().delete()
+        Order.objects.all().delete()
+        resp = home_view(self.factory.get('/'))
+        self.assertEqual(resp.status_code, 200)
+        self.assertIn(b'id="dash-total-orders">0<', resp.content)
+        self.assertIn(b'No orders found in the database yet.', resp.content)
+        self.assertIn(b'No support tickets found in the database.', resp.content)
+        self.assertIn(b'No delayed shipments right now.', resp.content)

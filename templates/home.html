@@ -1,24 +1,322 @@
 {% extends 'base.html' %}
 
-{% block title %}Daily Brew — Home{% endblock %}
+{% block title %}Dashboard — Daily Brew{% endblock %}
+{% block page_title %}Operations Dashboard{% endblock %}
+{% block page_subtitle %}Live overview of Daily Brew orders, revenue, customer support, and Brew Buddy AI{% endblock %}
 
 {% block content %}
-<section class="hero">
-    <h1>Welcome to Daily Brew</h1>
-    <p>Choose a module below to get started with customer support or order management.</p>
+<section class="card overview-banner" aria-label="Dashboard overview">
+    <div>
+        <span class="badge">Live SQLite Snapshot &middot; {{ as_of_date }}</span>
+        <h2 class="overview-heading">Daily Brew Support &amp; Operations Overview</h2>
+        <p class="muted-note">
+            Monitoring {{ stats.total_orders }} orders (Rs. {{ stats.total_revenue|floatformat:2 }} total) and {{ stats.total_tickets }} support tickets.
+        </p>
+    </div>
+    <div class="overview-actions">
+        <a class="btn btn-accent" href="{% url 'brew_buddy:index' %}">Launch Brew Buddy AI</a>
+        <a class="btn btn-secondary" href="{% url 'order_tracking:index' %}">Open Order Tracking</a>
+        <a class="btn btn-secondary" href="{% url 'customer_support' %}">Open Customer Support</a>
+    </div>
 </section>
 
-<section class="module-grid" aria-label="Application modules">
+<section class="stats-grid" aria-label="Dashboard summary cards">
+    <article class="card stat-card">
+        <div class="stat-body">
+            <span class="stat-label">Total Orders</span>
+            <strong class="stat-value" id="dash-total-orders">{{ stats.total_orders }}</strong>
+            <span class="stat-sub">Rs. {{ stats.total_revenue|floatformat:2 }} gross value</span>
+        </div>
+        <span class="stat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                <path d="M3 6h18"/>
+                <path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+        </span>
+    </article>
+
+    <article class="card stat-card">
+        <div class="stat-body">
+            <span class="stat-label">Delivered Orders</span>
+            <strong class="stat-value" id="dash-delivered-orders">{{ stats.delivered_orders }}</strong>
+            <span class="stat-sub">Completed deliveries</span>
+        </div>
+        <span class="stat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+        </span>
+    </article>
+
+    <article class="card stat-card">
+        <div class="stat-body">
+            <span class="stat-label">Pending Orders</span>
+            <strong class="stat-value" id="dash-pending-orders">{{ stats.pending_orders }}</strong>
+            <span class="stat-sub">{{ stats.delayed_orders_count }} shipped &gt;7 days</span>
+        </div>
+        <span class="stat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+            </svg>
+        </span>
+    </article>
+
+    <article class="card stat-card">
+        <div class="stat-body">
+            <span class="stat-label">Support Tickets</span>
+            <strong class="stat-value {% if stats.open_tickets > 0 %}stat-value-warn{% endif %}" id="dash-open-tickets">{{ stats.open_tickets }}</strong>
+            <span class="stat-sub">Open of {{ stats.total_tickets }} total</span>
+        </div>
+        <span class="stat-icon stat-icon-warn" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+        </span>
+    </article>
+</section>
+
+<section class="module-grid" aria-label="Sales and revenue charts">
     <article class="card">
-        <h2>Brew Buddy</h2>
-        <p>AI-powered customer support assistant backed by our coffee shop knowledge base.</p>
-        <a class="btn" href="{% url 'brew_buddy:index' %}">Open Brew Buddy</a>
+        <div class="card-header mb-sm">
+            <div>
+                <h2 class="card-title">Revenue by Order Status</h2>
+                <p class="muted-note">Live SQLite revenue distribution across fulfillment stages</p>
+            </div>
+            <span class="badge">Rs. {{ charts.total_revenue|floatformat:2 }}</span>
+        </div>
+
+        {% if stats.total_orders > 0 %}
+            <div class="bar-chart-list">
+                {% for bar in charts.revenue_bars %}
+                    <div class="bar-row">
+                        <div class="bar-meta">
+                            <span><strong>{{ bar.label }}</strong> ({{ bar.count }} orders)</span>
+                            <span>Rs. {{ bar.revenue|floatformat:2 }}</span>
+                        </div>
+                        <div class="bar-track">
+                            <div
+                                class="bar-fill {% if bar.status == 'shipped' %}bar-fill-secondary{% elif bar.status == 'packed' %}bar-fill-gold{% elif bar.status == 'returned' %}bar-fill-coral{% endif %}"
+                                style="width: {{ bar.pct }}%;"
+                            ></div>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="empty-state">No order revenue data available yet.</div>
+        {% endif %}
     </article>
 
     <article class="card">
-        <h2>Order Tracking</h2>
-        <p>Search orders, review customer order history, and manage customer support requests.</p>
-        <a class="btn" href="{% url 'order_tracking:index' %}">Open Order Tracking</a>
+        <div class="card-header mb-sm">
+            <div>
+                <h2 class="card-title">Recent Daily Sales</h2>
+                <p class="muted-note">Order revenue across the latest active dates in SQLite</p>
+            </div>
+            <a href="{% url 'analytics' %}" class="chip">Full Analytics &rarr;</a>
+        </div>
+
+        {% if charts.daily_bars %}
+            <div class="daily-columns" role="img" aria-label="Daily sales revenue bar chart">
+                {% for day in charts.daily_bars %}
+                    <div class="daily-col" title="{{ day.date }}: Rs. {{ day.revenue|floatformat:2 }} ({{ day.count }} orders)">
+                        <span class="daily-col-val">{{ day.count }}</span>
+                        <div class="daily-col-track">
+                            <div class="daily-col-fill" style="height: {{ day.pct }}%;"></div>
+                        </div>
+                        <span class="daily-col-label">{{ day.date }}</span>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="empty-state">No daily sales history available yet.</div>
+        {% endif %}
     </article>
+</section>
+
+<section class="module-grid-3" aria-label="Quick access modules">
+    <article class="card quick-card">
+        <div>
+            <div class="quick-card-head">
+                <span class="stat-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                </span>
+                <div>
+                    <h2 class="card-title">Brew Buddy AI</h2>
+                    <span class="badge {% if api_configured %}badge-api{% else %}badge-mock{% endif %}">
+                        {% if api_configured %}Gemini API Active{% else %}MOCK Mode{% endif %} &middot; {{ stats.kb_count }} KB Docs
+                    </span>
+                </div>
+            </div>
+            <p>Answer customer questions using top-3 keyword retrieval, grounded prompts, and safety guardrails.</p>
+        </div>
+        <div>
+            <a class="btn btn-accent" href="{% url 'brew_buddy:index' %}">Open Brew Buddy AI</a>
+        </div>
+    </article>
+
+    <article class="card quick-card">
+        <div>
+            <div class="quick-card-head">
+                <span class="stat-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"/>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                </span>
+                <div>
+                    <h2 class="card-title">Order Tracking</h2>
+                    <span class="badge {% if stats.delayed_orders_count > 0 %}badge-warning{% endif %}">{{ stats.delayed_orders_count }} Delayed Alerts</span>
+                </div>
+            </div>
+            <p>Search orders by customer phone, Order ID, or AWB, view newest-first history, and inspect delayed shipments.</p>
+        </div>
+        <div>
+            <a class="btn" href="{% url 'order_tracking:index' %}">Open Order Tracking</a>
+        </div>
+    </article>
+
+    <article class="card quick-card">
+        <div>
+            <div class="quick-card-head">
+                <span class="stat-icon stat-icon-warn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+                        <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+                    </svg>
+                </span>
+                <div>
+                    <h2 class="card-title">Customer Support</h2>
+                    <span class="badge badge-ticket-open">{{ stats.open_tickets }} Open Tickets</span>
+                </div>
+            </div>
+            <p>Manage Open, Pending, and Resolved tickets, spot multiple-ticket alerts, and edit suggested customer replies.</p>
+        </div>
+        <div>
+            <a class="btn" href="{% url 'customer_support' %}">Open Customer Support</a>
+        </div>
+    </article>
+</section>
+
+<section class="card" aria-label="Customer support overview">
+    <div class="card-header">
+        <div>
+            <h2 class="card-title">Customer Support Overview</h2>
+            <p class="muted-note">Live ticket breakdown and priority delay alerts from SQLite</p>
+        </div>
+        <a href="{% url 'customer_support' %}" class="btn btn-secondary btn-sm">Open Customer Support</a>
+    </div>
+
+    <div class="support-pills">
+        <span class="badge badge-ticket-open">Open: {{ stats.open_tickets }}</span>
+        <span class="badge badge-ticket-in_progress">Pending: {{ stats.in_progress_tickets }}</span>
+        <span class="badge badge-ticket-resolved">Resolved: {{ stats.resolved_tickets }}</span>
+        <span class="badge badge-warning">Delayed &gt;7d: {{ stats.delayed_orders_count }}</span>
+        <span class="badge">Multi-Ticket Customers: {{ stats.multi_open_count }}</span>
+    </div>
+
+    <div class="module-grid mt-md">
+        <div>
+            <h3 class="section-subtitle mt-0">Recent Support Tickets</h3>
+            {% if recent_tickets %}
+                <ul class="alert-list">
+                    {% for ticket in recent_tickets %}
+                        <li>
+                            <div>
+                                <a href="{% url 'customer_support' %}?q={{ ticket.customer_phone }}{% if ticket.order %}&amp;order_id={{ ticket.order.order_id }}{% endif %}">{{ ticket.ticket_id }}</a>
+                                <span>&mdash; {{ ticket.subject }}</span>
+                                <div class="cell-sub">
+                                    {{ ticket.customer_phone }}{% if ticket.order %} &middot; {{ ticket.order.order_id }}{% endif %}
+                                </div>
+                            </div>
+                            <span class="badge badge-ticket-{{ ticket.status }}">{{ ticket.status|upper }}</span>
+                        </li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <div class="empty-state">No support tickets found in the database.</div>
+            {% endif %}
+        </div>
+
+        <div>
+            <h3 class="section-subtitle mt-0">Priority Delayed Shipments (&gt;7 Days)</h3>
+            {% if delayed_preview %}
+                <ul class="alert-list">
+                    {% for item in delayed_preview %}
+                        <li>
+                            <div>
+                                <a href="{% url 'order_tracking:index' %}?q={{ item.order_id }}&amp;type=order_id">{{ item.order_id }}</a>
+                                <div class="cell-sub">{{ item.customer_phone }} &middot; {{ item.courier|default:"No courier" }} {{ item.awb }}</div>
+                            </div>
+                            <span class="badge badge-warning">{{ item.days_in_transit }}d delayed</span>
+                        </li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <div class="empty-state">No delayed shipments right now.</div>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+<section class="card" aria-label="Recent orders">
+    <div class="card-header">
+        <div>
+            <h2 class="card-title">Recent Orders</h2>
+            <p class="muted-note">Newest orders pulled directly from SQLite</p>
+        </div>
+        <a href="{% url 'order_tracking:index' %}" class="btn btn-secondary btn-sm">View All in Tracking</a>
+    </div>
+
+    {% if recent_orders %}
+        <div class="table-responsive">
+            <table class="orders-table" id="recent-orders-table">
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Courier / AWB</th>
+                        <th>Amount</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for order in recent_orders %}
+                        <tr>
+                            <td>
+                                <strong>{{ order.order_id }}</strong>
+                                <div class="cell-sub">{{ order.items_summary }}</div>
+                            </td>
+                            <td>
+                                {{ order.customer_name }}
+                                <div class="cell-sub">{{ order.customer_phone }}</div>
+                            </td>
+                            <td>{{ order.order_date|date:"Y-m-d" }}</td>
+                            <td><span class="badge badge-{{ order.status }}">{{ order.status|upper }}</span></td>
+                            <td>
+                                {{ order.courier|default:"—" }}
+                                {% if order.awb %}<div class="cell-sub">{{ order.awb }}</div>{% endif %}
+                            </td>
+                            <td>Rs. {{ order.total_amount }}</td>
+                            <td>
+                                <a class="chip" href="{% url 'order_tracking:index' %}?q={{ order.order_id }}&amp;type=order_id">Inspect</a>
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <div class="empty-state">
+            No orders found in the database yet. Run <code>python manage.py import_csv</code> to load order records.
+        </div>
+    {% endif %}
 </section>
 {% endblock %}

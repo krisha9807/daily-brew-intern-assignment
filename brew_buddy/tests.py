@@ -168,13 +168,15 @@ class BrewBuddyViewsTests(TestCase):
         with patch.dict('os.environ', {'GEMINI_API_KEY': ''}, clear=False):
             get_resp = views.index(self.factory.get(url))
             self.assertEqual(get_resp.status_code, 200)
-            self.assertIn(b'Brew Buddy', get_resp.content)
+            self.assertIn(b'Welcome to Brew Buddy', get_resp.content)
+            self.assertIn(b'Knowledge Base (15 articles)', get_resp.content)
 
             post_resp = views.index(
                 self.factory.post(url, {'question': 'What are your weekend store hours?'})
             )
             self.assertEqual(post_resp.status_code, 200)
             self.assertIn(b'7:00 AM', post_resp.content)
+            self.assertIn(b'chat-bubble-ai', post_resp.content)
 
     def test_chatbot_json_endpoint(self):
         url = reverse('brew_buddy:ask')
@@ -282,3 +284,67 @@ class EvaluationScriptTests(TestCase):
             updated = summarize_existing(b_path, i_path, s_path)
             self.assertEqual(updated['improved']['good_answers'], '14/15')
             self.assertIsNone(updated['baseline']['good_answers'])
+
+
+class ImprovedBrewBuddyEnhancementsTests(TestCase):
+    def test_retrieval_confidence_filters_unrelated_entries(self):
+        results = retrieve_top_k('What are your weekend store hours and cafe locations?', k=3)
+        self.assertEqual([entry['id'] for entry in results], ['store-hours'])
+
+    def test_greeting_returns_helpful_response_without_llm_call(self):
+        res = ask_improved('Hello Brew Buddy!', force_mock=True)
+        self.assertEqual(res['mode'], 'GUARDRAIL')
+        self.assertIn('greeting', res['flags'])
+        self.assertIn('order id', res['answer'].lower())
+
+        hinglish_res = ask_improved('Namaste', force_mock=True)
+        self.assertEqual(hinglish_res['mode'], 'GUARDRAIL')
+        self.assertIn('hinglish', hinglish_res['flags'])
+        self.assertIn('namaste', hinglish_res['answer'].lower())
+
+    def test_unknown_fallback_asks_clarification_question(self):
+        res = ask_improved('Do you sell solar ceramic tumblers?', force_mock=True)
+        self.assertEqual(res['mode'], 'GUARDRAIL')
+        self.assertIn('unknown', res['flags'])
+        self.assertIn('clarify', res['answer'].lower())
+
+    def test_follow_up_question_uses_previous_question_context(self):
+        res = ask_improved(
+            'What about large?',
+            previous_question='How much does a regular Cafe Latte cost?',
+            force_mock=True,
+        )
+        self.assertIn('follow_up', res['flags'])
+        self.assertIn('espresso-menu', [e['id'] for e in res['retrieved_entries']])
+
+    def test_order_status_lookup_from_sqlite_without_inventing(self):
+        from datetime import date
+        from decimal import Decimal
+        from order_tracking.models import Order
+
+        Order.objects.create(
+            order_id='ORD-9001',
+            customer_name='Kavya Patel',
+            customer_phone='9876500001',
+            items_summary='Cafe Latte x2',
+            total_amount=Decimal('480.00'),
+            status=Order.STATUS_SHIPPED,
+            courier='BlueDart',
+            awb='BD9001001',
+            order_date=date(2026, 12, 14),
+            shipped_date=date(2026, 12, 15),
+        )
+
+        found_res = ask_improved('Where is my order ORD-9001?', force_mock=True)
+        self.assertIn('order_lookup', found_res['flags'])
+        self.assertIn('ORD-9001', found_res['answer'])
+        self.assertIn('BD9001001', found_res['answer'])
+
+        missing_res = ask_improved('Check status of ORD-9999', force_mock=True)
+        self.assertEqual(missing_res['mode'], 'GUARDRAIL')
+        self.assertIn('order_not_found', missing_res['flags'])
+
+        no_id_res = ask_improved('Where is my order?', force_mock=True)
+        self.assertEqual(no_id_res['mode'], 'GUARDRAIL')
+        self.assertIn('clarification_needed', no_id_res['flags'])
+        self.assertIn('order id', no_id_res['answer'].lower())
