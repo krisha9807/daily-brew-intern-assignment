@@ -120,7 +120,18 @@ function initBrewBuddy() {
         const inTok = data.input_tokens !== null && data.input_tokens !== undefined ? data.input_tokens : 'N/A';
         const outTok = data.output_tokens !== null && data.output_tokens !== undefined ? data.output_tokens : 'N/A';
         const lat = data.latency_ms !== undefined ? `${data.latency_ms} ms` : 'N/A';
-        meta.innerHTML = `<span>Input tokens: <strong>${inTok}</strong></span><span>Output tokens: <strong>${outTok}</strong></span><span>Latency: <strong>${lat}</strong></span>`;
+        [
+            ['Input tokens: ', String(inTok)],
+            ['Output tokens: ', String(outTok)],
+            ['Latency: ', String(lat)],
+        ].forEach(([label, val]) => {
+            const span = document.createElement('span');
+            span.appendChild(document.createTextNode(label));
+            const strong = document.createElement('strong');
+            strong.textContent = val;
+            span.appendChild(strong);
+            meta.appendChild(span);
+        });
 
         const kbTags = document.createElement('div');
         kbTags.className = 'kb-tags';

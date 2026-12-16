@@ -1,12 +1,37 @@
-# AI-Assisted Development Session Log
+# Chronological AI Development Summary (Reconstructed Index)
+
+> **Important Source Note:** This file is a reconstructed milestone index summarizing recorded engineering events across tools. For the authentic chronological prompt-and-tool transcript, see [antigravity_transcript.md](antigravity_transcript.md).
 
 - **Project:** `daily-brew-intern-assignment`
-- **Date:** 2026-12-16
-- **Stack:** Python 3.14.7, Django 4.2.30, SQLite, HTML/CSS/vanilla JavaScript, `google-genai` 2.21.0
+- **Primary Development Date:** `2026-12-16`
+- **Git Commits Verified in Repo:** `6d6f6dd` (`11:15:48 +0530`), `f737192` (`13:49:05 +0530`), `5666288` (version 1)
 
-## Work Log
-1. **Project Setup:** Created Django project `daily_brew` and apps `brew_buddy` and `order_tracking`, configured `.env` loading via `python-dotenv`, added `requirements.txt`, `.env.example`, `.gitignore`, and `AGENTS.md`, ran initial migrations, and verified HTTP `200` on `/` and static assets.
-2. **Part B — Brew Buddy:** Checked workspace for assignment PDF (not present); implemented 15 sample KB JSON files under `brew_buddy/kb/`, schema loader/validator (`kb_loader.py`), top-3 keyword retrieval (`retrieval.py`), separate `baseline.py` and `improved.py` pipelines, `llm_service.py` with `MOCK` fallback, `/brew-buddy/` UI, and 18 unit tests. Caught and fixed `MIN_RELEVANCE_SCORE` threshold bug (`test_unknown_question_triggers_guardrail`) and Python 3.14 `test.Client` template-copy error (`RequestFactory` fix).
-3. **Part B — Evaluation:** Verified `gemini-2.5-flash` standard paid-tier pricing (`$0.30` / 1M input, `$2.50` / 1M output) from `ai.google.dev`; created `eval/questions.txt` (15 questions), `eval/expected.md`, and `eval/run_eval.py` with `--grade` and `--summarize` support. Generated `results_baseline.json`, `results_improved.json`, and `evaluation_summary.json` with LLM metrics marked unavailable in `MOCK` mode.
-4. **Part C — Database, Backend & Frontend:** Checked workspace for `orders.csv` / `tickets.csv` (not present); created `Order` and `Ticket` models with 4 SQLite indexes, sample CSVs, reproducible `generate_data.py` (1,000 orders, 160 tickets), safe `import_csv` command, `services.py` (phone/order ID/AWB search sorted newest first, 4 editable suggested reply drafts, date-based >7-day delay alerts, >1 open ticket alerts, live ORM dashboard metrics), responsive Support Dashboard UI, and 11 `order_tracking` tests.
-5. **Final Audit:** Scanned 69 workspace files for exposed API keys/secrets (0 exposed secrets found), completed `README.md`, `AGENTS.md`, `AI_NOTES.md`, and `ai-logs/`.
+## Recorded Milestones
+
+1. **Django Project & Dual-App Scaffolding** *(Antigravity, ~05:54–05:59 UTC)*
+   - Created `daily_brew`, `brew_buddy`, `order_tracking`, `requirements.txt`, `.env.example`, `.gitignore`, `AGENTS.md`, and initial home routing.
+   - Configured SQLite (`db.sqlite3`) and initial migrations.
+
+2. **Part B — Knowledge Base, Retrieval, Guardrails & Gemini SDK** *(Antigravity, ~05:59–06:03 UTC & ~09:30 UTC)*
+   - Authored 15 structured JSON KB articles in `brew_buddy/kb/` (`01_store_hours.json` through `15_contact_escalation.json`).
+   - Built separate `brew_buddy/baseline.py` (full KB prompt) and `brew_buddy/improved.py` (top-3 keyword/alias retrieval + guardrails), plus `brew_buddy/llm_service.py` using `google-genai` (`gemini-3.5-flash-lite`) with `MOCK` fallback.
+   - Added relevance thresholding (`MIN_RELEVANCE_SCORE = 3.0`, `RELATIVE_SCORE_RATIO = 0.40`), Hinglish aliases, SQLite live order lookup (`ORD-xxxx`, AWB, phone), and follow-up question context.
+
+3. **Part B — 15-Question Evaluation & Cost/Latency Measurement** *(Antigravity, ~06:03 UTC, ~09:40 UTC, ~10:12 UTC)*
+   - Built `eval/questions.txt` (15 prompts), `eval/expected.md`, and `eval/run_eval.py`.
+   - Caught a `429 RESOURCE_EXHAUSTED` Free Tier quota failure (`15 RPM` limit) when blasting baseline requests without pacing; added rate-limit pacing (`4.2s`) and `429`/`503` retry logic.
+   - Executed initial (`14/15` baseline, `11/15` improved) and clean (`15/15` baseline, `12 API + 3 GUARDRAIL` improved) live Gemini runs; recorded metrics in `eval/results_baseline.json`, `eval/results_improved.json`, and `eval/evaluation_summary.json`.
+
+4. **Part C — ORM Models, Reproducible Data & Order/Support Modules** *(Antigravity, ~06:05–06:10 UTC & ~09:12–09:17 UTC)*
+   - Defined `Order` and `Ticket` models with 4 explicit SQLite indexes (`customer_phone`, `order_id`, `awb`, ticket `customer_phone`).
+   - Built `order_tracking/generate_data.py` (`1,000` orders, `160` tickets preserving sample records) and safe `import_csv` management command.
+   - Implemented `order_tracking/services.py` (newest-first lookup, `>7`-day date-calculated shipment delay alerts, `>1` open ticket alerts, 4 draft-only reply generators).
+   - User directed keeping **Order Tracking** (`/order-tracking/`) and **Customer Support** (`/customer-support/`) as separate modules rather than merging them.
+
+5. **UI/UX Redesign & Responsive Polish** *(Antigravity ~08:24–08:55 UTC + External UI Redesign Session in `../REDESIGN_REPORT.md` ~16:39 IST)*
+   - Upgraded from bare templates to a responsive SaaS dashboard layout with persistent sidebar navigation (`8` routes), KPI cards, charts, ticket queues, and `Brew Buddy` chat bubbles.
+   - An external container session documented in `../REDESIGN_REPORT.md` applied the slate/teal (`#172A3A` / `#22B8A6` / `#F2F6F8`) palette and captured 4 PNG screenshots under `../screenshots/` (no raw chat log from that external tool was supplied).
+
+6. **End-to-End Testing, Security Fixes & Final Audit** *(Antigravity, ~10:22–11:50 UTC)*
+   - Audited all routes (`200`), Django checks (`0 issues`), `41` unit tests (`OK`), JS XSS (`meta.innerHTML` -> `textContent`), and exception key redaction (`[REDACTED]` in `brew_buddy/llm_service.py`).
+   - Expanded `AGENTS.md`, `AI_NOTES.md`, `ai-logs/`, and `README.md` with verified repository facts and transparent API cost accounting.

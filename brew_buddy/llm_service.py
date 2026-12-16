@@ -129,6 +129,9 @@ def generate_response(
         }
     except Exception as exc:
         latency_ms = round((time.perf_counter() - start) * 1000.0, 2)
+        err_msg = str(exc)
+        if resolved_key:
+            err_msg = err_msg.replace(resolved_key, '[REDACTED]')
         return {
             'text': 'Unable to complete the Gemini API request right now. Please check your API key or try again.',
             'mode': 'API_ERROR',
@@ -136,5 +139,5 @@ def generate_response(
             'input_tokens': None,
             'output_tokens': None,
             'latency_ms': latency_ms,
-            'error': str(exc),
+            'error': err_msg,
         }

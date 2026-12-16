@@ -141,7 +141,7 @@ class GuardrailAndLLMServiceTests(TestCase):
 
     def test_api_error_surfaces_cleanly(self):
         def failing_call(**kwargs):
-            raise RuntimeError('Simulated API failure')
+            raise RuntimeError('Simulated API failure for key secret-key-123')
 
         fake_client = SimpleNamespace(
             models=SimpleNamespace(generate_content=failing_call)
@@ -149,13 +149,15 @@ class GuardrailAndLLMServiceTests(TestCase):
         res = generate_response(
             system_prompt='sys',
             user_prompt='usr',
-            api_key='fake-non-placeholder-key',
+            api_key='secret-key-123',
             client=fake_client,
         )
         self.assertEqual(res['mode'], 'API_ERROR')
         self.assertIsNone(res['input_tokens'])
         self.assertIsNone(res['output_tokens'])
         self.assertIn('Simulated API failure', res['error'])
+        self.assertNotIn('secret-key-123', res['error'])
+        self.assertIn('[REDACTED]', res['error'])
 
 
 class BrewBuddyViewsTests(TestCase):
