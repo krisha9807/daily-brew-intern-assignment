@@ -1,0 +1,255 @@
+{% extends 'base.html' %}
+
+{% block title %}Order Tracking — Daily Brew{% endblock %}
+
+{% block content %}
+<section class="module-header">
+    <h1>Daily Brew Support Dashboard</h1>
+    <p>Live order lookup, delay &amp; ticket alerts, customer order history, and editable reply drafts.</p>
+    <a class="back-link" href="{% url 'home' %}">&larr; Back to Home</a>
+</section>
+
+<section class="stats-grid" aria-label="Live dashboard summary">
+    <article class="card stat-card">
+        <span class="stat-label">Total Orders</span>
+        <strong class="stat-value" id="stat-total-orders">{{ dashboard.total_orders }}</strong>
+    </article>
+    <article class="card stat-card">
+        <span class="stat-label">Open Tickets</span>
+        <strong class="stat-value" id="stat-open-tickets">{{ dashboard.open_tickets }}</strong>
+    </article>
+    <article class="card stat-card">
+        <span class="stat-label">Delayed Orders (&gt;7 days)</span>
+        <strong class="stat-value stat-value-warn" id="stat-delayed-orders">{{ dashboard.delayed_orders_count }}</strong>
+    </article>
+    <article class="card stat-card">
+        <span class="stat-label">Customers w/ &gt;1 Open Tickets</span>
+        <strong class="stat-value" id="stat-multi-tickets">{{ dashboard.customers_multiple_open_tickets_count }}</strong>
+    </article>
+</section>
+
+<section class="card chat-panel">
+    <form
+        id="order-search-form"
+        method="get"
+        action="{% url 'order_tracking:index' %}"
+        data-search-api="{% url 'order_tracking:search_api' %}"
+        data-reply-api="{% url 'order_tracking:suggest_reply_api' %}"
+        class="search-form"
+    >
+        <div class="form-group">
+            <label for="order-search-input">Search by Customer Phone, Order ID, or AWB</label>
+            <div class="search-row">
+                <input
+                    id="order-search-input"
+                    type="text"
+                    name="q"
+                    value="{{ query }}"
+                    placeholder="Enter phone (e.g. 9876543210), Order ID, or AWB"
+                    required
+                >
+                <select id="order-search-type" name="type" aria-label="Search type">
+                    <option value="auto" {% if search_type == 'auto' %}selected{% endif %}>Auto Detect</option>
+                    <option value="phone" {% if search_type == 'phone' %}selected{% endif %}>Customer Phone</option>
+                    <option value="order_id" {% if search_type == 'order_id' %}selected{% endif %}>Order ID</option>
+                    <option value="awb" {% if search_type == 'awb' %}selected{% endif %}>AWB</option>
+                </select>
+                <button type="submit" class="btn" id="order-search-btn">Search</button>
+                <a href="{% url 'order_tracking:index' %}" class="chip reset-link" id="order-reset-btn">Clear</a>
+            </div>
+        </div>
+    </form>
+
+    <div id="order-loading" class="status-banner hidden" role="status" aria-live="polite">
+        Searching orders and support tickets...
+    </div>
+
+    <div id="order-error" class="alert alert-error {% if not error_message %}hidden{% endif %}" role="alert">
+        {{ error_message }}
+    </div>
+
+    <div id="order-empty" class="alert alert-info {% if not search_result or search_result.found %}hidden{% endif %}" role="status">
+        No orders or support tickets matched <strong id="empty-query-label">{{ search_result.query|default:'' }}</strong>.
+    </div>
+</section>
+
+<section id="order-results" class="card answer-panel {% if not search_result or not search_result.found %}hidden{% endif %}" aria-live="polite">
+    <div class="answer-header">
+        <div>
+            <h2 id="customer-heading">
+                {% if search_result and search_result.found %}
+                    {{ search_result.customer_name|default:"Customer" }} ({{ search_result.customer_phone }})
+                {% endif %}
+            </h2>
+            <p class="muted-note" id="customer-match-meta">
+                {% if search_result and search_result.found %}
+                    Matched via {{ search_result.resolved_by }}{% if search_result.matched_order_id %} &middot; Order {{ search_result.matched_order_id }}{% endif %}
+                {% endif %}
+            </p>
+        </div>
+        <span class="badge" id="customer-order-count">
+            {% if search_result and search_result.found %}{{ search_result.orders|length }} order(s){% endif %}
+        </span>
+    </div>
+
+    <div id="customer-warnings" class="warnings-stack">
+        {% if search_result and search_result.found %}
+            {% if search_result.alerts.has_delayed_orders %}
+                <div class="alert alert-danger" role="status">
+                    <strong>Delayed Shipment Warning:</strong>
+                    Shipped order(s) older than 7 days remain undelivered:
+                    {{ search_result.alerts.delayed_order_ids|join:", " }}.
+                </div>
+            {% endif %}
+            {% if search_result.alerts.multiple_open_tickets %}
+                <div class="alert alert-warning" role="status">
+                    <strong>Multiple Open Tickets Warning:</strong>
+                    This customer currently has {{ search_result.alerts.open_ticket_count }} open support tickets.
+                </div>
+            {% endif %}
+        {% endif %}
+    </div>
+
+    <h3 class="section-subtitle">Customer Order History (Newest First)</h3>
+    <div class="table-responsive">
+        <table class="orders-table" id="orders-results-table">
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Courier / AWB</th>
+                    <th>Amount</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="orders-table-body">
+                {% if search_result and search_result.found %}
+                    {% for order in search_result.orders %}
+                        <tr class="{% if search_result.matched_order_id == order.order_id %}row-matched{% endif %}">
+                            <td>
+                                <strong>{{ order.order_id }}</strong>
+                                <div class="cell-sub">{{ order.items_summary }}</div>
+                            </td>
+                            <td>
+                                {{ order.customer_name }}
+                                <div class="cell-sub">{{ order.customer_phone }}</div>
+                            </td>
+                            <td>{{ order.order_date }}</td>
+                            <td>
+                                <span class="badge badge-{{ order.status }}">{{ order.status|upper }}</span>
+                                {% if order.is_delayed %}
+                                    <span class="badge badge-danger">DELAYED ({{ order.days_in_transit }}d)</span>
+                                {% endif %}
+                            </td>
+                            <td>
+                                {{ order.courier|default:"—" }}
+                                {% if order.awb %}<div class="cell-sub">{{ order.awb }}</div>{% endif %}
+                            </td>
+                            <td>Rs. {{ order.total_amount }}</td>
+                            <td>
+                                <button
+                                    type="button"
+                                    class="chip select-reply-btn"
+                                    data-order-id="{{ order.order_id }}"
+                                >
+                                    Draft Reply
+                                </button>
+                            </td>
+                        </tr>
+                    {% endfor %}
+                {% endif %}
+            </tbody>
+        </table>
+    </div>
+
+    <div class="reply-panel" id="suggested-reply-panel">
+        <div class="answer-header">
+            <h3 class="section-subtitle">Suggested Reply Draft</h3>
+            <span class="badge" id="reply-order-label">
+                {% if search_result and search_result.orders %}
+                    {{ search_result.orders.0.order_id }} ({{ search_result.orders.0.status|upper }})
+                {% endif %}
+            </span>
+        </div>
+        <label for="suggested-reply-textarea" class="sr-only">Editable suggested reply</label>
+        <textarea
+            id="suggested-reply-textarea"
+            class="suggested-reply-textarea"
+            rows="4"
+            placeholder="Select an order above to load an editable suggested reply..."
+        >{% if search_result and search_result.orders %}{{ search_result.orders.0.suggested_reply.draft_message }}{% endif %}</textarea>
+        <div class="reply-actions">
+            <small class="muted-note" id="reply-disclaimer">
+                Suggested reply draft only — edit before copying. No message has been sent.
+            </small>
+            <button type="button" class="btn btn-sm" id="copy-selected-reply-btn">Copy Draft</button>
+        </div>
+    </div>
+
+    <div class="tickets-panel">
+        <h3 class="section-subtitle">Support Ticket Details</h3>
+        <div id="tickets-list-container">
+            {% if search_result and search_result.found %}
+                {% if search_result.tickets %}
+                    <div class="ticket-cards">
+                        {% for ticket in search_result.tickets %}
+                            <article class="ticket-card">
+                                <div class="ticket-top">
+                                    <strong>{{ ticket.ticket_id }}</strong>
+                                    <span class="badge badge-ticket-{{ ticket.status }}">{{ ticket.status|upper }}</span>
+                                    {% if ticket.order_id %}
+                                        <span class="cell-sub">Order: {{ ticket.order_id }}</span>
+                                    {% endif %}
+                                    <span class="cell-sub">{{ ticket.created_at }}</span>
+                                </div>
+                                <p class="ticket-subject"><strong>{{ ticket.subject }}</strong></p>
+                                {% if ticket.description %}
+                                    <p class="cell-sub">{{ ticket.description }}</p>
+                                {% endif %}
+                            </article>
+                        {% endfor %}
+                    </div>
+                {% else %}
+                    <p class="muted-note">No support tickets found for this customer.</p>
+                {% endif %}
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+<section class="module-grid">
+    <article class="card">
+        <h2>Delayed Shipped Orders (&gt;7 Days)</h2>
+        {% if dashboard.delayed_orders %}
+            <ul class="ticket-list">
+                {% for item in dashboard.delayed_orders %}
+                    <li>
+                        <a href="?q={{ item.order_id }}&amp;type=order_id" class="quick-lookup-link" data-query="{{ item.order_id }}" data-type="order_id">{{ item.order_id }}</a>
+                        — {{ item.customer_phone }} ({{ item.days_in_transit }}d, {{ item.courier|default:"No courier" }} {{ item.awb }})
+                    </li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <p class="muted-note">No delayed orders.</p>
+        {% endif %}
+    </article>
+
+    <article class="card">
+        <h2>Customers With &gt;1 Open Tickets</h2>
+        {% if dashboard.customers_multiple_open_tickets %}
+            <ul class="ticket-list">
+                {% for item in dashboard.customers_multiple_open_tickets %}
+                    <li>
+                        <a href="?q={{ item.customer_phone }}&amp;type=phone" class="quick-lookup-link" data-query="{{ item.customer_phone }}" data-type="phone">{{ item.customer_phone }}</a>
+                        — {{ item.open_ticket_count }} open tickets
+                    </li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <p class="muted-note">No customers with multiple open tickets.</p>
+        {% endif %}
+    </article>
+</section>
+{% endblock %}

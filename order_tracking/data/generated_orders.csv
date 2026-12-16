@@ -1,0 +1,1001 @@
+order_id,customer_name,customer_phone,customer_email,items_summary,total_amount,status,courier,awb,order_date,shipped_date,delivered_date
+ORD-1001,Aarav Sharma,9876543210,aarav.sharma@example.com,Chikmagalur Arabica Medium 250g x2,960.00,shipped,BlueDart,BD789012345,2026-12-03,2026-12-04,
+ORD-1002,Aarav Sharma,9876543210,aarav.sharma@example.com,Classic Cold Brew Bottle x2,480.00,delivered,Delhivery,DL456789012,2026-11-25,2026-11-26,2026-11-28
+ORD-1003,Meera Nair,9820112233,meera.nair@example.com,Dark Roast Arabica 250g + French Press Grind,520.00,packed,,,2026-12-15,,
+ORD-1004,Rohan Verma,9811223344,rohan.verma@example.com,Iced Caramel Macchiato + Oat Milk,330.00,shipped,Delhivery,DL998877665,2026-12-14,2026-12-15,
+ORD-1005,Priya Iyer,9900112233,priya.iyer@example.com,Light Roast Whole Bean 250g,480.00,returned,XpressBees,XB112233445,2026-11-18,2026-11-19,2026-11-22
+ORD-1006,Kabir Mehta,9845098450,kabir.mehta@example.com,Cafe Latte + Almond Milk Cookie Combo,410.00,shipped,BlueDart,BD554433221,2026-12-05,2026-12-06,
+ORD-1007,Ananya Rao,9739012345,ananya.rao@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT334455667,2026-12-01,2026-12-02,2026-12-05
+ORD-1008,Vikram Singh,9880123456,vikram.singh@example.com,Dark Chocolate Mocha + Hazelnut Syrup,310.00,packed,Delhivery,DL102030405,2026-12-16,,
+ORD-1009,Sneha Kulkarni,9765432109,sneha.kulkarni@example.com,Chikmagalur Arabica Light + Pour Over Filter,650.00,shipped,DTDC,DT776655443,2026-12-02,2026-12-03,
+ORD-1010,Aarav Sharma,9876543210,aarav.sharma@example.com,Gift Card Rs. 1000,1000.00,delivered,Digital,DIGI-1010,2026-12-10,2026-12-10,2026-12-10
+ORD-1011,Neha Kapoor,9561588882,neha.kapoor165@example.com,Chikmagalur Arabica Dark 250g x3,1470.00,delivered,BlueDart,BD806157458,2026-11-14,2026-11-16,2026-11-20
+ORD-1012,Rohan Iyer,9595744935,rohan.iyer211@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,XpressBees,XB916033628,2026-11-15,2026-11-15,2026-11-17
+ORD-1013,Ishaan Reddy,9126614158,ishaan.reddy136@example.com,Iced Matcha Latte,290.00,delivered,XpressBees,XB230380269,2026-11-02,2026-11-02,2026-11-07
+ORD-1014,Meera Bhat,9199104722,meera.bhat122@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD341270488,2026-11-20,2026-11-20,2026-11-24
+ORD-1015,Sneha Reddy,9327416584,sneha.reddy60@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,DTDC,DT546129354,2026-11-14,2026-11-15,
+ORD-1016,Tanvi Singh,9599154414,tanvi.singh241@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,Delhivery,DL174958005,2026-12-04,2026-12-05,2026-12-09
+ORD-1017,Vikram Desai,9588999385,vikram.desai174@example.com,Iced Matcha Latte,290.00,delivered,XpressBees,XB259553112,2026-11-27,2026-11-28,2026-12-03
+ORD-1018,Ishaan Singh,9327761953,ishaan.singh247@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,XpressBees,XB445505799,2026-11-22,2026-11-22,
+ORD-1019,Meera Bhat,9199104722,meera.bhat122@example.com,Cafe Latte + Almond Milk,290.00,packed,XpressBees,XB857232668,2026-12-14,,
+ORD-1020,Diya Kapoor,9168965204,diya.kapoor195@example.com,Cafe Latte + Almond Milk x3,870.00,packed,,,2026-11-05,,
+ORD-1021,Kavya Singh,9793532952,kavya.singh253@example.com,Chikmagalur Arabica Medium 250g,480.00,returned,BlueDart,BD572775194,2026-11-25,2026-11-25,2026-11-30
+ORD-1022,Varun Bhat,9472807202,varun.bhat233@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,Delhivery,DL180346223,2026-11-05,2026-11-06,2026-11-09
+ORD-1023,Aditi Kulkarni,9610173760,aditi.kulkarni173@example.com,Cafe Latte + Almond Milk,290.00,packed,,,2026-11-03,,
+ORD-1024,Diya Kulkarni,9511281012,diya.kulkarni194@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,,,2026-11-15,,
+ORD-1025,Vikram Patel,9719927151,vikram.patel18@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,Delhivery,DL901834280,2026-11-28,2026-11-28,
+ORD-1026,Diya Kulkarni,9235528741,diya.kulkarni222@example.com,Chikmagalur Arabica Dark 250g x2,980.00,shipped,XpressBees,XB278632824,2026-12-10,2026-12-12,
+ORD-1027,Varun Kapoor,9373506211,varun.kapoor153@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,XpressBees,XB256304376,2026-11-28,,
+ORD-1028,Diya Mehta,9273497327,diya.mehta125@example.com,Iced Matcha Latte,290.00,shipped,Delhivery,DL287979290,2026-12-05,2026-12-05,
+ORD-1029,Varun Reddy,9781594897,varun.reddy312@example.com,Cafe Latte + Almond Milk,290.00,delivered,Delhivery,DL349310440,2026-11-09,2026-11-10,2026-11-13
+ORD-1030,Priya Desai,9643271261,priya.desai235@example.com,Classic Cold Brew Bottle x2,480.00,packed,,,2026-11-17,,
+ORD-1031,Ananya Bhat,9262915636,ananya.bhat279@example.com,Chikmagalur Arabica Light 250g,480.00,returned,DTDC,DT786055206,2026-11-09,2026-11-10,2026-11-13
+ORD-1032,Varun Bhat,9472807202,varun.bhat233@example.com,Classic Cold Brew Bottle,240.00,delivered,BlueDart,BD354697684,2026-11-16,2026-11-17,2026-11-22
+ORD-1033,Sanya Verma,9700141462,sanya.verma183@example.com,Classic Cold Brew Bottle x3,720.00,delivered,XpressBees,XB394721069,2026-11-04,2026-11-04,2026-11-09
+ORD-1034,Meera Desai,9754049436,meera.desai25@example.com,Dark Chocolate Mocha x2,540.00,packed,,,2026-12-02,,
+ORD-1035,Sneha Sharma,9153921577,sneha.sharma180@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,Delhivery,DL774576271,2026-11-03,2026-11-03,
+ORD-1036,Kavya Menon,9185675980,kavya.menon20@example.com,Classic Cold Brew Bottle x2,480.00,delivered,Delhivery,DL196779973,2026-11-23,2026-11-24,2026-11-27
+ORD-1037,Ishaan Bhat,9379340713,ishaan.bhat212@example.com,Chikmagalur Arabica Light 250g,480.00,packed,,,2026-11-23,,
+ORD-1038,Ishaan Gupta,9510751046,ishaan.gupta139@example.com,Chikmagalur Arabica Light 250g,480.00,packed,,,2026-11-16,,
+ORD-1039,Pranav Reddy,9750911797,pranav.reddy151@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,Delhivery,DL909763993,2026-12-12,2026-12-12,2026-12-16
+ORD-1040,Rohan Menon,9710561240,rohan.menon285@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,BlueDart,BD588322781,2026-11-30,2026-12-01,2026-12-04
+ORD-1041,Diya Desai,9164035859,diya.desai299@example.com,Cafe Latte + Almond Milk x2,580.00,returned,Delhivery,DL606244434,2026-12-10,2026-12-10,2026-12-15
+ORD-1042,Arjun Kapoor,9771641650,arjun.kapoor287@example.com,Vanilla Sweet Cream Cold Brew x3,810.00,delivered,XpressBees,XB852775879,2026-12-12,2026-12-13,2026-12-16
+ORD-1043,Siddharth Joshi,9384602384,siddharth.joshi59@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD204359116,2026-11-15,2026-11-15,2026-11-20
+ORD-1044,Aditi Nair,9176082500,aditi.nair69@example.com,Cafe Latte + Almond Milk,290.00,shipped,XpressBees,XB730651895,2026-11-02,2026-11-04,
+ORD-1045,Arjun Kulkarni,9305718272,arjun.kulkarni79@example.com,Cafe Latte + Almond Milk x2,580.00,packed,,,2026-11-07,,
+ORD-1046,Aarav Kapoor,9527849588,aarav.kapoor143@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,Delhivery,DL489431174,2026-11-18,2026-11-18,2026-11-21
+ORD-1047,Ananya Rao,9628008852,ananya.rao278@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB198433586,2026-12-09,2026-12-11,2026-12-13
+ORD-1048,Ananya Bhat,9563887247,ananya.bhat305@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,Delhivery,DL173669588,2026-12-08,2026-12-10,2026-12-12
+ORD-1049,Ishaan Menon,9738923667,ishaan.menon300@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,BlueDart,BD397721596,2026-12-07,2026-12-07,2026-12-09
+ORD-1050,Ishaan Bhat,9371096600,ishaan.bhat276@example.com,Classic Cold Brew Bottle x2,480.00,delivered,Delhivery,DL115956152,2026-12-15,2026-12-16,2026-12-16
+ORD-1051,Varun Menon,9571537429,varun.menon301@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB664880035,2026-12-08,2026-12-08,2026-12-09
+ORD-1052,Kavya Desai,9399496923,kavya.desai243@example.com,Dark Chocolate Mocha x2,540.00,delivered,XpressBees,XB640992677,2026-12-10,2026-12-10,2026-12-15
+ORD-1053,Meera Sharma,9782560971,meera.sharma22@example.com,Iced Matcha Latte,290.00,shipped,BlueDart,BD614302907,2026-12-15,2026-12-16,
+ORD-1054,Tanvi Bhat,9475767056,tanvi.bhat218@example.com,Chikmagalur Arabica Dark 250g,490.00,packed,,,2026-12-12,,
+ORD-1055,Tanvi Agarwal,9426283245,tanvi.agarwal164@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT508992977,2026-11-06,2026-11-08,2026-11-13
+ORD-1056,Arjun Reddy,9471178705,arjun.reddy150@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD802992685,2026-11-02,2026-11-04,2026-11-09
+ORD-1057,Meera Iyer,9474745382,meera.iyer110@example.com,Cafe Latte + Almond Milk,290.00,delivered,XpressBees,XB528133274,2026-11-25,2026-11-26,2026-11-27
+ORD-1058,Riya Menon,9695295870,riya.menon160@example.com,Cafe Latte + Almond Milk,290.00,delivered,XpressBees,XB172083844,2026-12-07,2026-12-07,2026-12-08
+ORD-1059,Rohan Joshi,9587182120,rohan.joshi47@example.com,Cafe Latte + Almond Milk,290.00,shipped,BlueDart,BD729712082,2026-12-08,2026-12-10,
+ORD-1060,Arjun Kapoor,9771641650,arjun.kapoor287@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,XpressBees,XB874233009,2026-11-04,2026-11-04,2026-11-07
+ORD-1061,Ananya Kulkarni,9824022357,ananya.kulkarni307@example.com,Classic Cold Brew Bottle,240.00,shipped,Delhivery,DL805165232,2026-12-03,2026-12-04,
+ORD-1062,Sneha Agarwal,9817112652,sneha.agarwal114@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,DTDC,DT716435189,2026-12-09,2026-12-09,
+ORD-1063,Kavya Desai,9938842599,kavya.desai219@example.com,Iced Matcha Latte x3,870.00,packed,,,2026-11-07,,
+ORD-1064,Rohan Menon,9710561240,rohan.menon285@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,DTDC,DT131088245,2026-11-02,2026-11-02,
+ORD-1065,Ishaan Gupta,9510751046,ishaan.gupta139@example.com,Classic Cold Brew Bottle x3,720.00,delivered,Delhivery,DL708082645,2026-12-05,2026-12-07,2026-12-11
+ORD-1066,Diya Kulkarni,9899925830,diya.kulkarni35@example.com,Chikmagalur Arabica Light 250g x2,960.00,returned,Delhivery,DL503935666,2026-12-11,2026-12-12,2026-12-16
+ORD-1067,Vikram Desai,9588999385,vikram.desai174@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,BlueDart,BD156488296,2026-11-10,2026-11-10,
+ORD-1068,Kabir Sharma,9250519597,kabir.sharma80@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,XpressBees,XB621475287,2026-11-04,2026-11-06,2026-11-10
+ORD-1069,Ishaan Bhat,9379340713,ishaan.bhat212@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB219066986,2026-11-24,2026-11-25,2026-11-30
+ORD-1070,Meera Mehta,9696776072,meera.mehta249@example.com,Iced Matcha Latte x2,580.00,delivered,BlueDart,BD108253947,2026-11-21,2026-11-21,2026-11-24
+ORD-1071,Vikram Gupta,9178663096,vikram.gupta108@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,BlueDart,BD634063428,2026-12-09,2026-12-11,2026-12-15
+ORD-1072,Meera Sharma,9406284028,meera.sharma89@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,DTDC,DT177390472,2026-11-14,2026-11-15,
+ORD-1073,Kavya Gupta,9508157429,kavya.gupta21@example.com,Cafe Latte + Almond Milk,290.00,returned,XpressBees,XB715683222,2026-11-26,2026-11-27,2026-12-01
+ORD-1074,Arjun Mehta,9291735734,arjun.mehta148@example.com,Chikmagalur Arabica Dark 250g,490.00,returned,XpressBees,XB993381017,2026-12-06,2026-12-08,2026-12-11
+ORD-1075,Arjun Mehta,9925276600,arjun.mehta45@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,XpressBees,XB662600500,2026-11-09,2026-11-09,2026-11-13
+ORD-1076,Arjun Menon,9644518647,arjun.menon158@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,,,2026-12-12,,
+ORD-1077,Tanvi Iyer,9237859287,tanvi.iyer58@example.com,Iced Matcha Latte,290.00,packed,Delhivery,DL353691745,2026-11-24,,
+ORD-1078,Ishaan Verma,9100614068,ishaan.verma52@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD290209201,2026-12-07,2026-12-09,2026-12-13
+ORD-1079,Siddharth Gupta,9565492204,siddharth.gupta237@example.com,Dark Chocolate Mocha x2,540.00,packed,,,2026-11-05,,
+ORD-1080,Ananya Nair,9371011200,ananya.nair319@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,shipped,XpressBees,XB173321814,2026-12-07,2026-12-08,
+ORD-1081,Vikram Gupta,9935147672,vikram.gupta226@example.com,Classic Cold Brew Bottle x2,480.00,shipped,BlueDart,BD433297890,2026-11-24,2026-11-25,
+ORD-1082,Kavya Gupta,9848605284,kavya.gupta231@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,,,2026-12-12,,
+ORD-1083,Pranav Gupta,9415143362,pranav.gupta46@example.com,Iced Matcha Latte,290.00,shipped,XpressBees,XB969533218,2026-12-14,2026-12-16,
+ORD-1084,Sneha Desai,9299528037,sneha.desai96@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB211134294,2026-12-13,2026-12-14,2026-12-15
+ORD-1085,Varun Patel,9608159580,varun.patel258@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,Delhivery,DL490732457,2026-11-18,2026-11-19,
+ORD-1086,Pranav Mehta,9174539964,pranav.mehta144@example.com,Cafe Latte + Almond Milk,290.00,delivered,BlueDart,BD947425963,2026-11-08,2026-11-10,2026-11-13
+ORD-1087,Siddharth Rao,9790256940,siddharth.rao33@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,DTDC,DT877103091,2026-11-28,2026-11-30,
+ORD-1088,Varun Agarwal,9921155204,varun.agarwal308@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,DTDC,DT433108786,2026-12-07,2026-12-09,
+ORD-1089,Varun Agarwal,9922050912,varun.agarwal200@example.com,Chikmagalur Arabica Light 250g,480.00,returned,XpressBees,XB790945624,2026-11-27,2026-11-28,2026-11-30
+ORD-1090,Priya Joshi,9424557359,priya.joshi269@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,BlueDart,BD489336282,2026-11-23,2026-11-24,2026-11-26
+ORD-1091,Tanvi Kapoor,9643189555,tanvi.kapoor109@example.com,Vanilla Sweet Cream Cold Brew x3,810.00,delivered,Delhivery,DL266371119,2026-12-02,2026-12-02,2026-12-05
+ORD-1092,Kabir Iyer,9501486939,kabir.iyer51@example.com,Iced Matcha Latte x2,580.00,packed,DTDC,DT922816526,2026-11-13,,
+ORD-1093,Pranav Reddy,9844826434,pranav.reddy316@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,Delhivery,DL874364348,2026-12-05,2026-12-06,2026-12-07
+ORD-1094,Varun Agarwal,9190137896,varun.agarwal210@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,DTDC,DT907873857,2026-11-18,2026-11-20,2026-11-24
+ORD-1095,Neha Kapoor,9870530217,neha.kapoor119@example.com,Iced Matcha Latte,290.00,returned,Delhivery,DL494966219,2026-11-16,2026-11-18,2026-11-23
+ORD-1096,Meera Patel,9280162221,meera.patel225@example.com,Dark Chocolate Mocha x2,540.00,packed,,,2026-11-14,,
+ORD-1097,Sanya Kulkarni,9180943908,sanya.kulkarni82@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,BlueDart,BD788460744,2026-11-30,2026-12-01,2026-12-04
+ORD-1098,Sneha Rao,9583736219,sneha.rao283@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,DTDC,DT190060226,2026-12-09,2026-12-09,2026-12-12
+ORD-1099,Kabir Desai,9735760237,kabir.desai230@example.com,Iced Matcha Latte,290.00,delivered,XpressBees,XB475364113,2026-12-02,2026-12-02,2026-12-06
+ORD-1100,Sanya Rao,9389854268,sanya.rao27@example.com,Cafe Latte + Almond Milk,290.00,delivered,DTDC,DT341096660,2026-12-11,2026-12-11,2026-12-14
+ORD-1101,Neha Verma,9753876785,neha.verma50@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,XpressBees,XB847401602,2026-11-28,2026-11-28,2026-12-02
+ORD-1102,Varun Rao,9525904456,varun.rao229@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,delivered,Delhivery,DL689274064,2026-12-03,2026-12-05,2026-12-10
+ORD-1103,Aarav Iyer,9394539550,aarav.iyer270@example.com,Cafe Latte + Almond Milk,290.00,delivered,BlueDart,BD151270577,2026-11-27,2026-11-27,2026-12-01
+ORD-1104,Riya Bhat,9588365604,riya.bhat318@example.com,Dark Chocolate Mocha,270.00,packed,,,2026-11-15,,
+ORD-1105,Sanya Mehta,9969119330,sanya.mehta8@example.com,Iced Matcha Latte,290.00,shipped,XpressBees,XB101679695,2026-11-28,2026-11-30,
+ORD-1106,Sneha Sharma,9153921577,sneha.sharma180@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,BlueDart,BD662087258,2026-11-04,2026-11-05,2026-11-06
+ORD-1107,Priya Joshi,9424557359,priya.joshi269@example.com,Iced Matcha Latte,290.00,returned,BlueDart,BD519246503,2026-11-11,2026-11-12,2026-11-13
+ORD-1108,Aditi Kapoor,9994310083,aditi.kapoor198@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,DTDC,DT358906986,2026-12-12,2026-12-14,2026-12-15
+ORD-1109,Arjun Kulkarni,9795392488,arjun.kulkarni297@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,Delhivery,DL991617660,2026-11-25,2026-11-27,2026-12-01
+ORD-1110,Sanya Rao,9461203124,sanya.rao245@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,BlueDart,BD415081566,2026-11-17,2026-11-17,2026-11-18
+ORD-1111,Varun Verma,9439699535,varun.verma102@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,XpressBees,XB371993587,2026-11-21,2026-11-21,2026-11-23
+ORD-1112,Sneha Rao,9829627019,sneha.rao146@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,DTDC,DT393364102,2026-11-05,2026-11-05,2026-11-08
+ORD-1113,Siddharth Gupta,9705557720,siddharth.gupta223@example.com,Cafe Latte + Almond Milk x2,580.00,packed,Delhivery,DL632794158,2026-11-22,,
+ORD-1114,Siddharth Sharma,9951405188,siddharth.sharma254@example.com,Vanilla Sweet Cream Cold Brew x3,810.00,delivered,XpressBees,XB184747224,2026-12-11,2026-12-12,2026-12-16
+ORD-1115,Aditi Bhat,9903132646,aditi.bhat92@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT429097422,2026-11-26,2026-11-27,2026-12-02
+ORD-1116,Tanvi Bhat,9475767056,tanvi.bhat218@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,DTDC,DT760191749,2026-12-14,2026-12-15,2026-12-16
+ORD-1117,Pranav Bhat,9345938494,pranav.bhat29@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,Delhivery,DL133436988,2026-11-14,2026-11-14,2026-11-19
+ORD-1118,Kabir Sharma,9851044796,kabir.sharma224@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,DTDC,DT488856231,2026-11-05,2026-11-06,2026-11-11
+ORD-1119,Arjun Rao,9184611066,arjun.rao16@example.com,Chikmagalur Arabica Light 250g x2,960.00,returned,XpressBees,XB919355714,2026-11-23,2026-11-23,2026-11-28
+ORD-1120,Sneha Kulkarni,9399012686,sneha.kulkarni70@example.com,Iced Matcha Latte,290.00,delivered,Delhivery,DL221814525,2026-11-29,2026-11-29,2026-12-01
+ORD-1121,Aarav Desai,9415933049,aarav.desai255@example.com,Iced Matcha Latte,290.00,shipped,DTDC,DT855954847,2026-11-30,2026-12-01,
+ORD-1122,Tanvi Kapoor,9643189555,tanvi.kapoor109@example.com,Classic Cold Brew Bottle x2,480.00,returned,BlueDart,BD245737277,2026-12-04,2026-12-04,2026-12-08
+ORD-1123,Riya Agarwal,9519212169,riya.agarwal88@example.com,Dark Chocolate Mocha x3,810.00,packed,,,2026-11-26,,
+ORD-1124,Siddharth Rao,9790256940,siddharth.rao33@example.com,Iced Matcha Latte,290.00,packed,,,2026-12-06,,
+ORD-1125,Meera Sharma,9406284028,meera.sharma89@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,Delhivery,DL354193540,2026-12-04,2026-12-05,2026-12-06
+ORD-1126,Vikram Nair,9910943524,vikram.nair184@example.com,Iced Matcha Latte,290.00,delivered,Delhivery,DL757074545,2026-11-11,2026-11-11,2026-11-12
+ORD-1127,Arjun Menon,9644518647,arjun.menon158@example.com,Cafe Latte + Almond Milk x3,870.00,shipped,XpressBees,XB925884151,2026-11-13,2026-11-14,
+ORD-1128,Neha Sharma,9176428684,neha.sharma294@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,XpressBees,XB600184588,2026-12-12,2026-12-14,2026-12-16
+ORD-1129,Riya Singh,9529123992,riya.singh176@example.com,Chikmagalur Arabica Light 250g x2,960.00,packed,,,2026-11-06,,
+ORD-1130,Aarav Kulkarni,9731832764,aarav.kulkarni66@example.com,Cafe Latte + Almond Milk,290.00,packed,,,2026-12-09,,
+ORD-1131,Sneha Kapoor,9491079829,sneha.kapoor155@example.com,Chikmagalur Arabica Light 250g,480.00,returned,DTDC,DT657162259,2026-12-02,2026-12-03,2026-12-04
+ORD-1132,Diya Bhat,9996139578,diya.bhat128@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,DTDC,DT759737342,2026-12-08,2026-12-10,
+ORD-1133,Rohan Joshi,9587182120,rohan.joshi47@example.com,Iced Matcha Latte,290.00,shipped,Delhivery,DL283825267,2026-11-09,2026-11-11,
+ORD-1134,Ananya Nair,9371011200,ananya.nair319@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,shipped,BlueDart,BD148814238,2026-12-15,2026-12-16,
+ORD-1135,Kavya Mehta,9945923902,kavya.mehta295@example.com,Classic Cold Brew Bottle x2,480.00,shipped,BlueDart,BD634764290,2026-11-20,2026-11-22,
+ORD-1136,Ananya Bhat,9262915636,ananya.bhat279@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB419367188,2026-12-01,2026-12-02,2026-12-03
+ORD-1137,Aditi Nair,9530747414,aditi.nair30@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT751396498,2026-12-03,2026-12-03,2026-12-06
+ORD-1138,Varun Menon,9536019893,varun.menon163@example.com,Vanilla Sweet Cream Cold Brew x3,810.00,delivered,BlueDart,BD442648079,2026-11-23,2026-11-23,2026-11-27
+ORD-1139,Neha Rao,9821218382,neha.rao62@example.com,Classic Cold Brew Bottle,240.00,delivered,DTDC,DT512477736,2026-12-13,2026-12-15,2026-12-16
+ORD-1140,Aarav Gupta,9180792472,aarav.gupta127@example.com,Chikmagalur Arabica Light 250g x2,960.00,returned,Delhivery,DL919395339,2026-11-26,2026-11-26,2026-11-30
+ORD-1141,Kabir Nair,9228370927,kabir.nair263@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD522240582,2026-12-15,2026-12-16,2026-12-16
+ORD-1142,Rohan Mehta,9147337803,rohan.mehta123@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB741580895,2026-11-28,2026-11-30,2026-12-04
+ORD-1143,Sneha Rao,9829627019,sneha.rao146@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT881155839,2026-12-08,2026-12-09,2026-12-13
+ORD-1144,Siddharth Sharma,9378304807,siddharth.sharma187@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,DTDC,DT694018597,2026-12-04,2026-12-05,
+ORD-1145,Varun Reddy,9726563708,varun.reddy37@example.com,Cafe Latte + Almond Milk,290.00,shipped,BlueDart,BD238151258,2026-11-29,2026-11-29,
+ORD-1146,Varun Rao,9612153089,varun.rao201@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,Delhivery,DL313736772,2026-11-23,2026-11-25,2026-11-30
+ORD-1147,Kavya Mehta,9567975319,kavya.mehta205@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT963251765,2026-11-01,2026-11-02,2026-11-07
+ORD-1148,Varun Bhat,9472807202,varun.bhat233@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT274485243,2026-11-26,2026-11-27,2026-12-02
+ORD-1149,Varun Kapoor,9373506211,varun.kapoor153@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,DTDC,DT609912042,2026-11-15,2026-11-15,2026-11-18
+ORD-1150,Ishaan Desai,9404713332,ishaan.desai169@example.com,Chikmagalur Arabica Dark 250g x3,1470.00,shipped,BlueDart,BD740926818,2026-11-02,2026-11-03,
+ORD-1151,Diya Kulkarni,9274484941,diya.kulkarni135@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,shipped,XpressBees,XB258672959,2026-12-06,2026-12-08,
+ORD-1152,Aarav Nair,9927982963,aarav.nair124@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,BlueDart,BD573561557,2026-12-04,2026-12-05,
+ORD-1153,Sanya Nair,9462388455,sanya.nair214@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB890099255,2026-11-14,2026-11-16,2026-11-17
+ORD-1154,Sneha Kulkarni,9399012686,sneha.kulkarni70@example.com,Iced Matcha Latte,290.00,delivered,XpressBees,XB664226794,2026-11-04,2026-11-05,2026-11-08
+ORD-1155,Riya Agarwal,9519212169,riya.agarwal88@example.com,Dark Chocolate Mocha x3,810.00,delivered,DTDC,DT755064741,2026-11-24,2026-11-25,2026-11-27
+ORD-1156,Sanya Reddy,9702269164,sanya.reddy126@example.com,Classic Cold Brew Bottle,240.00,delivered,DTDC,DT856881618,2026-11-27,2026-11-27,2026-12-01
+ORD-1157,Riya Joshi,9760904107,riya.joshi162@example.com,Dark Chocolate Mocha,270.00,returned,DTDC,DT230861323,2026-11-29,2026-12-01,2026-12-06
+ORD-1158,Diya Kulkarni,9511281012,diya.kulkarni194@example.com,Cafe Latte + Almond Milk x2,580.00,returned,DTDC,DT145168545,2026-12-07,2026-12-08,2026-12-09
+ORD-1159,Kavya Iyer,9804436922,kavya.iyer177@example.com,Dark Chocolate Mocha x2,540.00,shipped,Delhivery,DL989006374,2026-12-03,2026-12-05,
+ORD-1160,Rohan Kulkarni,9386480450,rohan.kulkarni138@example.com,Iced Matcha Latte x2,580.00,delivered,Delhivery,DL360337343,2026-11-07,2026-11-07,2026-11-12
+ORD-1161,Tanvi Menon,9812308209,tanvi.menon115@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB207959268,2026-11-01,2026-11-03,2026-11-05
+ORD-1162,Diya Gupta,9826600539,diya.gupta2@example.com,Iced Matcha Latte x3,870.00,delivered,XpressBees,XB612656440,2026-11-05,2026-11-07,2026-11-09
+ORD-1163,Tanvi Nair,9129635852,tanvi.nair147@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,Delhivery,DL674615376,2026-12-11,2026-12-13,2026-12-14
+ORD-1164,Meera Sharma,9406284028,meera.sharma89@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,XpressBees,XB946066287,2026-12-14,2026-12-15,2026-12-16
+ORD-1165,Arjun Mehta,9291735734,arjun.mehta148@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,DTDC,DT405545745,2026-12-10,2026-12-11,
+ORD-1166,Ananya Rao,9628008852,ananya.rao278@example.com,Iced Matcha Latte,290.00,returned,XpressBees,XB392956587,2026-11-14,2026-11-14,2026-11-15
+ORD-1167,Ishaan Desai,9404713332,ishaan.desai169@example.com,Chikmagalur Arabica Light 250g x2,960.00,shipped,Delhivery,DL115122787,2026-11-01,2026-11-03,
+ORD-1168,Kabir Iyer,9126226563,kabir.iyer172@example.com,Classic Cold Brew Bottle,240.00,shipped,XpressBees,XB987973565,2026-12-05,2026-12-06,
+ORD-1169,Kabir Nair,9228370927,kabir.nair263@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,Delhivery,DL612662437,2026-12-05,2026-12-06,
+ORD-1170,Aarav Gupta,9180792472,aarav.gupta127@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,DTDC,DT424211872,2026-11-29,2026-12-01,2026-12-06
+ORD-1171,Ananya Kapoor,9349817734,ananya.kapoor5@example.com,Classic Cold Brew Bottle x2,480.00,shipped,BlueDart,BD599714064,2026-12-13,2026-12-14,
+ORD-1172,Rohan Joshi,9399085574,rohan.joshi81@example.com,Cafe Latte + Almond Milk x2,580.00,returned,DTDC,DT841193655,2026-11-01,2026-11-01,2026-11-04
+ORD-1173,Kavya Mehta,9922286180,kavya.mehta188@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB902874167,2026-12-07,2026-12-09,2026-12-12
+ORD-1174,Ishaan Bhat,9379340713,ishaan.bhat212@example.com,Iced Matcha Latte x3,870.00,shipped,Delhivery,DL918040539,2026-11-04,2026-11-04,
+ORD-1175,Ananya Bhat,9563887247,ananya.bhat305@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,BlueDart,BD705771555,2026-11-23,2026-11-23,2026-11-24
+ORD-1176,Diya Menon,9191462297,diya.menon280@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT658712474,2026-12-06,2026-12-07,2026-12-08
+ORD-1177,Riya Iyer,9821221887,riya.iyer105@example.com,Dark Chocolate Mocha,270.00,delivered,XpressBees,XB241674152,2026-12-13,2026-12-15,2026-12-16
+ORD-1178,Varun Bhat,9472807202,varun.bhat233@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,BlueDart,BD525146690,2026-11-27,2026-11-28,
+ORD-1179,Meera Kulkarni,9339670711,meera.kulkarni1@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,BlueDart,BD681069884,2026-11-24,2026-11-24,2026-11-25
+ORD-1180,Tanvi Singh,9599154414,tanvi.singh241@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,XpressBees,XB502074351,2026-12-08,2026-12-09,2026-12-13
+ORD-1181,Tanvi Desai,9248578017,tanvi.desai193@example.com,Cafe Latte + Almond Milk,290.00,returned,Delhivery,DL801726890,2026-11-12,2026-11-13,2026-11-14
+ORD-1182,Kabir Menon,9333754555,kabir.menon91@example.com,Iced Matcha Latte,290.00,delivered,BlueDart,BD911941471,2026-12-02,2026-12-02,2026-12-05
+ORD-1183,Siddharth Gupta,9565492204,siddharth.gupta237@example.com,Iced Matcha Latte,290.00,delivered,Delhivery,DL594592624,2026-12-02,2026-12-03,2026-12-05
+ORD-1184,Kabir Sharma,9475442872,kabir.sharma141@example.com,Swiss Water Decaf Espresso 250g x3,1620.00,shipped,BlueDart,BD969170578,2026-12-09,2026-12-11,
+ORD-1185,Sanya Nair,9462388455,sanya.nair214@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,BlueDart,BD579362443,2026-11-08,2026-11-10,2026-11-11
+ORD-1186,Diya Mehta,9273497327,diya.mehta125@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,BlueDart,BD250469429,2026-12-03,2026-12-05,2026-12-08
+ORD-1187,Neha Kapoor,9870530217,neha.kapoor119@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,Delhivery,DL808897689,2026-11-26,,
+ORD-1188,Varun Verma,9740799178,varun.verma266@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,Delhivery,DL772155012,2026-11-11,2026-11-13,2026-11-17
+ORD-1189,Sanya Menon,9731924051,sanya.menon284@example.com,Dark Chocolate Mocha,270.00,delivered,XpressBees,XB943751263,2026-11-05,2026-11-07,2026-11-10
+ORD-1190,Riya Nair,9327268503,riya.nair213@example.com,Cafe Latte + Almond Milk,290.00,delivered,XpressBees,XB358737619,2026-11-12,2026-11-12,2026-11-15
+ORD-1191,Siddharth Reddy,9304451095,siddharth.reddy73@example.com,Dark Chocolate Mocha x3,810.00,shipped,Delhivery,DL517061783,2026-11-20,2026-11-20,
+ORD-1192,Diya Bhat,9430989881,diya.bhat130@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT199282456,2026-11-18,2026-11-20,2026-11-22
+ORD-1193,Ishaan Kulkarni,9275452091,ishaan.kulkarni26@example.com,Classic Cold Brew Bottle,240.00,shipped,BlueDart,BD302038796,2026-12-14,2026-12-16,
+ORD-1194,Vikram Bhat,9754586204,vikram.bhat286@example.com,Swiss Water Decaf Espresso 250g,540.00,packed,BlueDart,BD327426863,2026-11-25,,
+ORD-1195,Ananya Desai,9825003955,ananya.desai97@example.com,Chikmagalur Arabica Dark 250g x2,980.00,shipped,Delhivery,DL525880424,2026-12-01,2026-12-01,
+ORD-1196,Rohan Kulkarni,9932894596,rohan.kulkarni282@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,DTDC,DT431165907,2026-11-12,2026-11-13,2026-11-16
+ORD-1197,Meera Kulkarni,9229553265,meera.kulkarni262@example.com,Dark Chocolate Mocha,270.00,packed,,,2026-11-16,,
+ORD-1198,Varun Menon,9536019893,varun.menon163@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,Delhivery,DL895913682,2026-11-10,2026-11-10,2026-11-11
+ORD-1199,Arjun Patel,9937643439,arjun.patel133@example.com,Iced Matcha Latte x3,870.00,shipped,DTDC,DT263650505,2026-11-20,2026-11-20,
+ORD-1200,Kabir Verma,9608079792,kabir.verma168@example.com,Swiss Water Decaf Espresso 250g,540.00,packed,,,2026-11-15,,
+ORD-1201,Kabir Iyer,9126226563,kabir.iyer172@example.com,Classic Cold Brew Bottle x2,480.00,delivered,XpressBees,XB594811370,2026-11-05,2026-11-05,2026-11-08
+ORD-1202,Siddharth Singh,9329509408,siddharth.singh86@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,BlueDart,BD662581035,2026-11-12,2026-11-12,2026-11-13
+ORD-1203,Priya Kapoor,9819595113,priya.kapoor24@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,Delhivery,DL109815572,2026-12-02,,
+ORD-1204,Ananya Kulkarni,9496776692,ananya.kulkarni111@example.com,Iced Matcha Latte,290.00,delivered,XpressBees,XB807901168,2026-11-06,2026-11-07,2026-11-08
+ORD-1205,Tanvi Desai,9734036506,tanvi.desai3@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT675244407,2026-11-13,2026-11-14,2026-11-15
+ORD-1206,Kavya Menon,9812921644,kavya.menon257@example.com,Cafe Latte + Almond Milk x2,580.00,packed,,,2026-12-10,,
+ORD-1207,Kabir Menon,9344258191,kabir.menon268@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,DTDC,DT387037751,2026-11-30,2026-12-01,
+ORD-1208,Ananya Bhat,9217734861,ananya.bhat40@example.com,Vanilla Sweet Cream Cold Brew x3,810.00,delivered,Delhivery,DL422095317,2026-12-01,2026-12-03,2026-12-04
+ORD-1209,Arjun Rao,9184611066,arjun.rao16@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,BlueDart,BD783703040,2026-11-16,2026-11-16,2026-11-18
+ORD-1210,Rohan Desai,9513140753,rohan.desai42@example.com,Dark Chocolate Mocha x2,540.00,shipped,BlueDart,BD667106600,2026-11-25,2026-11-25,
+ORD-1211,Arjun Gupta,9897163846,arjun.gupta117@example.com,Swiss Water Decaf Espresso 250g x3,1620.00,shipped,XpressBees,XB391086098,2026-11-10,2026-11-10,
+ORD-1212,Riya Patel,9335493870,riya.patel38@example.com,Classic Cold Brew Bottle x2,480.00,shipped,Delhivery,DL437675369,2026-12-14,2026-12-14,
+ORD-1213,Neha Sharma,9439492674,neha.sharma106@example.com,Chikmagalur Arabica Light 250g x2,960.00,shipped,BlueDart,BD421346113,2026-11-21,2026-11-21,
+ORD-1214,Kabir Mehta,9809129316,kabir.mehta288@example.com,Swiss Water Decaf Espresso 250g,540.00,packed,,,2026-11-03,,
+ORD-1215,Ishaan Desai,9404713332,ishaan.desai169@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,BlueDart,BD637722224,2026-11-02,2026-11-04,2026-11-07
+ORD-1216,Sanya Rao,9389854268,sanya.rao27@example.com,Chikmagalur Arabica Dark 250g,490.00,packed,,,2026-11-25,,
+ORD-1217,Priya Reddy,9457887167,priya.reddy314@example.com,Cafe Latte + Almond Milk x3,870.00,delivered,DTDC,DT941328406,2026-11-06,2026-11-07,2026-11-11
+ORD-1218,Arjun Iyer,9383968123,arjun.iyer116@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB192013357,2026-12-05,2026-12-07,2026-12-10
+ORD-1219,Sanya Reddy,9702269164,sanya.reddy126@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,Delhivery,DL894198823,2026-11-01,2026-11-02,2026-11-05
+ORD-1220,Vikram Nair,9910943524,vikram.nair184@example.com,Chikmagalur Arabica Dark 250g,490.00,returned,DTDC,DT917489574,2026-11-18,2026-11-19,2026-11-20
+ORD-1221,Kavya Agarwal,9176228245,kavya.agarwal67@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,XpressBees,XB210909937,2026-11-11,2026-11-11,2026-11-12
+ORD-1222,Tanvi Kulkarni,9230307805,tanvi.kulkarni181@example.com,Iced Matcha Latte,290.00,shipped,XpressBees,XB113250637,2026-11-26,2026-11-27,
+ORD-1223,Rohan Iyer,9595744935,rohan.iyer211@example.com,Cafe Latte + Almond Milk x2,580.00,shipped,Delhivery,DL714137833,2026-11-11,2026-11-13,
+ORD-1224,Siddharth Singh,9329509408,siddharth.singh86@example.com,Cafe Latte + Almond Milk,290.00,delivered,XpressBees,XB256696327,2026-11-29,2026-11-29,2026-12-01
+ORD-1225,Diya Kulkarni,9235528741,diya.kulkarni222@example.com,Classic Cold Brew Bottle,240.00,delivered,DTDC,DT370260533,2026-12-12,2026-12-12,2026-12-16
+ORD-1226,Sneha Singh,9570040006,sneha.singh304@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB456715514,2026-12-16,2026-12-16,2026-12-16
+ORD-1227,Kabir Verma,9608079792,kabir.verma168@example.com,Dark Chocolate Mocha,270.00,packed,,,2026-11-05,,
+ORD-1228,Aditi Nair,9176082500,aditi.nair69@example.com,Classic Cold Brew Bottle,240.00,returned,XpressBees,XB437351729,2026-12-04,2026-12-04,2026-12-08
+ORD-1229,Varun Menon,9536019893,varun.menon163@example.com,Classic Cold Brew Bottle x2,480.00,shipped,Delhivery,DL449917685,2026-11-10,2026-11-11,
+ORD-1230,Aarav Kapoor,9527849588,aarav.kapoor143@example.com,Cafe Latte + Almond Milk,290.00,returned,Delhivery,DL831983367,2026-12-04,2026-12-06,2026-12-07
+ORD-1231,Pranav Agarwal,9551034639,pranav.agarwal236@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,BlueDart,BD979357576,2026-11-02,2026-11-03,2026-11-07
+ORD-1232,Siddharth Kapoor,9678998028,siddharth.kapoor71@example.com,Classic Cold Brew Bottle,240.00,shipped,XpressBees,XB947264726,2026-11-01,2026-11-02,
+ORD-1233,Varun Reddy,9726563708,varun.reddy37@example.com,Dark Chocolate Mocha x3,810.00,delivered,XpressBees,XB683734594,2026-11-21,2026-11-21,2026-11-24
+ORD-1234,Varun Menon,9604011128,varun.menon274@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT278604592,2026-11-04,2026-11-06,2026-11-11
+ORD-1235,Meera Sharma,9782560971,meera.sharma22@example.com,Cafe Latte + Almond Milk x3,870.00,delivered,BlueDart,BD111325589,2026-11-19,2026-11-19,2026-11-22
+ORD-1236,Tanvi Menon,9756783995,tanvi.menon113@example.com,Iced Matcha Latte x2,580.00,shipped,Delhivery,DL578651079,2026-11-02,2026-11-03,
+ORD-1237,Varun Agarwal,9922050912,varun.agarwal200@example.com,Dark Chocolate Mocha x2,540.00,shipped,Delhivery,DL470405910,2026-11-14,2026-11-14,
+ORD-1238,Ishaan Singh,9327761953,ishaan.singh247@example.com,Chikmagalur Arabica Dark 250g,490.00,returned,BlueDart,BD992620629,2026-12-11,2026-12-13,2026-12-15
+ORD-1239,Aarav Gupta,9935822550,aarav.gupta178@example.com,Classic Cold Brew Bottle,240.00,packed,,,2026-11-13,,
+ORD-1240,Kavya Desai,9399496923,kavya.desai243@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,BlueDart,BD422406106,2026-11-26,2026-11-26,
+ORD-1241,Tanvi Iyer,9237859287,tanvi.iyer58@example.com,Chikmagalur Arabica Medium 250g x2,960.00,shipped,Delhivery,DL895094534,2026-11-03,2026-11-03,
+ORD-1242,Tanvi Joshi,9305665554,tanvi.joshi264@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB348952994,2026-11-19,2026-11-20,2026-11-22
+ORD-1243,Sneha Joshi,9161073976,sneha.joshi95@example.com,Cafe Latte + Almond Milk,290.00,shipped,XpressBees,XB735873300,2026-12-04,2026-12-05,
+ORD-1244,Rohan Rao,9926561919,rohan.rao199@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,BlueDart,BD719922596,2026-11-01,2026-11-01,2026-11-06
+ORD-1245,Sneha Joshi,9161073976,sneha.joshi95@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB666629680,2026-11-30,2026-12-02,2026-12-05
+ORD-1246,Ananya Bhat,9563887247,ananya.bhat305@example.com,Cafe Latte + Almond Milk,290.00,shipped,DTDC,DT591624059,2026-11-24,2026-11-26,
+ORD-1247,Riya Agarwal,9519212169,riya.agarwal88@example.com,Classic Cold Brew Bottle x3,720.00,shipped,Delhivery,DL436280635,2026-11-03,2026-11-03,
+ORD-1248,Meera Bhat,9199104722,meera.bhat122@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB549080818,2026-12-07,2026-12-09,2026-12-11
+ORD-1249,Neha Sharma,9176428684,neha.sharma294@example.com,Cafe Latte + Almond Milk,290.00,delivered,Delhivery,DL695832844,2026-11-12,2026-11-12,2026-11-16
+ORD-1250,Tanvi Nair,9129635852,tanvi.nair147@example.com,Chikmagalur Arabica Light 250g,480.00,packed,DTDC,DT110290140,2026-11-07,,
+ORD-1251,Priya Mehta,9465436049,priya.mehta248@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB539304662,2026-11-11,2026-11-13,2026-11-17
+ORD-1252,Ishaan Bhat,9379340713,ishaan.bhat212@example.com,Dark Chocolate Mocha,270.00,delivered,Delhivery,DL413629152,2026-12-15,2026-12-15,2026-12-16
+ORD-1253,Tanvi Menon,9812308209,tanvi.menon115@example.com,Iced Matcha Latte,290.00,packed,,,2026-11-10,,
+ORD-1254,Kavya Singh,9793532952,kavya.singh253@example.com,Iced Matcha Latte,290.00,shipped,DTDC,DT682014641,2026-11-29,2026-11-29,
+ORD-1255,Meera Patel,9280162221,meera.patel225@example.com,Iced Matcha Latte,290.00,delivered,Delhivery,DL419662531,2026-11-05,2026-11-05,2026-11-09
+ORD-1256,Tanvi Reddy,9766430218,tanvi.reddy134@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,Delhivery,DL325354965,2026-12-09,2026-12-11,2026-12-16
+ORD-1257,Rohan Kulkarni,9288856883,rohan.kulkarni179@example.com,Cafe Latte + Almond Milk,290.00,delivered,Delhivery,DL964835149,2026-12-03,2026-12-03,2026-12-08
+ORD-1258,Rohan Kulkarni,9288856883,rohan.kulkarni179@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT410669201,2026-11-26,2026-11-28,2026-12-01
+ORD-1259,Kabir Nair,9228370927,kabir.nair263@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,BlueDart,BD397773877,2026-11-20,2026-11-22,
+ORD-1260,Sanya Gupta,9366186631,sanya.gupta64@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,XpressBees,XB625552311,2026-12-01,2026-12-01,
+ORD-1261,Kavya Mehta,9945923902,kavya.mehta295@example.com,Classic Cold Brew Bottle,240.00,delivered,BlueDart,BD532557724,2026-12-12,2026-12-14,2026-12-16
+ORD-1262,Kavya Mehta,9922286180,kavya.mehta188@example.com,Dark Chocolate Mocha x3,810.00,delivered,BlueDart,BD884832186,2026-12-16,2026-12-16,2026-12-16
+ORD-1263,Varun Nair,9328306011,varun.nair32@example.com,Iced Matcha Latte,290.00,returned,XpressBees,XB388339233,2026-12-03,2026-12-04,2026-12-07
+ORD-1264,Kabir Iyer,9126226563,kabir.iyer172@example.com,Iced Matcha Latte,290.00,shipped,DTDC,DT832884547,2026-11-15,2026-11-15,
+ORD-1265,Priya Joshi,9497478786,priya.joshi23@example.com,Chikmagalur Arabica Dark 250g,490.00,packed,Delhivery,DL573827182,2026-12-15,,
+ORD-1266,Varun Bhat,9472807202,varun.bhat233@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,delivered,Delhivery,DL797929178,2026-11-02,2026-11-03,2026-11-05
+ORD-1267,Aditi Singh,9338836384,aditi.singh140@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,Delhivery,DL155606161,2026-11-23,2026-11-24,2026-11-27
+ORD-1268,Neha Kapoor,9870530217,neha.kapoor119@example.com,Cafe Latte + Almond Milk x2,580.00,shipped,Delhivery,DL611967311,2026-12-16,2026-12-16,
+ORD-1269,Kavya Agarwal,9176228245,kavya.agarwal67@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT977364141,2026-12-16,2026-12-16,2026-12-16
+ORD-1270,Kavya Agarwal,9176228245,kavya.agarwal67@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD436458586,2026-12-10,2026-12-11,2026-12-14
+ORD-1271,Sneha Kulkarni,9399012686,sneha.kulkarni70@example.com,Cafe Latte + Almond Milk x2,580.00,shipped,Delhivery,DL173456403,2026-12-08,2026-12-10,
+ORD-1272,Kabir Mehta,9809129316,kabir.mehta288@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,Delhivery,DL774395804,2026-11-24,2026-11-26,2026-11-28
+ORD-1273,Varun Agarwal,9190137896,varun.agarwal210@example.com,Dark Chocolate Mocha x2,540.00,delivered,Delhivery,DL907932366,2026-12-10,2026-12-10,2026-12-15
+ORD-1274,Rohan Reddy,9455281184,rohan.reddy196@example.com,Vanilla Sweet Cream Cold Brew x3,810.00,delivered,Delhivery,DL397391755,2026-12-08,2026-12-10,2026-12-11
+ORD-1275,Aarav Gupta,9180792472,aarav.gupta127@example.com,Iced Matcha Latte,290.00,shipped,BlueDart,BD806957378,2026-11-28,2026-11-29,
+ORD-1276,Riya Iyer,9821221887,riya.iyer105@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT793819512,2026-11-21,2026-11-21,2026-11-23
+ORD-1277,Kavya Singh,9793532952,kavya.singh253@example.com,Cafe Latte + Almond Milk,290.00,delivered,BlueDart,BD667243311,2026-11-08,2026-11-08,2026-11-11
+ORD-1278,Riya Joshi,9760904107,riya.joshi162@example.com,Chikmagalur Arabica Light 250g,480.00,packed,Delhivery,DL918970742,2026-11-20,,
+ORD-1279,Tanvi Singh,9599154414,tanvi.singh241@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,Delhivery,DL142763764,2026-11-30,2026-11-30,2026-12-04
+ORD-1280,Tanvi Verma,9469106688,tanvi.verma259@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB853563434,2026-11-20,2026-11-21,2026-11-22
+ORD-1281,Varun Menon,9604011128,varun.menon274@example.com,Iced Matcha Latte,290.00,delivered,BlueDart,BD649009234,2026-11-27,2026-11-27,2026-11-29
+ORD-1282,Varun Menon,9604011128,varun.menon274@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,BlueDart,BD433041955,2026-11-05,2026-11-07,
+ORD-1283,Siddharth Gupta,9705557720,siddharth.gupta223@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,BlueDart,BD586804311,2026-11-19,2026-11-21,2026-11-26
+ORD-1284,Tanvi Kulkarni,9835098955,tanvi.kulkarni28@example.com,Classic Cold Brew Bottle x2,480.00,shipped,BlueDart,BD113598909,2026-12-05,2026-12-07,
+ORD-1285,Sneha Kulkarni,9399012686,sneha.kulkarni70@example.com,Chikmagalur Arabica Medium 250g,480.00,returned,DTDC,DT279275105,2026-11-13,2026-11-14,2026-11-16
+ORD-1286,Ishaan Nair,9940081098,ishaan.nair137@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,DTDC,DT662484182,2026-11-19,2026-11-19,2026-11-22
+ORD-1287,Kavya Mehta,9945923902,kavya.mehta295@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,XpressBees,XB708689346,2026-12-13,2026-12-13,2026-12-16
+ORD-1288,Kabir Sharma,9250519597,kabir.sharma80@example.com,Classic Cold Brew Bottle x2,480.00,packed,,,2026-11-03,,
+ORD-1289,Arjun Iyer,9383968123,arjun.iyer116@example.com,Iced Matcha Latte,290.00,packed,XpressBees,XB490816787,2026-12-16,,
+ORD-1290,Rohan Reddy,9455281184,rohan.reddy196@example.com,Chikmagalur Arabica Light 250g,480.00,returned,XpressBees,XB341071485,2026-12-14,2026-12-15,2026-12-16
+ORD-1291,Riya Nair,9327268503,riya.nair213@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,BlueDart,BD639062353,2026-11-23,2026-11-25,2026-11-26
+ORD-1292,Kabir Menon,9333754555,kabir.menon91@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,returned,BlueDart,BD599391065,2026-11-21,2026-11-22,2026-11-25
+ORD-1293,Sanya Sharma,9825449223,sanya.sharma167@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT705382875,2026-12-04,2026-12-05,2026-12-10
+ORD-1294,Aarav Nair,9927982963,aarav.nair124@example.com,Dark Chocolate Mocha,270.00,returned,Delhivery,DL261669421,2026-12-04,2026-12-04,2026-12-08
+ORD-1295,Pranav Gupta,9199585092,pranav.gupta12@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,BlueDart,BD459722166,2026-11-02,2026-11-02,
+ORD-1296,Meera Nair,9443285529,meera.nair192@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB628311983,2026-12-01,2026-12-01,2026-12-03
+ORD-1297,Aarav Kapoor,9527849588,aarav.kapoor143@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,XpressBees,XB852528635,2026-11-13,2026-11-14,2026-11-18
+ORD-1298,Riya Sharma,9668132202,riya.sharma43@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,BlueDart,BD735543236,2026-11-21,2026-11-23,
+ORD-1299,Meera Desai,9326541099,meera.desai31@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,DTDC,DT438238241,2026-11-28,2026-11-29,2026-12-02
+ORD-1300,Riya Joshi,9760904107,riya.joshi162@example.com,Dark Chocolate Mocha,270.00,delivered,Delhivery,DL937450959,2026-12-04,2026-12-06,2026-12-07
+ORD-1301,Arjun Kulkarni,9305718272,arjun.kulkarni79@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,BlueDart,BD675444604,2026-11-20,2026-11-21,2026-11-23
+ORD-1302,Kavya Gupta,9848605284,kavya.gupta231@example.com,Classic Cold Brew Bottle,240.00,packed,DTDC,DT987325945,2026-12-11,,
+ORD-1303,Varun Agarwal,9921155204,varun.agarwal308@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,Delhivery,DL481975879,2026-12-07,,
+ORD-1304,Aarav Patel,9420632895,aarav.patel202@example.com,Iced Matcha Latte,290.00,delivered,BlueDart,BD534212844,2026-12-05,2026-12-06,2026-12-11
+ORD-1305,Kavya Gupta,9699226355,kavya.gupta281@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,BlueDart,BD112838650,2026-12-08,2026-12-08,2026-12-10
+ORD-1306,Aarav Kulkarni,9731832764,aarav.kulkarni66@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,BlueDart,BD725265416,2026-11-06,2026-11-08,2026-11-11
+ORD-1307,Riya Patel,9335493870,riya.patel38@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,delivered,XpressBees,XB968977829,2026-11-05,2026-11-05,2026-11-06
+ORD-1308,Ishaan Desai,9404713332,ishaan.desai169@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,XpressBees,XB982277976,2026-12-06,2026-12-08,2026-12-12
+ORD-1309,Siddharth Sharma,9951405188,siddharth.sharma254@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,Delhivery,DL300951978,2026-11-24,2026-11-25,2026-11-28
+ORD-1310,Varun Agarwal,9434961542,varun.agarwal228@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,DTDC,DT635680789,2026-12-01,2026-12-02,
+ORD-1311,Kavya Gupta,9699226355,kavya.gupta281@example.com,Dark Chocolate Mocha,270.00,delivered,XpressBees,XB314166184,2026-12-08,2026-12-10,2026-12-15
+ORD-1312,Aarav Gupta,9180792472,aarav.gupta127@example.com,Iced Matcha Latte x2,580.00,returned,DTDC,DT615057244,2026-11-01,2026-11-03,2026-11-07
+ORD-1313,Riya Singh,9529123992,riya.singh176@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT741148802,2026-12-15,2026-12-15,2026-12-16
+ORD-1314,Aarav Kapoor,9527849588,aarav.kapoor143@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,Delhivery,DL271395839,2026-11-24,2026-11-24,2026-11-26
+ORD-1315,Rohan Mehta,9147337803,rohan.mehta123@example.com,Classic Cold Brew Bottle,240.00,packed,,,2026-12-13,,
+ORD-1316,Neha Joshi,9570497096,neha.joshi112@example.com,Cafe Latte + Almond Milk,290.00,packed,DTDC,DT965661638,2026-12-05,,
+ORD-1317,Sanya Verma,9700141462,sanya.verma183@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,Delhivery,DL704633564,2026-11-10,2026-11-10,2026-11-14
+ORD-1318,Siddharth Gupta,9982739959,siddharth.gupta277@example.com,Classic Cold Brew Bottle,240.00,delivered,Delhivery,DL746030501,2026-12-13,2026-12-13,2026-12-14
+ORD-1319,Priya Joshi,9424557359,priya.joshi269@example.com,Dark Chocolate Mocha,270.00,packed,,,2026-12-04,,
+ORD-1320,Vikram Desai,9588999385,vikram.desai174@example.com,Chikmagalur Arabica Light 250g x3,1440.00,packed,Delhivery,DL729866807,2026-11-26,,
+ORD-1321,Diya Singh,9360916298,diya.singh72@example.com,Chikmagalur Arabica Dark 250g x2,980.00,packed,XpressBees,XB729230605,2026-12-12,,
+ORD-1322,Kabir Iyer,9501486939,kabir.iyer51@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB950234433,2026-12-06,2026-12-08,2026-12-12
+ORD-1323,Riya Joshi,9760904107,riya.joshi162@example.com,Chikmagalur Arabica Light 250g x2,960.00,shipped,DTDC,DT339699130,2026-11-07,2026-11-09,
+ORD-1324,Varun Menon,9571537429,varun.menon301@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,Delhivery,DL290812817,2026-11-28,2026-11-30,
+ORD-1325,Arjun Agarwal,9896233790,arjun.agarwal0@example.com,Cafe Latte + Almond Milk x2,580.00,packed,DTDC,DT968449816,2026-11-10,,
+ORD-1326,Siddharth Desai,9604669821,siddharth.desai313@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,Delhivery,DL455589390,2026-11-15,2026-11-17,2026-11-18
+ORD-1327,Meera Verma,9624557080,meera.verma121@example.com,Vanilla Sweet Cream Cold Brew x3,810.00,delivered,DTDC,DT579565240,2026-12-11,2026-12-11,2026-12-14
+ORD-1328,Ananya Agarwal,9592080329,ananya.agarwal107@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,BlueDart,BD151697938,2026-12-10,2026-12-11,2026-12-15
+ORD-1329,Sanya Nair,9462388455,sanya.nair214@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,DTDC,DT686288768,2026-11-22,2026-11-23,2026-11-24
+ORD-1330,Sanya Rao,9461203124,sanya.rao245@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT121558591,2026-12-14,2026-12-15,2026-12-16
+ORD-1331,Vikram Nair,9624636385,vikram.nair53@example.com,Chikmagalur Arabica Dark 250g,490.00,packed,,,2026-12-06,,
+ORD-1332,Diya Menon,9191462297,diya.menon280@example.com,Chikmagalur Arabica Dark 250g,490.00,returned,BlueDart,BD563129902,2026-11-16,2026-11-18,2026-11-20
+ORD-1333,Ishaan Singh,9657233178,ishaan.singh310@example.com,Cafe Latte + Almond Milk,290.00,delivered,Delhivery,DL539460908,2026-12-03,2026-12-05,2026-12-10
+ORD-1334,Ishaan Bhat,9371096600,ishaan.bhat276@example.com,Classic Cold Brew Bottle x2,480.00,delivered,BlueDart,BD521875543,2026-12-10,2026-12-12,2026-12-16
+ORD-1335,Ananya Kulkarni,9873174285,ananya.kulkarni251@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT984652998,2026-12-11,2026-12-13,2026-12-16
+ORD-1336,Sanya Rao,9461203124,sanya.rao245@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT187978213,2026-11-06,2026-11-07,2026-11-08
+ORD-1337,Pranav Nair,9812306873,pranav.nair157@example.com,Cafe Latte + Almond Milk,290.00,packed,XpressBees,XB298514700,2026-11-30,,
+ORD-1338,Sneha Singh,9772966010,sneha.singh189@example.com,Cafe Latte + Almond Milk,290.00,delivered,XpressBees,XB599352182,2026-11-30,2026-12-01,2026-12-03
+ORD-1339,Ishaan Nair,9940081098,ishaan.nair137@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,BlueDart,BD817411121,2026-12-10,2026-12-11,
+ORD-1340,Siddharth Gupta,9982739959,siddharth.gupta277@example.com,Cafe Latte + Almond Milk x3,870.00,shipped,BlueDart,BD515652006,2026-11-11,2026-11-13,
+ORD-1341,Sanya Nair,9462388455,sanya.nair214@example.com,Iced Matcha Latte x2,580.00,returned,Delhivery,DL611382735,2026-11-10,2026-11-11,2026-11-12
+ORD-1342,Aarav Patel,9420632895,aarav.patel202@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,,,2026-11-10,,
+ORD-1343,Siddharth Menon,9811443654,siddharth.menon317@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,Delhivery,DL327515325,2026-12-05,2026-12-05,
+ORD-1344,Sanya Gupta,9366186631,sanya.gupta64@example.com,Chikmagalur Arabica Medium 250g,480.00,returned,Delhivery,DL983221403,2026-11-19,2026-11-21,2026-11-23
+ORD-1345,Sneha Singh,9570040006,sneha.singh304@example.com,Classic Cold Brew Bottle,240.00,shipped,BlueDart,BD516718295,2026-12-12,2026-12-14,
+ORD-1346,Riya Reddy,9677909930,riya.reddy203@example.com,Iced Matcha Latte,290.00,delivered,BlueDart,BD944552318,2026-11-17,2026-11-19,2026-11-24
+ORD-1347,Ishaan Menon,9738923667,ishaan.menon300@example.com,Iced Matcha Latte x2,580.00,delivered,Delhivery,DL708375597,2026-12-07,2026-12-09,2026-12-14
+ORD-1348,Kabir Iyer,9501486939,kabir.iyer51@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT541189818,2026-11-28,2026-11-29,2026-12-03
+ORD-1349,Priya Mehta,9465436049,priya.mehta248@example.com,Dark Chocolate Mocha,270.00,delivered,XpressBees,XB141642429,2026-12-07,2026-12-08,2026-12-11
+ORD-1350,Meera Verma,9624557080,meera.verma121@example.com,Chikmagalur Arabica Medium 250g x2,960.00,returned,BlueDart,BD462780939,2026-11-23,2026-11-24,2026-11-27
+ORD-1351,Aarav Kapoor,9527849588,aarav.kapoor143@example.com,Dark Chocolate Mocha x2,540.00,shipped,Delhivery,DL422638422,2026-12-02,2026-12-04,
+ORD-1352,Vikram Gupta,9935147672,vikram.gupta226@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,BlueDart,BD301794412,2026-11-05,2026-11-06,2026-11-08
+ORD-1353,Ishaan Sharma,9237039296,ishaan.sharma208@example.com,Dark Chocolate Mocha x2,540.00,packed,,,2026-12-13,,
+ORD-1354,Rohan Joshi,9399085574,rohan.joshi81@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,BlueDart,BD286549068,2026-12-08,2026-12-08,2026-12-10
+ORD-1355,Pranav Bhat,9345938494,pranav.bhat29@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,Delhivery,DL394181098,2026-11-23,2026-11-24,2026-11-28
+ORD-1356,Varun Patel,9608159580,varun.patel258@example.com,Cafe Latte + Almond Milk,290.00,delivered,Delhivery,DL499933139,2026-12-15,2026-12-16,2026-12-16
+ORD-1357,Varun Agarwal,9434961542,varun.agarwal228@example.com,Chikmagalur Arabica Light 250g x3,1440.00,delivered,DTDC,DT469634556,2026-11-11,2026-11-11,2026-11-14
+ORD-1358,Pranav Gupta,9415143362,pranav.gupta46@example.com,Classic Cold Brew Bottle,240.00,delivered,Delhivery,DL337673911,2026-11-10,2026-11-12,2026-11-14
+ORD-1359,Riya Iyer,9821221887,riya.iyer105@example.com,Classic Cold Brew Bottle x2,480.00,delivered,BlueDart,BD609057994,2026-11-03,2026-11-03,2026-11-05
+ORD-1360,Ananya Kulkarni,9824022357,ananya.kulkarni307@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,DTDC,DT555059083,2026-11-27,2026-11-28,
+ORD-1361,Aarav Gupta,9935822550,aarav.gupta178@example.com,Dark Chocolate Mocha,270.00,delivered,XpressBees,XB727588309,2026-11-03,2026-11-03,2026-11-04
+ORD-1362,Sanya Mehta,9429233929,sanya.mehta261@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,DTDC,DT834883010,2026-11-28,2026-11-28,
+ORD-1363,Aarav Singh,9448981305,aarav.singh246@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT380404354,2026-11-26,2026-11-28,2026-12-01
+ORD-1364,Sneha Desai,9299528037,sneha.desai96@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB809239039,2026-12-13,2026-12-14,2026-12-16
+ORD-1365,Riya Gupta,9485451171,riya.gupta13@example.com,Dark Chocolate Mocha x3,810.00,delivered,XpressBees,XB516907018,2026-11-20,2026-11-22,2026-11-23
+ORD-1366,Diya Mehta,9987588450,diya.mehta298@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,XpressBees,XB821413281,2026-11-03,2026-11-04,
+ORD-1367,Tanvi Verma,9469106688,tanvi.verma259@example.com,Classic Cold Brew Bottle x2,480.00,packed,BlueDart,BD605497119,2026-11-11,,
+ORD-1368,Kavya Desai,9463016614,kavya.desai65@example.com,Classic Cold Brew Bottle x2,480.00,shipped,DTDC,DT802693852,2026-12-05,2026-12-05,
+ORD-1369,Tanvi Menon,9756783995,tanvi.menon113@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,,,2026-11-20,,
+ORD-1370,Ishaan Desai,9404713332,ishaan.desai169@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB157635190,2026-12-09,2026-12-11,2026-12-16
+ORD-1371,Arjun Kulkarni,9795392488,arjun.kulkarni297@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,XpressBees,XB668909764,2026-12-09,2026-12-10,2026-12-14
+ORD-1372,Sanya Rao,9389854268,sanya.rao27@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB253785761,2026-11-20,2026-11-21,2026-11-23
+ORD-1373,Diya Joshi,9950488739,diya.joshi41@example.com,Dark Chocolate Mocha,270.00,returned,BlueDart,BD105061082,2026-11-26,2026-11-27,2026-11-30
+ORD-1374,Ananya Agarwal,9592080329,ananya.agarwal107@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,Delhivery,DL759792599,2026-12-11,2026-12-12,2026-12-16
+ORD-1375,Siddharth Agarwal,9517532243,siddharth.agarwal206@example.com,Cafe Latte + Almond Milk x3,870.00,delivered,Delhivery,DL884539206,2026-12-14,2026-12-15,2026-12-16
+ORD-1376,Tanvi Agarwal,9426283245,tanvi.agarwal164@example.com,Iced Matcha Latte,290.00,shipped,Delhivery,DL342950952,2026-11-06,2026-11-08,
+ORD-1377,Riya Singh,9529123992,riya.singh176@example.com,Classic Cold Brew Bottle,240.00,delivered,DTDC,DT279336562,2026-11-09,2026-11-09,2026-11-10
+ORD-1378,Sneha Gupta,9513600440,sneha.gupta152@example.com,Classic Cold Brew Bottle,240.00,delivered,DTDC,DT565644493,2026-11-13,2026-11-15,2026-11-17
+ORD-1379,Rohan Kapoor,9871318048,rohan.kapoor175@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD345262270,2026-11-21,2026-11-21,2026-11-23
+ORD-1380,Vikram Gupta,9178663096,vikram.gupta108@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,BlueDart,BD502859804,2026-11-23,2026-11-25,2026-11-28
+ORD-1381,Siddharth Gupta,9113169872,siddharth.gupta273@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,BlueDart,BD151791998,2026-12-10,2026-12-12,2026-12-13
+ORD-1382,Riya Nair,9327268503,riya.nair213@example.com,Dark Chocolate Mocha,270.00,delivered,Delhivery,DL320648482,2026-11-16,2026-11-18,2026-11-19
+ORD-1383,Aditi Reddy,9101815992,aditi.reddy154@example.com,Cafe Latte + Almond Milk x2,580.00,shipped,Delhivery,DL549710722,2026-11-29,2026-11-29,
+ORD-1384,Sanya Mehta,9429233929,sanya.mehta261@example.com,Chikmagalur Arabica Dark 250g,490.00,packed,Delhivery,DL935327024,2026-11-15,,
+ORD-1385,Tanvi Reddy,9766430218,tanvi.reddy134@example.com,Iced Matcha Latte x3,870.00,delivered,DTDC,DT272199842,2026-11-20,2026-11-20,2026-11-25
+ORD-1386,Siddharth Sharma,9951405188,siddharth.sharma254@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,BlueDart,BD113689561,2026-12-01,2026-12-03,2026-12-04
+ORD-1387,Kavya Desai,9191969690,kavya.desai56@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD876920515,2026-11-14,2026-11-16,2026-11-17
+ORD-1388,Priya Bhat,9484194737,priya.bhat131@example.com,Swiss Water Decaf Espresso 250g,540.00,returned,XpressBees,XB153773200,2026-11-30,2026-11-30,2026-12-02
+ORD-1389,Kavya Menon,9185675980,kavya.menon20@example.com,Classic Cold Brew Bottle,240.00,shipped,BlueDart,BD202003827,2026-11-19,2026-11-19,
+ORD-1390,Rohan Bhat,9131994523,rohan.bhat4@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,XpressBees,XB767660223,2026-11-24,2026-11-25,2026-11-26
+ORD-1391,Kavya Mehta,9572309605,kavya.mehta190@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,DTDC,DT997335002,2026-11-17,2026-11-18,2026-11-22
+ORD-1392,Riya Mehta,9907464398,riya.mehta215@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,Delhivery,DL211361103,2026-12-13,2026-12-14,
+ORD-1393,Arjun Sharma,9839462365,arjun.sharma302@example.com,Dark Chocolate Mocha x2,540.00,shipped,XpressBees,XB936621291,2026-12-05,2026-12-06,
+ORD-1394,Siddharth Desai,9604669821,siddharth.desai313@example.com,Chikmagalur Arabica Medium 250g x2,960.00,packed,,,2026-12-08,,
+ORD-1395,Meera Mehta,9696776072,meera.mehta249@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,DTDC,DT803272515,2026-12-12,2026-12-13,2026-12-14
+ORD-1396,Kabir Menon,9344258191,kabir.menon268@example.com,Swiss Water Decaf Espresso 250g x3,1620.00,shipped,BlueDart,BD564766900,2026-11-25,2026-11-27,
+ORD-1397,Aarav Gupta,9180792472,aarav.gupta127@example.com,Dark Chocolate Mocha,270.00,shipped,Delhivery,DL987380851,2026-11-22,2026-11-24,
+ORD-1398,Siddharth Desai,9604669821,siddharth.desai313@example.com,Chikmagalur Arabica Medium 250g,480.00,returned,XpressBees,XB632398698,2026-11-14,2026-11-14,2026-11-15
+ORD-1399,Ananya Kulkarni,9873174285,ananya.kulkarni251@example.com,Vanilla Sweet Cream Cold Brew,270.00,returned,Delhivery,DL691090113,2026-12-13,2026-12-15,2026-12-16
+ORD-1400,Siddharth Agarwal,9517532243,siddharth.agarwal206@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB194510603,2026-11-10,2026-11-11,2026-11-15
+ORD-1401,Diya Kapoor,9551450815,diya.kapoor161@example.com,Chikmagalur Arabica Dark 250g x3,1470.00,shipped,BlueDart,BD533190034,2026-12-15,2026-12-16,
+ORD-1402,Vikram Patel,9719927151,vikram.patel18@example.com,Iced Matcha Latte,290.00,packed,,,2026-11-08,,
+ORD-1403,Sneha Kapoor,9491079829,sneha.kapoor155@example.com,Iced Matcha Latte,290.00,shipped,DTDC,DT490136011,2026-11-17,2026-11-17,
+ORD-1404,Sneha Agarwal,9817112652,sneha.agarwal114@example.com,Dark Chocolate Mocha,270.00,shipped,XpressBees,XB869505738,2026-11-08,2026-11-10,
+ORD-1405,Tanvi Sharma,9270894498,tanvi.sharma186@example.com,Dark Chocolate Mocha,270.00,shipped,BlueDart,BD466529415,2026-12-02,2026-12-03,
+ORD-1406,Varun Mehta,9141078352,varun.mehta149@example.com,Iced Matcha Latte,290.00,shipped,Delhivery,DL628734252,2026-12-14,2026-12-14,
+ORD-1407,Vikram Agarwal,9523076025,vikram.agarwal209@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,XpressBees,XB331487470,2026-12-09,2026-12-10,2026-12-12
+ORD-1408,Aditi Kulkarni,9610173760,aditi.kulkarni173@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,BlueDart,BD929084565,2026-11-06,2026-11-07,2026-11-11
+ORD-1409,Varun Menon,9571537429,varun.menon301@example.com,Iced Matcha Latte,290.00,delivered,BlueDart,BD694022242,2026-11-13,2026-11-14,2026-11-19
+ORD-1410,Ishaan Singh,9327761953,ishaan.singh247@example.com,Iced Matcha Latte x2,580.00,packed,,,2026-11-02,,
+ORD-1411,Kavya Desai,9463016614,kavya.desai65@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,XpressBees,XB549537843,2026-11-26,2026-11-28,
+ORD-1412,Aarav Gupta,9180792472,aarav.gupta127@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB964144020,2026-11-28,2026-11-28,2026-11-30
+ORD-1413,Rohan Iyer,9595744935,rohan.iyer211@example.com,Iced Matcha Latte,290.00,shipped,Delhivery,DL315703009,2026-11-26,2026-11-26,
+ORD-1414,Ananya Nair,9371011200,ananya.nair319@example.com,Classic Cold Brew Bottle x2,480.00,returned,Delhivery,DL641051458,2026-12-08,2026-12-10,2026-12-13
+ORD-1415,Siddharth Joshi,9384602384,siddharth.joshi59@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,XpressBees,XB823963430,2026-11-04,2026-11-06,
+ORD-1416,Siddharth Gupta,9113169872,siddharth.gupta273@example.com,Classic Cold Brew Bottle x2,480.00,delivered,BlueDart,BD127135757,2026-12-16,2026-12-16,2026-12-16
+ORD-1417,Sanya Rao,9389854268,sanya.rao27@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,DTDC,DT833784779,2026-12-06,2026-12-07,
+ORD-1418,Arjun Gupta,9807577342,arjun.gupta74@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,BlueDart,BD485132332,2026-11-12,2026-11-13,2026-11-14
+ORD-1419,Pranav Gupta,9272684373,pranav.gupta315@example.com,Iced Matcha Latte x2,580.00,shipped,XpressBees,XB355116198,2026-11-11,2026-11-13,
+ORD-1420,Tanvi Nair,9129635852,tanvi.nair147@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,delivered,DTDC,DT692839277,2026-11-03,2026-11-03,2026-11-04
+ORD-1421,Diya Bhat,9996139578,diya.bhat128@example.com,Swiss Water Decaf Espresso 250g,540.00,packed,,,2026-11-18,,
+ORD-1422,Kavya Mehta,9922286180,kavya.mehta188@example.com,Iced Matcha Latte x2,580.00,delivered,DTDC,DT581911354,2026-12-04,2026-12-04,2026-12-05
+ORD-1423,Sneha Joshi,9161073976,sneha.joshi95@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,XpressBees,XB399694490,2026-12-14,2026-12-16,2026-12-16
+ORD-1424,Aarav Kulkarni,9731832764,aarav.kulkarni66@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB862023079,2026-11-25,2026-11-25,2026-11-26
+ORD-1425,Riya Nair,9959629660,riya.nair78@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,,,2026-11-06,,
+ORD-1426,Aditi Reddy,9101815992,aditi.reddy154@example.com,Dark Chocolate Mocha x2,540.00,shipped,DTDC,DT664138658,2026-12-12,2026-12-12,
+ORD-1427,Varun Singh,9639931481,varun.singh94@example.com,Iced Matcha Latte,290.00,delivered,XpressBees,XB198725784,2026-11-20,2026-11-21,2026-11-23
+ORD-1428,Tanvi Kapoor,9643189555,tanvi.kapoor109@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB702728525,2026-11-07,2026-11-09,2026-11-10
+ORD-1429,Tanvi Iyer,9237859287,tanvi.iyer58@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,,,2026-11-07,,
+ORD-1430,Aarav Nair,9927982963,aarav.nair124@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,XpressBees,XB375512010,2026-12-09,2026-12-11,2026-12-14
+ORD-1431,Pranav Gupta,9199585092,pranav.gupta12@example.com,Iced Matcha Latte x2,580.00,delivered,XpressBees,XB622702576,2026-11-14,2026-11-14,2026-11-17
+ORD-1432,Kavya Rao,9228727266,kavya.rao98@example.com,Vanilla Sweet Cream Cold Brew,270.00,returned,BlueDart,BD773164268,2026-12-06,2026-12-06,2026-12-08
+ORD-1433,Tanvi Kapoor,9643189555,tanvi.kapoor109@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,XpressBees,XB794239754,2026-11-02,2026-11-02,2026-11-04
+ORD-1434,Pranav Gupta,9199585092,pranav.gupta12@example.com,Dark Chocolate Mocha x2,540.00,delivered,BlueDart,BD291117627,2026-12-12,2026-12-13,2026-12-16
+ORD-1435,Tanvi Mehta,9902099969,tanvi.mehta36@example.com,Swiss Water Decaf Espresso 250g x3,1620.00,delivered,XpressBees,XB564957091,2026-11-18,2026-11-19,2026-11-20
+ORD-1436,Rohan Rao,9926561919,rohan.rao199@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,BlueDart,BD911706504,2026-11-07,2026-11-09,
+ORD-1437,Diya Desai,9164035859,diya.desai299@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,BlueDart,BD411209672,2026-11-14,2026-11-16,2026-11-19
+ORD-1438,Ishaan Singh,9657233178,ishaan.singh310@example.com,Chikmagalur Arabica Dark 250g,490.00,returned,XpressBees,XB982747173,2026-11-22,2026-11-24,2026-11-25
+ORD-1439,Rohan Mehta,9446071904,rohan.mehta242@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT780801356,2026-11-21,2026-11-21,2026-11-24
+ORD-1440,Ananya Menon,9351785565,ananya.menon191@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,BlueDart,BD105400747,2026-12-09,2026-12-11,
+ORD-1441,Ananya Bhat,9563887247,ananya.bhat305@example.com,Cafe Latte + Almond Milk,290.00,returned,Delhivery,DL903477338,2026-11-27,2026-11-29,2026-12-02
+ORD-1442,Vikram Gupta,9178663096,vikram.gupta108@example.com,Cafe Latte + Almond Milk x3,870.00,packed,Delhivery,DL762375136,2026-12-07,,
+ORD-1443,Priya Iyer,9561479973,priya.iyer129@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,BlueDart,BD906425007,2026-11-10,2026-11-12,
+ORD-1444,Pranav Agarwal,9551034639,pranav.agarwal236@example.com,Iced Matcha Latte,290.00,shipped,BlueDart,BD311975522,2026-11-30,2026-12-02,
+ORD-1445,Arjun Kulkarni,9795392488,arjun.kulkarni297@example.com,Dark Chocolate Mocha x3,810.00,delivered,Delhivery,DL207422565,2026-11-04,2026-11-05,2026-11-10
+ORD-1446,Diya Kulkarni,9899925830,diya.kulkarni35@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT844594995,2026-11-07,2026-11-09,2026-11-11
+ORD-1447,Ananya Joshi,9357553274,ananya.joshi289@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,returned,BlueDart,BD436311814,2026-12-06,2026-12-06,2026-12-08
+ORD-1448,Siddharth Gupta,9705557720,siddharth.gupta223@example.com,Classic Cold Brew Bottle x2,480.00,delivered,XpressBees,XB596979657,2026-11-25,2026-11-26,2026-11-29
+ORD-1449,Rohan Desai,9813219781,rohan.desai156@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD401309071,2026-11-08,2026-11-08,2026-11-13
+ORD-1450,Vikram Bhat,9765055833,vikram.bhat100@example.com,Classic Cold Brew Bottle x2,480.00,shipped,BlueDart,BD644578566,2026-12-12,2026-12-14,
+ORD-1451,Aditi Sharma,9675770529,aditi.sharma15@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,DTDC,DT683545743,2026-12-14,2026-12-16,2026-12-16
+ORD-1452,Rohan Sharma,9882839238,rohan.sharma76@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,,,2026-11-09,,
+ORD-1453,Arjun Mehta,9291735734,arjun.mehta148@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT639198004,2026-11-21,2026-11-21,2026-11-23
+ORD-1454,Priya Reddy,9457887167,priya.reddy314@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,Delhivery,DL708121468,2026-12-06,2026-12-08,2026-12-10
+ORD-1455,Ishaan Singh,9327761953,ishaan.singh247@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,BlueDart,BD383851293,2026-12-02,2026-12-03,
+ORD-1456,Neha Kapoor,9870530217,neha.kapoor119@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,XpressBees,XB604308858,2026-11-23,2026-11-24,2026-11-25
+ORD-1457,Kavya Menon,9185675980,kavya.menon20@example.com,Vanilla Sweet Cream Cold Brew,270.00,returned,DTDC,DT996437267,2026-11-06,2026-11-08,2026-11-11
+ORD-1458,Varun Kapoor,9556489494,varun.kapoor296@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT731015334,2026-11-22,2026-11-24,2026-11-25
+ORD-1459,Tanvi Joshi,9305665554,tanvi.joshi264@example.com,Classic Cold Brew Bottle,240.00,packed,,,2026-11-13,,
+ORD-1460,Riya Singh,9529123992,riya.singh176@example.com,Dark Chocolate Mocha x2,540.00,packed,,,2026-12-16,,
+ORD-1461,Siddharth Kapoor,9678998028,siddharth.kapoor71@example.com,Dark Chocolate Mocha,270.00,delivered,DTDC,DT327114760,2026-11-05,2026-11-05,2026-11-07
+ORD-1462,Kabir Sharma,9250519597,kabir.sharma80@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,DTDC,DT873368624,2026-11-04,,
+ORD-1463,Tanvi Iyer,9237859287,tanvi.iyer58@example.com,Dark Chocolate Mocha x2,540.00,delivered,Delhivery,DL794989306,2026-11-09,2026-11-10,2026-11-11
+ORD-1464,Aarav Nair,9927982963,aarav.nair124@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,BlueDart,BD714469480,2026-12-08,2026-12-08,
+ORD-1465,Tanvi Kulkarni,9835098955,tanvi.kulkarni28@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD872608028,2026-11-21,2026-11-23,2026-11-26
+ORD-1466,Riya Sharma,9668132202,riya.sharma43@example.com,Swiss Water Decaf Espresso 250g,540.00,returned,Delhivery,DL335540097,2026-11-16,2026-11-17,2026-11-22
+ORD-1467,Siddharth Reddy,9304451095,siddharth.reddy73@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT586909856,2026-12-06,2026-12-08,2026-12-13
+ORD-1468,Diya Kulkarni,9899925830,diya.kulkarni35@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,Delhivery,DL661257031,2026-12-15,2026-12-16,2026-12-16
+ORD-1469,Rohan Sharma,9882839238,rohan.sharma76@example.com,Chikmagalur Arabica Dark 250g,490.00,packed,BlueDart,BD200061963,2026-11-08,,
+ORD-1470,Aarav Singh,9448981305,aarav.singh246@example.com,Chikmagalur Arabica Light 250g x3,1440.00,delivered,XpressBees,XB660540722,2026-12-16,2026-12-16,2026-12-16
+ORD-1471,Meera Sharma,9782560971,meera.sharma22@example.com,Iced Matcha Latte,290.00,returned,XpressBees,XB476365632,2026-11-16,2026-11-18,2026-11-23
+ORD-1472,Neha Verma,9753876785,neha.verma50@example.com,Cafe Latte + Almond Milk,290.00,delivered,BlueDart,BD404155269,2026-12-02,2026-12-04,2026-12-09
+ORD-1473,Vikram Agarwal,9523076025,vikram.agarwal209@example.com,Classic Cold Brew Bottle,240.00,shipped,BlueDart,BD658090039,2026-12-16,2026-12-16,
+ORD-1474,Meera Nair,9443285529,meera.nair192@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,BlueDart,BD266192234,2026-11-23,2026-11-24,2026-11-29
+ORD-1475,Priya Iyer,9561479973,priya.iyer129@example.com,Classic Cold Brew Bottle x2,480.00,delivered,DTDC,DT830794809,2026-11-23,2026-11-24,2026-11-26
+ORD-1476,Rohan Iyer,9595744935,rohan.iyer211@example.com,Iced Matcha Latte x2,580.00,delivered,XpressBees,XB372491666,2026-11-23,2026-11-24,2026-11-29
+ORD-1477,Riya Singh,9529123992,riya.singh176@example.com,Cafe Latte + Almond Milk x2,580.00,packed,Delhivery,DL579527597,2026-11-04,,
+ORD-1478,Sanya Kulkarni,9180943908,sanya.kulkarni82@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,BlueDart,BD272591127,2026-11-25,2026-11-26,2026-11-27
+ORD-1479,Pranav Gupta,9415143362,pranav.gupta46@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,BlueDart,BD382492880,2026-12-11,2026-12-11,
+ORD-1480,Sneha Singh,9772966010,sneha.singh189@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,DTDC,DT864080940,2026-11-21,2026-11-23,
+ORD-1481,Pranav Bhat,9345938494,pranav.bhat29@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT309107461,2026-12-04,2026-12-04,2026-12-09
+ORD-1482,Sanya Mehta,9429233929,sanya.mehta261@example.com,Iced Matcha Latte x2,580.00,shipped,BlueDart,BD486267885,2026-11-03,2026-11-03,
+ORD-1483,Arjun Agarwal,9896233790,arjun.agarwal0@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT819044151,2026-11-21,2026-11-22,2026-11-26
+ORD-1484,Ishaan Menon,9738923667,ishaan.menon300@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,BlueDart,BD690120616,2026-12-12,2026-12-13,
+ORD-1485,Vikram Bhat,9754586204,vikram.bhat286@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,,,2026-12-02,,
+ORD-1486,Varun Kulkarni,9721609600,varun.kulkarni99@example.com,Dark Chocolate Mocha x3,810.00,shipped,Delhivery,DL537157475,2026-11-30,2026-12-02,
+ORD-1487,Aarav Gupta,9489747629,aarav.gupta54@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT677569362,2026-12-09,2026-12-11,2026-12-14
+ORD-1488,Vikram Gupta,9935147672,vikram.gupta226@example.com,Cafe Latte + Almond Milk,290.00,shipped,XpressBees,XB831856709,2026-11-25,2026-11-26,
+ORD-1489,Ishaan Menon,9738923667,ishaan.menon300@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,Delhivery,DL826829775,2026-11-22,2026-11-24,2026-11-26
+ORD-1490,Diya Kapoor,9551450815,diya.kapoor161@example.com,Cafe Latte + Almond Milk x3,870.00,delivered,DTDC,DT366564581,2026-12-16,2026-12-16,2026-12-16
+ORD-1491,Tanvi Kulkarni,9624232414,tanvi.kulkarni204@example.com,Vanilla Sweet Cream Cold Brew,270.00,returned,DTDC,DT479608458,2026-11-16,2026-11-16,2026-11-21
+ORD-1492,Ishaan Nair,9940081098,ishaan.nair137@example.com,Chikmagalur Arabica Light 250g x3,1440.00,shipped,XpressBees,XB891468251,2026-12-04,2026-12-04,
+ORD-1493,Pranav Kapoor,9838194420,pranav.kapoor120@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,Delhivery,DL998007554,2026-12-04,2026-12-06,2026-12-09
+ORD-1494,Arjun Kulkarni,9305718272,arjun.kulkarni79@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,XpressBees,XB759091699,2026-11-04,2026-11-04,2026-11-09
+ORD-1495,Kavya Gupta,9508157429,kavya.gupta21@example.com,Dark Chocolate Mocha,270.00,delivered,DTDC,DT626998235,2026-11-10,2026-11-10,2026-11-15
+ORD-1496,Aarav Kapoor,9527849588,aarav.kapoor143@example.com,Cafe Latte + Almond Milk,290.00,shipped,XpressBees,XB613592269,2026-12-13,2026-12-15,
+ORD-1497,Arjun Rao,9184611066,arjun.rao16@example.com,Iced Matcha Latte,290.00,packed,,,2026-12-05,,
+ORD-1498,Tanvi Kapoor,9865523129,tanvi.kapoor61@example.com,Iced Matcha Latte,290.00,shipped,Delhivery,DL507407714,2026-12-16,2026-12-16,
+ORD-1499,Kabir Iyer,9501486939,kabir.iyer51@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,,,2026-12-05,,
+ORD-1500,Meera Verma,9624557080,meera.verma121@example.com,Classic Cold Brew Bottle,240.00,shipped,Delhivery,DL635550230,2026-11-23,2026-11-24,
+ORD-1501,Ananya Agarwal,9592080329,ananya.agarwal107@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,DTDC,DT583966573,2026-11-21,2026-11-21,2026-11-26
+ORD-1502,Kavya Agarwal,9176228245,kavya.agarwal67@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,shipped,XpressBees,XB508970423,2026-12-01,2026-12-01,
+ORD-1503,Arjun Gupta,9807577342,arjun.gupta74@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB244387866,2026-11-20,2026-11-22,2026-11-27
+ORD-1504,Siddharth Gupta,9113169872,siddharth.gupta273@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,BlueDart,BD527780790,2026-11-11,2026-11-11,2026-11-13
+ORD-1505,Aditi Nair,9530747414,aditi.nair30@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,BlueDart,BD583027931,2026-11-06,2026-11-08,2026-11-11
+ORD-1506,Arjun Patel,9937643439,arjun.patel133@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,DTDC,DT121298026,2026-11-30,2026-12-01,
+ORD-1507,Neha Rao,9821218382,neha.rao62@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,returned,Delhivery,DL937850514,2026-12-04,2026-12-05,2026-12-08
+ORD-1508,Varun Nair,9599277266,varun.nair166@example.com,Iced Matcha Latte,290.00,shipped,XpressBees,XB758916457,2026-12-11,2026-12-12,
+ORD-1509,Siddharth Gupta,9565492204,siddharth.gupta237@example.com,Chikmagalur Arabica Light 250g x2,960.00,shipped,XpressBees,XB777824658,2026-11-25,2026-11-27,
+ORD-1510,Vikram Singh,9412737284,vikram.singh292@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,DTDC,DT345047145,2026-12-06,2026-12-07,2026-12-10
+ORD-1511,Varun Mehta,9141078352,varun.mehta149@example.com,Classic Cold Brew Bottle,240.00,delivered,DTDC,DT903046674,2026-11-18,2026-11-20,2026-11-25
+ORD-1512,Kabir Desai,9735760237,kabir.desai230@example.com,Cafe Latte + Almond Milk,290.00,packed,,,2026-12-08,,
+ORD-1513,Diya Bhat,9996139578,diya.bhat128@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,BlueDart,BD608079376,2026-12-10,2026-12-12,2026-12-13
+ORD-1514,Riya Gupta,9485451171,riya.gupta13@example.com,Cafe Latte + Almond Milk,290.00,returned,DTDC,DT763682156,2026-12-10,2026-12-10,2026-12-11
+ORD-1515,Rohan Rao,9926561919,rohan.rao199@example.com,Classic Cold Brew Bottle,240.00,shipped,Delhivery,DL240957723,2026-11-18,2026-11-20,
+ORD-1516,Riya Bhat,9276777762,riya.bhat87@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,XpressBees,XB601645174,2026-11-26,2026-11-28,2026-12-01
+ORD-1517,Diya Menon,9191462297,diya.menon280@example.com,Dark Chocolate Mocha,270.00,returned,Delhivery,DL734399876,2026-11-12,2026-11-14,2026-11-18
+ORD-1518,Kabir Mehta,9809129316,kabir.mehta288@example.com,Cafe Latte + Almond Milk,290.00,shipped,DTDC,DT617169553,2026-11-27,2026-11-29,
+ORD-1519,Arjun Iyer,9383968123,arjun.iyer116@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,Delhivery,DL425958941,2026-11-30,2026-11-30,2026-12-01
+ORD-1520,Neha Gupta,9994027897,neha.gupta267@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB911182636,2026-12-16,2026-12-16,2026-12-16
+ORD-1521,Rohan Bhat,9131994523,rohan.bhat4@example.com,Cafe Latte + Almond Milk x2,580.00,shipped,DTDC,DT302476546,2026-12-16,2026-12-16,
+ORD-1522,Arjun Kapoor,9771641650,arjun.kapoor287@example.com,Cafe Latte + Almond Milk,290.00,delivered,XpressBees,XB989516564,2026-11-05,2026-11-06,2026-11-08
+ORD-1523,Tanvi Reddy,9766430218,tanvi.reddy134@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT405669440,2026-11-07,2026-11-09,2026-11-14
+ORD-1524,Ishaan Nair,9940081098,ishaan.nair137@example.com,Cafe Latte + Almond Milk,290.00,delivered,DTDC,DT218494225,2026-12-08,2026-12-10,2026-12-14
+ORD-1525,Pranav Reddy,9844826434,pranav.reddy316@example.com,Dark Chocolate Mocha,270.00,shipped,DTDC,DT120825650,2026-12-04,2026-12-04,
+ORD-1526,Meera Desai,9754049436,meera.desai25@example.com,Iced Matcha Latte,290.00,returned,DTDC,DT234259822,2026-11-28,2026-11-30,2026-12-04
+ORD-1527,Rohan Bhat,9131994523,rohan.bhat4@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT551232519,2026-12-03,2026-12-04,2026-12-08
+ORD-1528,Kavya Mehta,9572309605,kavya.mehta190@example.com,Dark Chocolate Mocha x2,540.00,delivered,Delhivery,DL160170716,2026-12-11,2026-12-12,2026-12-16
+ORD-1529,Tanvi Mehta,9902099969,tanvi.mehta36@example.com,Iced Matcha Latte,290.00,delivered,XpressBees,XB989328868,2026-11-30,2026-11-30,2026-12-01
+ORD-1530,Aarav Gupta,9180792472,aarav.gupta127@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,Delhivery,DL594817420,2026-12-14,2026-12-16,2026-12-16
+ORD-1531,Varun Verma,9740799178,varun.verma266@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,DTDC,DT270307732,2026-11-27,2026-11-29,
+ORD-1532,Kavya Gupta,9508157429,kavya.gupta21@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT313377873,2026-11-06,2026-11-07,2026-11-08
+ORD-1533,Ananya Kulkarni,9496776692,ananya.kulkarni111@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,Delhivery,DL952970198,2026-12-16,2026-12-16,2026-12-16
+ORD-1534,Tanvi Kapoor,9865523129,tanvi.kapoor61@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,XpressBees,XB839170893,2026-12-14,2026-12-16,2026-12-16
+ORD-1535,Kavya Mehta,9572309605,kavya.mehta190@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT915571513,2026-11-03,2026-11-05,2026-11-06
+ORD-1536,Aditi Nair,9530747414,aditi.nair30@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,Delhivery,DL623817304,2026-12-10,2026-12-10,
+ORD-1537,Riya Joshi,9760904107,riya.joshi162@example.com,Iced Matcha Latte x2,580.00,shipped,Delhivery,DL122927426,2026-11-18,2026-11-20,
+ORD-1538,Tanvi Desai,9248578017,tanvi.desai193@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,XpressBees,XB858733870,2026-12-14,2026-12-15,2026-12-16
+ORD-1539,Arjun Reddy,9471178705,arjun.reddy150@example.com,Iced Matcha Latte x2,580.00,delivered,DTDC,DT447549695,2026-12-05,2026-12-07,2026-12-11
+ORD-1540,Aditi Singh,9338836384,aditi.singh140@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT979843968,2026-11-18,2026-11-19,2026-11-24
+ORD-1541,Siddharth Sharma,9378304807,siddharth.sharma187@example.com,Dark Chocolate Mocha,270.00,shipped,Delhivery,DL120100290,2026-11-22,2026-11-24,
+ORD-1542,Tanvi Sharma,9270894498,tanvi.sharma186@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB303870775,2026-11-12,2026-11-14,2026-11-18
+ORD-1543,Rohan Kulkarni,9932894596,rohan.kulkarni282@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT218609961,2026-11-05,2026-11-05,2026-11-10
+ORD-1544,Sanya Iyer,9384412919,sanya.iyer34@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,Delhivery,DL214949614,2026-12-14,2026-12-15,2026-12-16
+ORD-1545,Neha Verma,9753876785,neha.verma50@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,,,2026-11-04,,
+ORD-1546,Ananya Nair,9371011200,ananya.nair319@example.com,Classic Cold Brew Bottle,240.00,delivered,BlueDart,BD114051099,2026-11-01,2026-11-01,2026-11-05
+ORD-1547,Ananya Bhat,9217734861,ananya.bhat40@example.com,Dark Chocolate Mocha x2,540.00,delivered,XpressBees,XB982644252,2026-11-11,2026-11-12,2026-11-13
+ORD-1548,Pranav Gupta,9272684373,pranav.gupta315@example.com,Classic Cold Brew Bottle,240.00,shipped,BlueDart,BD331820924,2026-11-27,2026-11-29,
+ORD-1549,Ishaan Verma,9214257751,ishaan.verma49@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,Delhivery,DL664994379,2026-12-04,2026-12-06,2026-12-08
+ORD-1550,Aarav Reddy,9583724666,aarav.reddy291@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,DTDC,DT824230874,2026-12-10,2026-12-11,
+ORD-1551,Tanvi Bhat,9475767056,tanvi.bhat218@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT806019487,2026-11-21,2026-11-21,2026-11-26
+ORD-1552,Ananya Kulkarni,9824022357,ananya.kulkarni307@example.com,Dark Chocolate Mocha x3,810.00,packed,,,2026-11-11,,
+ORD-1553,Varun Nair,9599277266,varun.nair166@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,Delhivery,DL704672023,2026-11-26,2026-11-28,
+ORD-1554,Tanvi Kapoor,9643189555,tanvi.kapoor109@example.com,Cafe Latte + Almond Milk x2,580.00,returned,DTDC,DT585764529,2026-11-30,2026-12-01,2026-12-05
+ORD-1555,Arjun Agarwal,9896233790,arjun.agarwal0@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,shipped,Delhivery,DL424100009,2026-11-13,2026-11-13,
+ORD-1556,Varun Kapoor,9373506211,varun.kapoor153@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT694491286,2026-11-02,2026-11-04,2026-11-09
+ORD-1557,Vikram Singh,9412737284,vikram.singh292@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,Delhivery,DL384528891,2026-12-07,2026-12-08,2026-12-13
+ORD-1558,Aarav Gupta,9180792472,aarav.gupta127@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB711028819,2026-11-10,2026-11-10,2026-11-11
+ORD-1559,Varun Nair,9599277266,varun.nair166@example.com,Dark Chocolate Mocha,270.00,packed,,,2026-11-02,,
+ORD-1560,Aarav Mehta,9637500247,aarav.mehta48@example.com,Classic Cold Brew Bottle,240.00,packed,BlueDart,BD927749187,2026-11-22,,
+ORD-1561,Kavya Menon,9341206079,kavya.menon171@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,Delhivery,DL902813840,2026-12-09,2026-12-11,2026-12-16
+ORD-1562,Ananya Kapoor,9349817734,ananya.kapoor5@example.com,Cafe Latte + Almond Milk,290.00,delivered,Delhivery,DL450932787,2026-11-26,2026-11-28,2026-11-30
+ORD-1563,Riya Nair,9959629660,riya.nair78@example.com,Chikmagalur Arabica Medium 250g x2,960.00,returned,BlueDart,BD338462628,2026-11-18,2026-11-19,2026-11-22
+ORD-1564,Varun Rao,9612153089,varun.rao201@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD688574163,2026-11-10,2026-11-11,2026-11-14
+ORD-1565,Riya Sharma,9668132202,riya.sharma43@example.com,Cafe Latte + Almond Milk,290.00,packed,,,2026-12-08,,
+ORD-1566,Aarav Singh,9448981305,aarav.singh246@example.com,Iced Matcha Latte,290.00,delivered,Delhivery,DL702549133,2026-11-10,2026-11-12,2026-11-17
+ORD-1567,Sanya Reddy,9702269164,sanya.reddy126@example.com,Swiss Water Decaf Espresso 250g,540.00,packed,,,2026-11-26,,
+ORD-1568,Neha Sharma,9176428684,neha.sharma294@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT304536802,2026-11-23,2026-11-24,2026-11-27
+ORD-1569,Sneha Singh,9570040006,sneha.singh304@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,XpressBees,XB769136744,2026-11-24,2026-11-24,2026-11-28
+ORD-1570,Meera Sharma,9782560971,meera.sharma22@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,BlueDart,BD894119729,2026-12-11,2026-12-11,2026-12-13
+ORD-1571,Siddharth Menon,9811443654,siddharth.menon317@example.com,Chikmagalur Arabica Light 250g x2,960.00,packed,BlueDart,BD427618008,2026-12-16,,
+ORD-1572,Kabir Desai,9735760237,kabir.desai230@example.com,Dark Chocolate Mocha,270.00,delivered,Delhivery,DL318830034,2026-11-12,2026-11-14,2026-11-19
+ORD-1573,Kabir Kulkarni,9816114302,kabir.kulkarni132@example.com,Iced Matcha Latte,290.00,shipped,BlueDart,BD504378331,2026-12-07,2026-12-09,
+ORD-1574,Priya Joshi,9424557359,priya.joshi269@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,DTDC,DT156999852,2026-12-04,2026-12-05,2026-12-06
+ORD-1575,Sanya Iyer,9384412919,sanya.iyer34@example.com,Cafe Latte + Almond Milk x2,580.00,shipped,DTDC,DT215847550,2026-11-04,2026-11-04,
+ORD-1576,Varun Mehta,9141078352,varun.mehta149@example.com,Cafe Latte + Almond Milk,290.00,delivered,BlueDart,BD438718269,2026-11-01,2026-11-02,2026-11-07
+ORD-1577,Neha Iyer,9784907325,neha.iyer272@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,BlueDart,BD142683817,2026-11-17,2026-11-17,2026-11-22
+ORD-1578,Rohan Desai,9813219781,rohan.desai156@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,DTDC,DT834773724,2026-12-15,2026-12-16,
+ORD-1579,Tanvi Kulkarni,9230307805,tanvi.kulkarni181@example.com,Classic Cold Brew Bottle,240.00,returned,DTDC,DT971763327,2026-11-14,2026-11-14,2026-11-17
+ORD-1580,Aditi Kapoor,9994310083,aditi.kapoor198@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,returned,Delhivery,DL466990085,2026-12-02,2026-12-03,2026-12-05
+ORD-1581,Meera Agarwal,9830448745,meera.agarwal44@example.com,Cafe Latte + Almond Milk,290.00,shipped,Delhivery,DL548108259,2026-11-06,2026-11-06,
+ORD-1582,Aditi Kulkarni,9409350265,aditi.kulkarni293@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT582291740,2026-11-08,2026-11-10,2026-11-12
+ORD-1583,Riya Iyer,9821221887,riya.iyer105@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,Delhivery,DL431784498,2026-12-04,2026-12-06,
+ORD-1584,Kabir Menon,9344258191,kabir.menon268@example.com,Chikmagalur Arabica Light 250g,480.00,packed,,,2026-12-07,,
+ORD-1585,Ananya Joshi,9357553274,ananya.joshi289@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,Delhivery,DL441017812,2026-12-09,2026-12-09,
+ORD-1586,Aditi Sharma,9675770529,aditi.sharma15@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,DTDC,DT575672443,2026-11-20,2026-11-22,2026-11-25
+ORD-1587,Aditi Gupta,9165082363,aditi.gupta77@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT750262890,2026-11-07,2026-11-09,2026-11-14
+ORD-1588,Tanvi Iyer,9392431670,tanvi.iyer118@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB243974416,2026-12-11,2026-12-13,2026-12-16
+ORD-1589,Sneha Mehta,9761330848,sneha.mehta240@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,Delhivery,DL275864280,2026-11-16,2026-11-16,2026-11-18
+ORD-1590,Arjun Rao,9184611066,arjun.rao16@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,XpressBees,XB338965760,2026-11-29,2026-12-01,2026-12-03
+ORD-1591,Pranav Kulkarni,9385201412,pranav.kulkarni104@example.com,Chikmagalur Arabica Dark 250g,490.00,returned,XpressBees,XB838586956,2026-11-18,2026-11-19,2026-11-23
+ORD-1592,Sanya Reddy,9702269164,sanya.reddy126@example.com,Cafe Latte + Almond Milk,290.00,delivered,DTDC,DT523216102,2026-11-22,2026-11-24,2026-11-29
+ORD-1593,Sneha Singh,9570040006,sneha.singh304@example.com,Iced Matcha Latte,290.00,packed,,,2026-12-14,,
+ORD-1594,Kavya Gupta,9848605284,kavya.gupta231@example.com,Dark Chocolate Mocha x2,540.00,delivered,XpressBees,XB889382867,2026-12-01,2026-12-01,2026-12-06
+ORD-1595,Aditi Kapoor,9994310083,aditi.kapoor198@example.com,Iced Matcha Latte x2,580.00,returned,DTDC,DT571967377,2026-12-04,2026-12-05,2026-12-08
+ORD-1596,Sneha Rao,9829627019,sneha.rao146@example.com,Dark Chocolate Mocha,270.00,delivered,Delhivery,DL597764108,2026-12-13,2026-12-15,2026-12-16
+ORD-1597,Pranav Gupta,9415143362,pranav.gupta46@example.com,Iced Matcha Latte,290.00,packed,,,2026-11-02,,
+ORD-1598,Varun Rao,9612153089,varun.rao201@example.com,Cafe Latte + Almond Milk,290.00,delivered,Delhivery,DL588212379,2026-11-17,2026-11-17,2026-11-20
+ORD-1599,Neha Kapoor,9561588882,neha.kapoor165@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,XpressBees,XB780830076,2026-12-09,2026-12-10,2026-12-11
+ORD-1600,Kabir Menon,9344258191,kabir.menon268@example.com,Cafe Latte + Almond Milk x2,580.00,returned,Delhivery,DL506603082,2026-11-07,2026-11-09,2026-11-13
+ORD-1601,Meera Sharma,9782560971,meera.sharma22@example.com,Chikmagalur Arabica Light 250g x3,1440.00,shipped,Delhivery,DL274079423,2026-11-04,2026-11-04,
+ORD-1602,Kabir Menon,9333754555,kabir.menon91@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,DTDC,DT772648626,2026-11-18,2026-11-18,2026-11-19
+ORD-1603,Kavya Agarwal,9176228245,kavya.agarwal67@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,XpressBees,XB634323575,2026-12-16,2026-12-16,
+ORD-1604,Ananya Rao,9628008852,ananya.rao278@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,XpressBees,XB587197988,2026-12-03,2026-12-04,2026-12-08
+ORD-1605,Ananya Bhat,9217734861,ananya.bhat40@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,Delhivery,DL152526165,2026-11-07,2026-11-07,2026-11-09
+ORD-1606,Tanvi Kulkarni,9835098955,tanvi.kulkarni28@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,,,2026-11-04,,
+ORD-1607,Varun Agarwal,9921155204,varun.agarwal308@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB291392758,2026-12-10,2026-12-10,2026-12-13
+ORD-1608,Varun Reddy,9781594897,varun.reddy312@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT138482956,2026-11-09,2026-11-09,2026-11-12
+ORD-1609,Neha Kapoor,9561588882,neha.kapoor165@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,packed,,,2026-11-19,,
+ORD-1610,Siddharth Rao,9790256940,siddharth.rao33@example.com,Classic Cold Brew Bottle,240.00,delivered,DTDC,DT665918566,2026-11-29,2026-11-30,2026-12-05
+ORD-1611,Ananya Agarwal,9592080329,ananya.agarwal107@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,BlueDart,BD619329173,2026-11-06,2026-11-08,2026-11-13
+ORD-1612,Tanvi Nair,9129635852,tanvi.nair147@example.com,Cafe Latte + Almond Milk,290.00,delivered,DTDC,DT239278422,2026-11-13,2026-11-15,2026-11-20
+ORD-1613,Siddharth Sharma,9951405188,siddharth.sharma254@example.com,Iced Matcha Latte x2,580.00,delivered,Delhivery,DL860839571,2026-12-05,2026-12-06,2026-12-08
+ORD-1614,Arjun Agarwal,9896233790,arjun.agarwal0@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,Delhivery,DL958525681,2026-12-09,2026-12-11,
+ORD-1615,Ishaan Bhat,9379340713,ishaan.bhat212@example.com,Cafe Latte + Almond Milk,290.00,delivered,Delhivery,DL112130346,2026-11-06,2026-11-08,2026-11-10
+ORD-1616,Pranav Mehta,9174539964,pranav.mehta144@example.com,Classic Cold Brew Bottle x2,480.00,delivered,DTDC,DT923594990,2026-11-14,2026-11-14,2026-11-15
+ORD-1617,Sneha Nair,9200273738,sneha.nair170@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,Delhivery,DL308322646,2026-12-15,2026-12-16,
+ORD-1618,Aditi Kulkarni,9610173760,aditi.kulkarni173@example.com,Dark Chocolate Mocha x3,810.00,packed,Delhivery,DL773451395,2026-11-05,,
+ORD-1619,Priya Desai,9643271261,priya.desai235@example.com,Iced Matcha Latte x2,580.00,delivered,BlueDart,BD996687959,2026-11-20,2026-11-22,2026-11-25
+ORD-1620,Ananya Joshi,9357553274,ananya.joshi289@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,DTDC,DT958494527,2026-11-10,2026-11-11,2026-11-12
+ORD-1621,Rohan Sharma,9882839238,rohan.sharma76@example.com,Classic Cold Brew Bottle x2,480.00,delivered,Delhivery,DL713086866,2026-11-22,2026-11-24,2026-11-28
+ORD-1622,Sneha Joshi,9161073976,sneha.joshi95@example.com,Chikmagalur Arabica Dark 250g x2,980.00,shipped,DTDC,DT862184916,2026-11-01,2026-11-01,
+ORD-1623,Ishaan Gupta,9510751046,ishaan.gupta139@example.com,Cafe Latte + Almond Milk,290.00,packed,,,2026-11-23,,
+ORD-1624,Aditi Reddy,9101815992,aditi.reddy154@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,BlueDart,BD935146073,2026-11-23,2026-11-23,2026-11-24
+ORD-1625,Ishaan Menon,9216070149,ishaan.menon227@example.com,Iced Matcha Latte,290.00,delivered,Delhivery,DL304238238,2026-11-14,2026-11-15,2026-11-19
+ORD-1626,Kabir Menon,9344258191,kabir.menon268@example.com,Classic Cold Brew Bottle x2,480.00,delivered,Delhivery,DL320317979,2026-12-10,2026-12-12,2026-12-13
+ORD-1627,Priya Desai,9643271261,priya.desai235@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,DTDC,DT147276808,2026-12-16,2026-12-16,2026-12-16
+ORD-1628,Meera Agarwal,9830448745,meera.agarwal44@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,DTDC,DT124137992,2026-11-13,2026-11-15,2026-11-18
+ORD-1629,Ananya Agarwal,9592080329,ananya.agarwal107@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,DTDC,DT929773829,2026-11-12,2026-11-13,2026-11-14
+ORD-1630,Ishaan Gupta,9510751046,ishaan.gupta139@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD321810768,2026-11-07,2026-11-09,2026-11-12
+ORD-1631,Kavya Gupta,9699226355,kavya.gupta281@example.com,Vanilla Sweet Cream Cold Brew,270.00,returned,Delhivery,DL283905107,2026-11-28,2026-11-28,2026-12-01
+ORD-1632,Siddharth Desai,9604669821,siddharth.desai313@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB825308245,2026-12-15,2026-12-15,2026-12-16
+ORD-1633,Rohan Reddy,9455281184,rohan.reddy196@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,XpressBees,XB761763552,2026-11-01,2026-11-02,2026-11-05
+ORD-1634,Sneha Nair,9200273738,sneha.nair170@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,shipped,BlueDart,BD911472797,2026-11-12,2026-11-13,
+ORD-1635,Ishaan Desai,9268075622,ishaan.desai290@example.com,Chikmagalur Arabica Light 250g,480.00,packed,,,2026-11-02,,
+ORD-1636,Varun Bhat,9472807202,varun.bhat233@example.com,Classic Cold Brew Bottle x2,480.00,shipped,XpressBees,XB348779766,2026-11-17,2026-11-17,
+ORD-1637,Siddharth Reddy,9304451095,siddharth.reddy73@example.com,Classic Cold Brew Bottle x3,720.00,delivered,DTDC,DT946944681,2026-11-02,2026-11-03,2026-11-07
+ORD-1638,Meera Mehta,9696776072,meera.mehta249@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,XpressBees,XB283396760,2026-11-16,2026-11-17,2026-11-20
+ORD-1639,Meera Bhat,9919382051,meera.bhat309@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD449899956,2026-11-01,2026-11-03,2026-11-04
+ORD-1640,Aditi Reddy,9101815992,aditi.reddy154@example.com,Iced Matcha Latte,290.00,shipped,Delhivery,DL688355778,2026-12-01,2026-12-01,
+ORD-1641,Aarav Singh,9448981305,aarav.singh246@example.com,Cafe Latte + Almond Milk,290.00,delivered,XpressBees,XB942150718,2026-11-02,2026-11-03,2026-11-08
+ORD-1642,Rohan Kapoor,9871318048,rohan.kapoor175@example.com,Iced Matcha Latte x2,580.00,delivered,BlueDart,BD893889313,2026-11-04,2026-11-06,2026-11-11
+ORD-1643,Meera Mehta,9696776072,meera.mehta249@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,BlueDart,BD982640532,2026-11-11,2026-11-12,2026-11-14
+ORD-1644,Pranav Nair,9812306873,pranav.nair157@example.com,Cafe Latte + Almond Milk,290.00,delivered,XpressBees,XB451551922,2026-11-08,2026-11-09,2026-11-10
+ORD-1645,Pranav Gupta,9415143362,pranav.gupta46@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,packed,,,2026-11-06,,
+ORD-1646,Rohan Patel,9554814084,rohan.patel75@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB310095433,2026-11-07,2026-11-07,2026-11-10
+ORD-1647,Varun Kapoor,9373506211,varun.kapoor153@example.com,Classic Cold Brew Bottle x3,720.00,returned,DTDC,DT195871622,2026-11-01,2026-11-03,2026-11-04
+ORD-1648,Siddharth Desai,9604669821,siddharth.desai313@example.com,Iced Matcha Latte,290.00,delivered,BlueDart,BD496450063,2026-11-28,2026-11-30,2026-12-01
+ORD-1649,Arjun Agarwal,9896233790,arjun.agarwal0@example.com,Iced Matcha Latte x2,580.00,delivered,BlueDart,BD352588284,2026-11-28,2026-11-29,2026-12-04
+ORD-1650,Varun Rao,9612153089,varun.rao201@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,Delhivery,DL811340600,2026-11-19,2026-11-19,2026-11-23
+ORD-1651,Siddharth Kapoor,9678998028,siddharth.kapoor71@example.com,Swiss Water Decaf Espresso 250g,540.00,packed,,,2026-11-23,,
+ORD-1652,Riya Nair,9959629660,riya.nair78@example.com,Classic Cold Brew Bottle x3,720.00,shipped,BlueDart,BD177036673,2026-12-08,2026-12-10,
+ORD-1653,Sanya Mehta,9969119330,sanya.mehta8@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,Delhivery,DL190906681,2026-11-19,2026-11-19,2026-11-23
+ORD-1654,Varun Bhat,9472807202,varun.bhat233@example.com,Cafe Latte + Almond Milk,290.00,delivered,XpressBees,XB513084285,2026-11-19,2026-11-20,2026-11-22
+ORD-1655,Sneha Joshi,9161073976,sneha.joshi95@example.com,Cafe Latte + Almond Milk,290.00,shipped,DTDC,DT541133739,2026-12-01,2026-12-03,
+ORD-1656,Kavya Mehta,9945923902,kavya.mehta295@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,DTDC,DT221509314,2026-11-16,2026-11-18,2026-11-22
+ORD-1657,Ananya Bhat,9217734861,ananya.bhat40@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,XpressBees,XB655070355,2026-11-29,2026-11-29,2026-12-04
+ORD-1658,Varun Reddy,9781594897,varun.reddy312@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,BlueDart,BD834518883,2026-11-04,2026-11-06,
+ORD-1659,Ishaan Bhat,9371096600,ishaan.bhat276@example.com,Classic Cold Brew Bottle,240.00,packed,,,2026-11-12,,
+ORD-1660,Sneha Mehta,9761330848,sneha.mehta240@example.com,Dark Chocolate Mocha,270.00,delivered,XpressBees,XB478939097,2026-11-25,2026-11-26,2026-11-29
+ORD-1661,Kavya Joshi,9536383774,kavya.joshi85@example.com,Chikmagalur Arabica Medium 250g x2,960.00,shipped,DTDC,DT165946817,2026-11-27,2026-11-29,
+ORD-1662,Rohan Mehta,9446071904,rohan.mehta242@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,BlueDart,BD407965966,2026-11-28,2026-11-29,
+ORD-1663,Rohan Desai,9513140753,rohan.desai42@example.com,Chikmagalur Arabica Light 250g,480.00,packed,DTDC,DT395512122,2026-11-29,,
+ORD-1664,Priya Bhat,9484194737,priya.bhat131@example.com,Chikmagalur Arabica Medium 250g x2,960.00,shipped,Delhivery,DL807762976,2026-11-09,2026-11-10,
+ORD-1665,Sneha Singh,9772966010,sneha.singh189@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,Delhivery,DL958319153,2026-11-15,2026-11-17,
+ORD-1666,Arjun Rao,9184611066,arjun.rao16@example.com,Vanilla Sweet Cream Cold Brew x3,810.00,returned,Delhivery,DL999381416,2026-11-08,2026-11-09,2026-11-13
+ORD-1667,Rohan Reddy,9455281184,rohan.reddy196@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,shipped,Delhivery,DL720362276,2026-12-06,2026-12-08,
+ORD-1668,Riya Singh,9529123992,riya.singh176@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,BlueDart,BD279959558,2026-12-09,2026-12-10,
+ORD-1669,Tanvi Kulkarni,9624232414,tanvi.kulkarni204@example.com,Dark Chocolate Mocha,270.00,shipped,Delhivery,DL507807998,2026-11-12,2026-11-14,
+ORD-1670,Rohan Rao,9926561919,rohan.rao199@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD410088282,2026-11-19,2026-11-20,2026-11-24
+ORD-1671,Diya Kapoor,9551450815,diya.kapoor161@example.com,Iced Matcha Latte x2,580.00,delivered,DTDC,DT563626557,2026-11-12,2026-11-14,2026-11-17
+ORD-1672,Kavya Menon,9341206079,kavya.menon171@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB595111580,2026-11-05,2026-11-07,2026-11-09
+ORD-1673,Varun Menon,9571537429,varun.menon301@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,DTDC,DT687994511,2026-12-05,2026-12-05,
+ORD-1674,Rohan Bhat,9131994523,rohan.bhat4@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,XpressBees,XB477437882,2026-12-10,2026-12-10,2026-12-13
+ORD-1675,Diya Bhat,9996139578,diya.bhat128@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,Delhivery,DL743584714,2026-12-13,2026-12-15,
+ORD-1676,Neha Rao,9821218382,neha.rao62@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,Delhivery,DL219019007,2026-11-22,2026-11-24,
+ORD-1677,Varun Singh,9639931481,varun.singh94@example.com,Classic Cold Brew Bottle,240.00,shipped,XpressBees,XB396764585,2026-12-12,2026-12-13,
+ORD-1678,Neha Kapoor,9561588882,neha.kapoor165@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB517245798,2026-12-13,2026-12-14,2026-12-15
+ORD-1679,Kabir Kulkarni,9816114302,kabir.kulkarni132@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB291600816,2026-12-04,2026-12-06,2026-12-10
+ORD-1680,Neha Kulkarni,9162196678,neha.kulkarni55@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD574144746,2026-11-07,2026-11-09,2026-11-12
+ORD-1681,Ishaan Verma,9100614068,ishaan.verma52@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,XpressBees,XB120148538,2026-11-30,2026-12-01,
+ORD-1682,Rohan Sharma,9882839238,rohan.sharma76@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,shipped,Delhivery,DL851678544,2026-11-29,2026-11-30,
+ORD-1683,Varun Agarwal,9922050912,varun.agarwal200@example.com,Chikmagalur Arabica Medium 250g,480.00,returned,XpressBees,XB568213353,2026-11-15,2026-11-16,2026-11-17
+ORD-1684,Ishaan Bhat,9371096600,ishaan.bhat276@example.com,Swiss Water Decaf Espresso 250g,540.00,returned,BlueDart,BD709073484,2026-11-16,2026-11-18,2026-11-21
+ORD-1685,Sneha Nair,9200273738,sneha.nair170@example.com,Classic Cold Brew Bottle,240.00,shipped,BlueDart,BD492297332,2026-11-05,2026-11-07,
+ORD-1686,Vikram Desai,9588999385,vikram.desai174@example.com,Chikmagalur Arabica Dark 250g x2,980.00,shipped,Delhivery,DL289642463,2026-11-28,2026-11-30,
+ORD-1687,Kavya Menon,9185675980,kavya.menon20@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,BlueDart,BD777119907,2026-11-22,2026-11-24,2026-11-27
+ORD-1688,Meera Mehta,9696776072,meera.mehta249@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,Delhivery,DL138330751,2026-12-04,2026-12-04,2026-12-05
+ORD-1689,Neha Rao,9392322121,neha.rao303@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT636531772,2026-11-12,2026-11-14,2026-11-18
+ORD-1690,Sanya Mehta,9969119330,sanya.mehta8@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,XpressBees,XB226902446,2026-12-14,2026-12-14,2026-12-16
+ORD-1691,Tanvi Reddy,9810303128,tanvi.reddy234@example.com,Iced Matcha Latte,290.00,shipped,BlueDart,BD889693867,2026-12-12,2026-12-12,
+ORD-1692,Aarav Verma,9305145276,aarav.verma250@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,Delhivery,DL115424523,2026-12-14,,
+ORD-1693,Riya Agarwal,9519212169,riya.agarwal88@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,packed,,,2026-12-10,,
+ORD-1694,Riya Bhat,9276777762,riya.bhat87@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,Delhivery,DL167763965,2026-11-15,2026-11-15,2026-11-19
+ORD-1695,Kabir Iyer,9126226563,kabir.iyer172@example.com,Cafe Latte + Almond Milk,290.00,returned,Delhivery,DL445304509,2026-11-10,2026-11-10,2026-11-11
+ORD-1696,Neha Rao,9392322121,neha.rao303@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB280443225,2026-12-07,2026-12-09,2026-12-12
+ORD-1697,Sneha Rao,9583736219,sneha.rao283@example.com,Chikmagalur Arabica Light 250g,480.00,returned,Delhivery,DL207339659,2026-12-14,2026-12-16,2026-12-16
+ORD-1698,Meera Nair,9443285529,meera.nair192@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD292643087,2026-12-16,2026-12-16,2026-12-16
+ORD-1699,Meera Patel,9788785773,meera.patel145@example.com,Cafe Latte + Almond Milk x2,580.00,packed,,,2026-11-16,,
+ORD-1700,Riya Iyer,9821221887,riya.iyer105@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,Delhivery,DL287420491,2026-11-20,2026-11-22,2026-11-23
+ORD-1701,Ananya Bhat,9563887247,ananya.bhat305@example.com,Chikmagalur Arabica Light 250g x2,960.00,shipped,DTDC,DT473504921,2026-12-11,2026-12-12,
+ORD-1702,Diya Gupta,9826600539,diya.gupta2@example.com,Iced Matcha Latte,290.00,delivered,BlueDart,BD764561301,2026-11-13,2026-11-14,2026-11-19
+ORD-1703,Tanvi Verma,9469106688,tanvi.verma259@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,DTDC,DT156982428,2026-12-03,2026-12-03,
+ORD-1704,Siddharth Desai,9916690353,siddharth.desai57@example.com,Chikmagalur Arabica Light 250g x2,960.00,returned,XpressBees,XB289326260,2026-11-16,2026-11-16,2026-11-17
+ORD-1705,Sanya Rao,9389854268,sanya.rao27@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB146511793,2026-11-25,2026-11-25,2026-11-26
+ORD-1706,Siddharth Sharma,9465830215,siddharth.sharma275@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD176084801,2026-11-14,2026-11-14,2026-11-18
+ORD-1707,Neha Rao,9392322121,neha.rao303@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,Delhivery,DL936418338,2026-11-26,2026-11-26,
+ORD-1708,Varun Nair,9599277266,varun.nair166@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,XpressBees,XB336934839,2026-12-04,2026-12-04,
+ORD-1709,Tanvi Singh,9599154414,tanvi.singh241@example.com,Dark Chocolate Mocha,270.00,delivered,XpressBees,XB291191291,2026-12-03,2026-12-04,2026-12-07
+ORD-1710,Aditi Nair,9176082500,aditi.nair69@example.com,Dark Chocolate Mocha x2,540.00,shipped,Delhivery,DL460660580,2026-11-29,2026-11-29,
+ORD-1711,Arjun Rao,9184611066,arjun.rao16@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,XpressBees,XB549064417,2026-11-17,2026-11-17,2026-11-20
+ORD-1712,Neha Joshi,9570497096,neha.joshi112@example.com,Classic Cold Brew Bottle,240.00,packed,,,2026-11-06,,
+ORD-1713,Riya Bhat,9276777762,riya.bhat87@example.com,Iced Matcha Latte x2,580.00,delivered,XpressBees,XB332403478,2026-11-13,2026-11-15,2026-11-19
+ORD-1714,Pranav Agarwal,9551034639,pranav.agarwal236@example.com,Classic Cold Brew Bottle,240.00,delivered,Delhivery,DL451431346,2026-12-01,2026-12-02,2026-12-07
+ORD-1715,Tanvi Menon,9756783995,tanvi.menon113@example.com,Chikmagalur Arabica Light 250g x3,1440.00,packed,,,2026-11-20,,
+ORD-1716,Kavya Menon,9185675980,kavya.menon20@example.com,Dark Chocolate Mocha x2,540.00,delivered,XpressBees,XB614611532,2026-11-19,2026-11-21,2026-11-22
+ORD-1717,Kavya Gupta,9848605284,kavya.gupta231@example.com,Dark Chocolate Mocha,270.00,shipped,XpressBees,XB334082685,2026-12-16,2026-12-16,
+ORD-1718,Sanya Verma,9700141462,sanya.verma183@example.com,Classic Cold Brew Bottle,240.00,returned,XpressBees,XB818371516,2026-12-15,2026-12-16,2026-12-16
+ORD-1719,Priya Desai,9643271261,priya.desai235@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,delivered,XpressBees,XB298583968,2026-12-08,2026-12-09,2026-12-13
+ORD-1720,Arjun Agarwal,9896233790,arjun.agarwal0@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,BlueDart,BD418461071,2026-11-13,2026-11-14,
+ORD-1721,Rohan Kulkarni,9386480450,rohan.kulkarni138@example.com,Iced Matcha Latte,290.00,delivered,BlueDart,BD766208705,2026-11-03,2026-11-04,2026-11-05
+ORD-1722,Kabir Nair,9228370927,kabir.nair263@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,XpressBees,XB764789481,2026-11-23,2026-11-23,2026-11-26
+ORD-1723,Siddharth Sharma,9378304807,siddharth.sharma187@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,Delhivery,DL248612097,2026-11-11,2026-11-12,
+ORD-1724,Meera Bhat,9199104722,meera.bhat122@example.com,Iced Matcha Latte,290.00,delivered,Delhivery,DL908713884,2026-11-09,2026-11-11,2026-11-13
+ORD-1725,Tanvi Agarwal,9426283245,tanvi.agarwal164@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,DTDC,DT158475978,2026-11-19,2026-11-19,2026-11-22
+ORD-1726,Riya Singh,9529123992,riya.singh176@example.com,Dark Chocolate Mocha,270.00,delivered,XpressBees,XB862169097,2026-12-09,2026-12-11,2026-12-16
+ORD-1727,Varun Mehta,9141078352,varun.mehta149@example.com,Dark Chocolate Mocha,270.00,packed,,,2026-11-02,,
+ORD-1728,Siddharth Rao,9790256940,siddharth.rao33@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,XpressBees,XB291997732,2026-12-11,2026-12-12,2026-12-13
+ORD-1729,Neha Kulkarni,9162196678,neha.kulkarni55@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,Delhivery,DL319318381,2026-11-15,2026-11-17,
+ORD-1730,Diya Kapoor,9919795579,diya.kapoor11@example.com,Classic Cold Brew Bottle,240.00,shipped,XpressBees,XB472266552,2026-12-08,2026-12-09,
+ORD-1731,Ishaan Menon,9216070149,ishaan.menon227@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,DTDC,DT542050628,2026-12-02,2026-12-04,2026-12-07
+ORD-1732,Sanya Sharma,9825449223,sanya.sharma167@example.com,Dark Chocolate Mocha,270.00,shipped,XpressBees,XB591781368,2026-11-11,2026-11-12,
+ORD-1733,Ishaan Desai,9268075622,ishaan.desai290@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,Delhivery,DL619952085,2026-11-30,2026-12-01,2026-12-04
+ORD-1734,Priya Kapoor,9819595113,priya.kapoor24@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,Delhivery,DL864302503,2026-12-06,2026-12-08,2026-12-11
+ORD-1735,Pranav Bhat,9153839920,pranav.bhat93@example.com,Chikmagalur Arabica Light 250g x2,960.00,shipped,Delhivery,DL273145929,2026-11-04,2026-11-04,
+ORD-1736,Siddharth Joshi,9384602384,siddharth.joshi59@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,shipped,DTDC,DT496932442,2026-11-18,2026-11-18,
+ORD-1737,Riya Iyer,9821221887,riya.iyer105@example.com,Iced Matcha Latte x2,580.00,shipped,Delhivery,DL500414366,2026-11-24,2026-11-25,
+ORD-1738,Ishaan Bhat,9371096600,ishaan.bhat276@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB636244827,2026-12-15,2026-12-15,2026-12-16
+ORD-1739,Varun Menon,9536019893,varun.menon163@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,DTDC,DT794972902,2026-11-14,2026-11-16,
+ORD-1740,Pranav Reddy,9750911797,pranav.reddy151@example.com,Dark Chocolate Mocha x2,540.00,returned,Delhivery,DL958538383,2026-11-10,2026-11-12,2026-11-16
+ORD-1741,Aditi Kulkarni,9610173760,aditi.kulkarni173@example.com,Chikmagalur Arabica Dark 250g x2,980.00,packed,,,2026-12-08,,
+ORD-1742,Siddharth Joshi,9384602384,siddharth.joshi59@example.com,Classic Cold Brew Bottle,240.00,shipped,XpressBees,XB483748402,2026-12-02,2026-12-02,
+ORD-1743,Sanya Sharma,9825449223,sanya.sharma167@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,Delhivery,DL938896611,2026-11-13,2026-11-14,2026-11-16
+ORD-1744,Diya Kapoor,9919795579,diya.kapoor11@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,BlueDart,BD649527664,2026-11-04,2026-11-05,2026-11-07
+ORD-1745,Ananya Kulkarni,9873174285,ananya.kulkarni251@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,DTDC,DT526874654,2026-12-13,2026-12-13,2026-12-16
+ORD-1746,Sneha Singh,9772966010,sneha.singh189@example.com,Cafe Latte + Almond Milk,290.00,delivered,DTDC,DT578433629,2026-11-24,2026-11-26,2026-11-27
+ORD-1747,Meera Iyer,9474745382,meera.iyer110@example.com,Dark Chocolate Mocha x2,540.00,delivered,DTDC,DT275868541,2026-11-18,2026-11-20,2026-11-24
+ORD-1748,Ishaan Bhat,9379340713,ishaan.bhat212@example.com,Chikmagalur Arabica Light 250g x2,960.00,shipped,Delhivery,DL425591954,2026-12-07,2026-12-08,
+ORD-1749,Kabir Menon,9344258191,kabir.menon268@example.com,Vanilla Sweet Cream Cold Brew,270.00,returned,BlueDart,BD107106953,2026-11-22,2026-11-23,2026-11-26
+ORD-1750,Ishaan Bhat,9379340713,ishaan.bhat212@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,Delhivery,DL299722870,2026-12-08,2026-12-09,
+ORD-1751,Arjun Mehta,9291735734,arjun.mehta148@example.com,Iced Matcha Latte,290.00,packed,,,2026-11-27,,
+ORD-1752,Sneha Kapoor,9491079829,sneha.kapoor155@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD265381977,2026-12-15,2026-12-16,2026-12-16
+ORD-1753,Tanvi Singh,9599154414,tanvi.singh241@example.com,Chikmagalur Arabica Dark 250g x2,980.00,packed,Delhivery,DL130539998,2026-11-20,,
+ORD-1754,Tanvi Kapoor,9865523129,tanvi.kapoor61@example.com,Classic Cold Brew Bottle,240.00,returned,DTDC,DT723914616,2026-11-08,2026-11-09,2026-11-14
+ORD-1755,Siddharth Gupta,9705557720,siddharth.gupta223@example.com,Classic Cold Brew Bottle,240.00,delivered,BlueDart,BD500722831,2026-11-02,2026-11-04,2026-11-09
+ORD-1756,Sanya Mehta,9969119330,sanya.mehta8@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB844407003,2026-11-26,2026-11-26,2026-11-29
+ORD-1757,Sanya Gupta,9154318806,sanya.gupta83@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,BlueDart,BD411230727,2026-11-24,2026-11-25,2026-11-30
+ORD-1758,Diya Verma,9629908599,diya.verma39@example.com,Iced Matcha Latte,290.00,shipped,Delhivery,DL683806675,2026-12-10,2026-12-11,
+ORD-1759,Diya Kapoor,9551450815,diya.kapoor161@example.com,Classic Cold Brew Bottle,240.00,shipped,BlueDart,BD673829455,2026-11-23,2026-11-25,
+ORD-1760,Sneha Sharma,9153921577,sneha.sharma180@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB542375728,2026-11-23,2026-11-24,2026-11-26
+ORD-1761,Ishaan Verma,9100614068,ishaan.verma52@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,BlueDart,BD548122132,2026-12-04,2026-12-05,2026-12-06
+ORD-1762,Siddharth Joshi,9384602384,siddharth.joshi59@example.com,Chikmagalur Arabica Light 250g x3,1440.00,delivered,DTDC,DT249265120,2026-11-27,2026-11-28,2026-12-03
+ORD-1763,Neha Gupta,9994027897,neha.gupta267@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,Delhivery,DL238206116,2026-12-09,2026-12-11,2026-12-13
+ORD-1764,Arjun Iyer,9383968123,arjun.iyer116@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB841760327,2026-12-11,2026-12-11,2026-12-12
+ORD-1765,Aarav Joshi,9849621470,aarav.joshi9@example.com,Dark Chocolate Mocha x2,540.00,delivered,BlueDart,BD951536517,2026-12-10,2026-12-12,2026-12-16
+ORD-1766,Neha Rao,9392322121,neha.rao303@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,BlueDart,BD910192189,2026-12-14,,
+ORD-1767,Ishaan Verma,9214257751,ishaan.verma49@example.com,Chikmagalur Arabica Dark 250g x3,1470.00,delivered,Delhivery,DL820051966,2026-12-04,2026-12-05,2026-12-06
+ORD-1768,Pranav Gupta,9415143362,pranav.gupta46@example.com,Chikmagalur Arabica Light 250g x2,960.00,returned,DTDC,DT478175386,2026-11-09,2026-11-09,2026-11-14
+ORD-1769,Siddharth Desai,9604669821,siddharth.desai313@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,BlueDart,BD667836278,2026-11-09,2026-11-09,2026-11-11
+ORD-1770,Pranav Mehta,9174539964,pranav.mehta144@example.com,Chikmagalur Arabica Light 250g x3,1440.00,delivered,Delhivery,DL641375551,2026-12-10,2026-12-12,2026-12-16
+ORD-1771,Siddharth Sharma,9378304807,siddharth.sharma187@example.com,Chikmagalur Arabica Light 250g,480.00,returned,DTDC,DT507608561,2026-12-05,2026-12-06,2026-12-08
+ORD-1772,Kabir Nair,9228370927,kabir.nair263@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,BlueDart,BD600258136,2026-11-26,2026-11-26,
+ORD-1773,Varun Verma,9740799178,varun.verma266@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD188313058,2026-11-28,2026-11-29,2026-12-03
+ORD-1774,Siddharth Joshi,9384602384,siddharth.joshi59@example.com,Cafe Latte + Almond Milk,290.00,shipped,XpressBees,XB342529746,2026-11-27,2026-11-29,
+ORD-1775,Ishaan Sharma,9237039296,ishaan.sharma208@example.com,Classic Cold Brew Bottle x3,720.00,delivered,XpressBees,XB829211472,2026-12-12,2026-12-13,2026-12-15
+ORD-1776,Sneha Agarwal,9702632297,sneha.agarwal6@example.com,Dark Chocolate Mocha x2,540.00,delivered,BlueDart,BD228009184,2026-11-13,2026-11-13,2026-11-17
+ORD-1777,Kavya Mehta,9567975319,kavya.mehta205@example.com,Chikmagalur Arabica Dark 250g x2,980.00,packed,Delhivery,DL463602964,2026-12-06,,
+ORD-1778,Varun Verma,9439699535,varun.verma102@example.com,Cafe Latte + Almond Milk,290.00,packed,DTDC,DT912074097,2026-11-15,,
+ORD-1779,Tanvi Kulkarni,9624232414,tanvi.kulkarni204@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,XpressBees,XB649127152,2026-11-21,2026-11-22,
+ORD-1780,Rohan Patel,9554814084,rohan.patel75@example.com,Dark Chocolate Mocha,270.00,delivered,Delhivery,DL774708255,2026-11-15,2026-11-15,2026-11-16
+ORD-1781,Neha Verma,9753876785,neha.verma50@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,Delhivery,DL510849034,2026-12-15,2026-12-16,2026-12-16
+ORD-1782,Riya Nair,9959629660,riya.nair78@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB951188873,2026-12-12,2026-12-13,2026-12-15
+ORD-1783,Arjun Reddy,9471178705,arjun.reddy150@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD920301073,2026-11-25,2026-11-25,2026-11-29
+ORD-1784,Sneha Reddy,9327416584,sneha.reddy60@example.com,Cafe Latte + Almond Milk,290.00,packed,,,2026-11-18,,
+ORD-1785,Arjun Rao,9184611066,arjun.rao16@example.com,Chikmagalur Arabica Light 250g,480.00,packed,,,2026-11-27,,
+ORD-1786,Tanvi Agarwal,9200140141,tanvi.agarwal84@example.com,Dark Chocolate Mocha,270.00,delivered,XpressBees,XB920350718,2026-11-22,2026-11-22,2026-11-27
+ORD-1787,Ananya Kulkarni,9873174285,ananya.kulkarni251@example.com,Iced Matcha Latte x2,580.00,shipped,Delhivery,DL644048929,2026-11-16,2026-11-16,
+ORD-1788,Varun Agarwal,9922050912,varun.agarwal200@example.com,Classic Cold Brew Bottle,240.00,returned,DTDC,DT922991714,2026-11-07,2026-11-08,2026-11-11
+ORD-1789,Meera Desai,9326541099,meera.desai31@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,DTDC,DT969251370,2026-11-23,2026-11-25,2026-11-30
+ORD-1790,Riya Gupta,9485451171,riya.gupta13@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB477172497,2026-11-24,2026-11-24,2026-11-26
+ORD-1791,Sanya Reddy,9702269164,sanya.reddy126@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,BlueDart,BD427397259,2026-11-02,2026-11-02,
+ORD-1792,Kabir Iyer,9126226563,kabir.iyer172@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB709938401,2026-11-17,2026-11-19,2026-11-23
+ORD-1793,Ishaan Reddy,9126614158,ishaan.reddy136@example.com,Chikmagalur Arabica Medium 250g x2,960.00,shipped,XpressBees,XB712412455,2026-11-26,2026-11-27,
+ORD-1794,Neha Kapoor,9561588882,neha.kapoor165@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,Delhivery,DL460742313,2026-11-03,2026-11-04,2026-11-09
+ORD-1795,Aditi Kulkarni,9610173760,aditi.kulkarni173@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,Delhivery,DL633597839,2026-11-19,2026-11-21,2026-11-22
+ORD-1796,Varun Menon,9604011128,varun.menon274@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB963935915,2026-11-10,2026-11-10,2026-11-15
+ORD-1797,Rohan Joshi,9587182120,rohan.joshi47@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,XpressBees,XB558601461,2026-11-10,2026-11-10,2026-11-13
+ORD-1798,Diya Verma,9629908599,diya.verma39@example.com,Classic Cold Brew Bottle,240.00,delivered,DTDC,DT314831026,2026-11-04,2026-11-05,2026-11-09
+ORD-1799,Diya Bhat,9996139578,diya.bhat128@example.com,Iced Matcha Latte,290.00,shipped,BlueDart,BD774142288,2026-12-05,2026-12-07,
+ORD-1800,Tanvi Joshi,9305665554,tanvi.joshi264@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,DTDC,DT784968212,2026-11-17,2026-11-19,2026-11-24
+ORD-1801,Diya Kulkarni,9235528741,diya.kulkarni222@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,Delhivery,DL261568779,2026-12-07,2026-12-09,2026-12-12
+ORD-1802,Diya Kulkarni,9235528741,diya.kulkarni222@example.com,Cafe Latte + Almond Milk,290.00,packed,,,2026-12-12,,
+ORD-1803,Rohan Iyer,9595744935,rohan.iyer211@example.com,Classic Cold Brew Bottle x2,480.00,shipped,Delhivery,DL535795238,2026-11-30,2026-11-30,
+ORD-1804,Tanvi Iyer,9237859287,tanvi.iyer58@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB621175333,2026-11-27,2026-11-29,2026-12-03
+ORD-1805,Rohan Mehta,9996478772,rohan.mehta216@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,DTDC,DT947901530,2026-12-15,2026-12-16,2026-12-16
+ORD-1806,Rohan Singh,9266211829,rohan.singh90@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,delivered,BlueDart,BD190118660,2026-12-15,2026-12-16,2026-12-16
+ORD-1807,Sneha Gupta,9513600440,sneha.gupta152@example.com,Chikmagalur Arabica Dark 250g x3,1470.00,delivered,BlueDart,BD526162812,2026-11-23,2026-11-25,2026-11-27
+ORD-1808,Pranav Kapoor,9838194420,pranav.kapoor120@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT633060309,2026-12-09,2026-12-09,2026-12-11
+ORD-1809,Ananya Kulkarni,9824022357,ananya.kulkarni307@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,XpressBees,XB965265838,2026-11-09,2026-11-11,2026-11-13
+ORD-1810,Rohan Mehta,9996478772,rohan.mehta216@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB538489918,2026-11-29,2026-11-30,2026-12-05
+ORD-1811,Tanvi Kulkarni,9835098955,tanvi.kulkarni28@example.com,Dark Chocolate Mocha,270.00,shipped,DTDC,DT685989264,2026-12-09,2026-12-10,
+ORD-1812,Kavya Desai,9399496923,kavya.desai243@example.com,Swiss Water Decaf Espresso 250g x3,1620.00,packed,DTDC,DT981934350,2026-12-07,,
+ORD-1813,Pranav Nair,9812306873,pranav.nair157@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,,,2026-12-14,,
+ORD-1814,Sanya Rao,9389854268,sanya.rao27@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT972147112,2026-11-06,2026-11-08,2026-11-09
+ORD-1815,Siddharth Gupta,9113169872,siddharth.gupta273@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,DTDC,DT423076194,2026-11-21,2026-11-21,2026-11-23
+ORD-1816,Sneha Gupta,9513600440,sneha.gupta152@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,DTDC,DT972144388,2026-11-18,2026-11-20,2026-11-24
+ORD-1817,Tanvi Menon,9990566476,tanvi.menon17@example.com,Classic Cold Brew Bottle x2,480.00,packed,,,2026-11-15,,
+ORD-1818,Rohan Iyer,9595744935,rohan.iyer211@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,packed,,,2026-12-10,,
+ORD-1819,Arjun Patel,9937643439,arjun.patel133@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT586686097,2026-11-11,2026-11-13,2026-11-14
+ORD-1820,Ishaan Kulkarni,9275452091,ishaan.kulkarni26@example.com,Chikmagalur Arabica Light 250g,480.00,packed,Delhivery,DL774627988,2026-12-08,,
+ORD-1821,Rohan Desai,9813219781,rohan.desai156@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,Delhivery,DL737819952,2026-12-01,2026-12-03,2026-12-07
+ORD-1822,Varun Menon,9536019893,varun.menon163@example.com,Dark Chocolate Mocha,270.00,shipped,Delhivery,DL838161934,2026-11-30,2026-12-02,
+ORD-1823,Sanya Sharma,9825449223,sanya.sharma167@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB505144293,2026-12-05,2026-12-07,2026-12-09
+ORD-1824,Rohan Nair,9398362082,rohan.nair10@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,shipped,Delhivery,DL195537862,2026-11-06,2026-11-07,
+ORD-1825,Ananya Reddy,9805849060,ananya.reddy101@example.com,Classic Cold Brew Bottle x2,480.00,delivered,XpressBees,XB744666787,2026-11-21,2026-11-22,2026-11-24
+ORD-1826,Arjun Mehta,9925276600,arjun.mehta45@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,XpressBees,XB930388241,2026-12-16,2026-12-16,
+ORD-1827,Kavya Singh,9793532952,kavya.singh253@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT901487098,2026-11-29,2026-11-30,2026-12-04
+ORD-1828,Aarav Kulkarni,9731832764,aarav.kulkarni66@example.com,Cafe Latte + Almond Milk x2,580.00,shipped,Delhivery,DL549179485,2026-11-28,2026-11-28,
+ORD-1829,Vikram Agarwal,9523076025,vikram.agarwal209@example.com,Chikmagalur Arabica Light 250g,480.00,returned,XpressBees,XB366629382,2026-12-01,2026-12-02,2026-12-07
+ORD-1830,Tanvi Reddy,9810303128,tanvi.reddy234@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,XpressBees,XB837502201,2026-11-26,2026-11-26,2026-11-30
+ORD-1831,Rohan Mehta,9996478772,rohan.mehta216@example.com,Classic Cold Brew Bottle,240.00,shipped,DTDC,DT352159078,2026-12-13,2026-12-14,
+ORD-1832,Tanvi Kulkarni,9230307805,tanvi.kulkarni181@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,DTDC,DT523802474,2026-11-22,2026-11-24,2026-11-27
+ORD-1833,Kavya Agarwal,9176228245,kavya.agarwal67@example.com,Iced Matcha Latte,290.00,delivered,XpressBees,XB464188244,2026-12-06,2026-12-07,2026-12-09
+ORD-1834,Arjun Mehta,9925276600,arjun.mehta45@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,BlueDart,BD436370681,2026-11-30,2026-11-30,2026-12-02
+ORD-1835,Aarav Desai,9415933049,aarav.desai255@example.com,Classic Cold Brew Bottle x2,480.00,returned,DTDC,DT758130257,2026-11-28,2026-11-29,2026-12-04
+ORD-1836,Riya Menon,9695295870,riya.menon160@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,Delhivery,DL696651173,2026-11-15,2026-11-17,2026-11-21
+ORD-1837,Sanya Rao,9389854268,sanya.rao27@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB379413359,2026-12-14,2026-12-14,2026-12-16
+ORD-1838,Siddharth Gupta,9705557720,siddharth.gupta223@example.com,Chikmagalur Arabica Dark 250g x3,1470.00,returned,XpressBees,XB482810555,2026-12-14,2026-12-16,2026-12-16
+ORD-1839,Priya Mehta,9465436049,priya.mehta248@example.com,Dark Chocolate Mocha,270.00,packed,BlueDart,BD318757401,2026-12-07,,
+ORD-1840,Meera Patel,9788785773,meera.patel145@example.com,Chikmagalur Arabica Light 250g x2,960.00,shipped,Delhivery,DL726579237,2026-11-29,2026-11-29,
+ORD-1841,Priya Joshi,9424557359,priya.joshi269@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD452893605,2026-11-15,2026-11-15,2026-11-18
+ORD-1842,Neha Rao,9821218382,neha.rao62@example.com,Cafe Latte + Almond Milk,290.00,returned,DTDC,DT265115158,2026-12-10,2026-12-10,2026-12-11
+ORD-1843,Priya Desai,9643271261,priya.desai235@example.com,Dark Chocolate Mocha,270.00,returned,BlueDart,BD453719460,2026-11-08,2026-11-08,2026-11-13
+ORD-1844,Kavya Gupta,9848605284,kavya.gupta231@example.com,Vanilla Sweet Cream Cold Brew x3,810.00,returned,Delhivery,DL326953436,2026-11-10,2026-11-10,2026-11-13
+ORD-1845,Neha Kapoor,9561588882,neha.kapoor165@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,XpressBees,XB199375888,2026-11-08,2026-11-09,2026-11-12
+ORD-1846,Kabir Menon,9333754555,kabir.menon91@example.com,Swiss Water Decaf Espresso 250g x3,1620.00,packed,Delhivery,DL274956229,2026-12-11,,
+ORD-1847,Aditi Kapoor,9994310083,aditi.kapoor198@example.com,Cafe Latte + Almond Milk,290.00,shipped,Delhivery,DL229495399,2026-11-05,2026-11-06,
+ORD-1848,Ananya Kulkarni,9873174285,ananya.kulkarni251@example.com,Cafe Latte + Almond Milk x2,580.00,returned,Delhivery,DL485520835,2026-11-03,2026-11-05,2026-11-06
+ORD-1849,Kavya Mehta,9922286180,kavya.mehta188@example.com,Iced Matcha Latte,290.00,delivered,XpressBees,XB388277560,2026-11-22,2026-11-24,2026-11-29
+ORD-1850,Rohan Mehta,9996478772,rohan.mehta216@example.com,Chikmagalur Arabica Dark 250g x2,980.00,packed,XpressBees,XB199801582,2026-11-07,,
+ORD-1851,Kavya Menon,9185675980,kavya.menon20@example.com,Iced Matcha Latte,290.00,delivered,Delhivery,DL631848216,2026-12-02,2026-12-04,2026-12-09
+ORD-1852,Rohan Desai,9513140753,rohan.desai42@example.com,Classic Cold Brew Bottle,240.00,delivered,DTDC,DT259565048,2026-11-16,2026-11-16,2026-11-19
+ORD-1853,Aarav Gupta,9180792472,aarav.gupta127@example.com,Iced Matcha Latte,290.00,shipped,BlueDart,BD148420285,2026-11-11,2026-11-13,
+ORD-1854,Neha Kulkarni,9162196678,neha.kulkarni55@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT481669733,2026-11-04,2026-11-05,2026-11-10
+ORD-1855,Diya Joshi,9950488739,diya.joshi41@example.com,Iced Matcha Latte,290.00,shipped,Delhivery,DL944151226,2026-11-17,2026-11-17,
+ORD-1856,Varun Rao,9612153089,varun.rao201@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,XpressBees,XB913202948,2026-11-27,,
+ORD-1857,Kabir Desai,9735760237,kabir.desai230@example.com,Classic Cold Brew Bottle,240.00,packed,BlueDart,BD902116616,2026-12-05,,
+ORD-1858,Meera Bhat,9919382051,meera.bhat309@example.com,Classic Cold Brew Bottle x2,480.00,delivered,BlueDart,BD106278247,2026-11-12,2026-11-13,2026-11-14
+ORD-1859,Sneha Agarwal,9702632297,sneha.agarwal6@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,XpressBees,XB425129005,2026-11-21,2026-11-23,2026-11-28
+ORD-1860,Vikram Nair,9910943524,vikram.nair184@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,BlueDart,BD304872179,2026-12-08,2026-12-08,2026-12-09
+ORD-1861,Sneha Desai,9299528037,sneha.desai96@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,Delhivery,DL567924311,2026-11-05,2026-11-07,
+ORD-1862,Siddharth Sharma,9465830215,siddharth.sharma275@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,XpressBees,XB552989372,2026-12-07,2026-12-07,
+ORD-1863,Siddharth Joshi,9384602384,siddharth.joshi59@example.com,Chikmagalur Arabica Light 250g x3,1440.00,shipped,XpressBees,XB606257674,2026-11-18,2026-11-18,
+ORD-1864,Kabir Desai,9735760237,kabir.desai230@example.com,Swiss Water Decaf Espresso 250g,540.00,shipped,BlueDart,BD458468773,2026-11-21,2026-11-21,
+ORD-1865,Ishaan Verma,9100614068,ishaan.verma52@example.com,Cafe Latte + Almond Milk x3,870.00,packed,,,2026-11-09,,
+ORD-1866,Sneha Rao,9583736219,sneha.rao283@example.com,Classic Cold Brew Bottle,240.00,delivered,XpressBees,XB349006937,2026-11-14,2026-11-16,2026-11-17
+ORD-1867,Aarav Iyer,9394539550,aarav.iyer270@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,DTDC,DT796107135,2026-12-12,2026-12-13,2026-12-16
+ORD-1868,Siddharth Joshi,9384602384,siddharth.joshi59@example.com,Dark Chocolate Mocha,270.00,shipped,XpressBees,XB122341268,2026-11-18,2026-11-18,
+ORD-1869,Tanvi Nair,9129635852,tanvi.nair147@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,Delhivery,DL730993734,2026-11-14,2026-11-16,2026-11-19
+ORD-1870,Varun Agarwal,9921155204,varun.agarwal308@example.com,Dark Chocolate Mocha,270.00,delivered,XpressBees,XB547601168,2026-11-01,2026-11-03,2026-11-06
+ORD-1871,Tanvi Singh,9599154414,tanvi.singh241@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB238616374,2026-12-11,2026-12-11,2026-12-13
+ORD-1872,Kabir Sharma,9250519597,kabir.sharma80@example.com,Dark Chocolate Mocha,270.00,delivered,DTDC,DT352027504,2026-11-15,2026-11-15,2026-11-20
+ORD-1873,Priya Kapoor,9819595113,priya.kapoor24@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,Delhivery,DL287598577,2026-11-03,2026-11-05,2026-11-06
+ORD-1874,Varun Nair,9328306011,varun.nair32@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,Delhivery,DL622230767,2026-12-09,2026-12-10,
+ORD-1875,Vikram Desai,9588999385,vikram.desai174@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,packed,Delhivery,DL841027438,2026-11-11,,
+ORD-1876,Kabir Nair,9228370927,kabir.nair263@example.com,Chikmagalur Arabica Dark 250g x2,980.00,returned,XpressBees,XB911495781,2026-11-18,2026-11-18,2026-11-19
+ORD-1877,Varun Reddy,9781594897,varun.reddy312@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,Delhivery,DL776378019,2026-12-10,2026-12-10,2026-12-12
+ORD-1878,Sanya Verma,9558209399,sanya.verma185@example.com,Chikmagalur Arabica Light 250g x2,960.00,shipped,XpressBees,XB886571603,2026-11-14,2026-11-14,
+ORD-1879,Riya Nair,9959629660,riya.nair78@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB546407987,2026-12-04,2026-12-04,2026-12-06
+ORD-1880,Rohan Mehta,9446071904,rohan.mehta242@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,DTDC,DT867939875,2026-11-29,2026-11-30,2026-12-03
+ORD-1881,Diya Mehta,9273497327,diya.mehta125@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,Delhivery,DL960892562,2026-12-02,2026-12-03,2026-12-07
+ORD-1882,Vikram Agarwal,9523076025,vikram.agarwal209@example.com,Dark Chocolate Mocha x3,810.00,delivered,DTDC,DT131957698,2026-11-03,2026-11-04,2026-11-06
+ORD-1883,Ananya Kapoor,9349817734,ananya.kapoor5@example.com,Iced Matcha Latte x3,870.00,delivered,XpressBees,XB929328811,2026-11-26,2026-11-26,2026-11-30
+ORD-1884,Meera Desai,9326541099,meera.desai31@example.com,Cafe Latte + Almond Milk x2,580.00,shipped,Delhivery,DL716926164,2026-11-05,2026-11-05,
+ORD-1885,Varun Verma,9740799178,varun.verma266@example.com,Classic Cold Brew Bottle,240.00,packed,,,2026-11-02,,
+ORD-1886,Sneha Kapoor,9491079829,sneha.kapoor155@example.com,Vanilla Sweet Cream Cold Brew x3,810.00,delivered,Delhivery,DL851936102,2026-11-29,2026-11-30,2026-12-04
+ORD-1887,Riya Iyer,9821221887,riya.iyer105@example.com,Iced Matcha Latte,290.00,shipped,DTDC,DT971696978,2026-11-18,2026-11-20,
+ORD-1888,Pranav Rao,9877583839,pranav.rao207@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,DTDC,DT518752374,2026-11-12,2026-11-14,2026-11-16
+ORD-1889,Varun Verma,9740799178,varun.verma266@example.com,Iced Matcha Latte,290.00,delivered,DTDC,DT659780124,2026-11-11,2026-11-12,2026-11-14
+ORD-1890,Diya Kapoor,9919795579,diya.kapoor11@example.com,Chikmagalur Arabica Medium 250g x2,960.00,delivered,Delhivery,DL993599071,2026-11-30,2026-12-01,2026-12-05
+ORD-1891,Varun Patel,9608159580,varun.patel258@example.com,Chikmagalur Arabica Dark 250g x2,980.00,packed,,,2026-11-30,,
+ORD-1892,Tanvi Kulkarni,9230307805,tanvi.kulkarni181@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,XpressBees,XB419933307,2026-12-09,2026-12-11,
+ORD-1893,Diya Gupta,9826600539,diya.gupta2@example.com,Dark Chocolate Mocha,270.00,delivered,Delhivery,DL476171636,2026-11-09,2026-11-10,2026-11-13
+ORD-1894,Aditi Kulkarni,9409350265,aditi.kulkarni293@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,BlueDart,BD452022995,2026-12-01,2026-12-03,2026-12-08
+ORD-1895,Kavya Rao,9228727266,kavya.rao98@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,XpressBees,XB187990100,2026-11-19,2026-11-19,2026-11-20
+ORD-1896,Ananya Singh,9120812641,ananya.singh217@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,XpressBees,XB731617307,2026-11-23,2026-11-25,2026-11-30
+ORD-1897,Aarav Patel,9420632895,aarav.patel202@example.com,Classic Cold Brew Bottle,240.00,shipped,XpressBees,XB885675101,2026-11-18,2026-11-19,
+ORD-1898,Sanya Gupta,9154318806,sanya.gupta83@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,Delhivery,DL856477620,2026-11-17,2026-11-19,2026-11-24
+ORD-1899,Sneha Reddy,9327416584,sneha.reddy60@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT227524085,2026-12-06,2026-12-08,2026-12-12
+ORD-1900,Kavya Desai,9191969690,kavya.desai56@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,Delhivery,DL226424741,2026-11-13,2026-11-14,2026-11-17
+ORD-1901,Ananya Menon,9351785565,ananya.menon191@example.com,Classic Cold Brew Bottle,240.00,delivered,Delhivery,DL941590785,2026-12-07,2026-12-09,2026-12-13
+ORD-1902,Priya Kapoor,9819595113,priya.kapoor24@example.com,Classic Cold Brew Bottle x2,480.00,delivered,BlueDart,BD231348586,2026-11-15,2026-11-17,2026-11-20
+ORD-1903,Sanya Iyer,9384412919,sanya.iyer34@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,XpressBees,XB462734944,2026-11-10,2026-11-11,
+ORD-1904,Kavya Desai,9399496923,kavya.desai243@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,XpressBees,XB816422822,2026-11-17,2026-11-18,2026-11-20
+ORD-1905,Varun Nair,9599277266,varun.nair166@example.com,Chikmagalur Arabica Dark 250g x2,980.00,shipped,XpressBees,XB349991019,2026-11-20,2026-11-21,
+ORD-1906,Aditi Kulkarni,9610173760,aditi.kulkarni173@example.com,Iced Matcha Latte,290.00,shipped,DTDC,DT793547595,2026-11-18,2026-11-18,
+ORD-1907,Tanvi Agarwal,9200140141,tanvi.agarwal84@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,BlueDart,BD791397593,2026-11-01,,
+ORD-1908,Vikram Bhat,9754586204,vikram.bhat286@example.com,Chikmagalur Arabica Dark 250g,490.00,shipped,BlueDart,BD712295241,2026-11-10,2026-11-12,
+ORD-1909,Sneha Desai,9299528037,sneha.desai96@example.com,Dark Chocolate Mocha,270.00,delivered,Delhivery,DL120372732,2026-11-04,2026-11-05,2026-11-07
+ORD-1910,Diya Mehta,9273497327,diya.mehta125@example.com,Dark Chocolate Mocha,270.00,delivered,XpressBees,XB732319072,2026-11-26,2026-11-26,2026-11-30
+ORD-1911,Diya Kapoor,9919795579,diya.kapoor11@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,DTDC,DT510181168,2026-11-13,2026-11-14,2026-11-15
+ORD-1912,Tanvi Iyer,9237859287,tanvi.iyer58@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT924960882,2026-12-05,2026-12-05,2026-12-07
+ORD-1913,Pranav Nair,9812306873,pranav.nair157@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,Delhivery,DL129174843,2026-11-26,2026-11-28,2026-11-29
+ORD-1914,Sneha Gupta,9513600440,sneha.gupta152@example.com,Cafe Latte + Almond Milk,290.00,delivered,DTDC,DT503204182,2026-11-26,2026-11-26,2026-11-27
+ORD-1915,Meera Kapoor,9819112790,meera.kapoor103@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,shipped,XpressBees,XB223567680,2026-11-15,2026-11-16,
+ORD-1916,Meera Desai,9326541099,meera.desai31@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,BlueDart,BD537543120,2026-11-16,2026-11-18,2026-11-20
+ORD-1917,Aarav Joshi,9849621470,aarav.joshi9@example.com,Classic Cold Brew Bottle,240.00,shipped,Delhivery,DL919241705,2026-12-10,2026-12-12,
+ORD-1918,Sanya Gupta,9366186631,sanya.gupta64@example.com,Classic Cold Brew Bottle,240.00,delivered,Delhivery,DL940612700,2026-11-06,2026-11-06,2026-11-09
+ORD-1919,Ishaan Bhat,9371096600,ishaan.bhat276@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,XpressBees,XB144873906,2026-11-19,2026-11-19,2026-11-23
+ORD-1920,Siddharth Menon,9811443654,siddharth.menon317@example.com,Classic Cold Brew Bottle x2,480.00,delivered,XpressBees,XB393456795,2026-12-13,2026-12-15,2026-12-16
+ORD-1921,Diya Kulkarni,9511281012,diya.kulkarni194@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,DTDC,DT148838858,2026-11-14,2026-11-14,2026-11-19
+ORD-1922,Kabir Mehta,9809129316,kabir.mehta288@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,Delhivery,DL878542046,2026-12-09,2026-12-11,2026-12-14
+ORD-1923,Kabir Agarwal,9767154083,kabir.agarwal221@example.com,Swiss Water Decaf Espresso 250g,540.00,returned,DTDC,DT782008471,2026-11-26,2026-11-27,2026-12-01
+ORD-1924,Ishaan Gupta,9510751046,ishaan.gupta139@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,XpressBees,XB743722897,2026-12-03,2026-12-04,2026-12-05
+ORD-1925,Aditi Kulkarni,9172370545,aditi.kulkarni68@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,Delhivery,DL543630426,2026-12-16,2026-12-16,2026-12-16
+ORD-1926,Varun Rao,9612153089,varun.rao201@example.com,Iced Matcha Latte,290.00,packed,BlueDart,BD993443242,2026-11-05,,
+ORD-1927,Ishaan Menon,9216070149,ishaan.menon227@example.com,Chikmagalur Arabica Dark 250g,490.00,packed,Delhivery,DL924597047,2026-11-08,,
+ORD-1928,Rohan Bhat,9131994523,rohan.bhat4@example.com,Chikmagalur Arabica Dark 250g,490.00,returned,BlueDart,BD337856110,2026-11-18,2026-11-20,2026-11-21
+ORD-1929,Aarav Kapoor,9527849588,aarav.kapoor143@example.com,Vanilla Sweet Cream Cold Brew,270.00,packed,Delhivery,DL351532545,2026-11-06,,
+ORD-1930,Rohan Singh,9696115913,rohan.singh252@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,Delhivery,DL107661580,2026-11-01,2026-11-01,2026-11-05
+ORD-1931,Kavya Desai,9191969690,kavya.desai56@example.com,Classic Cold Brew Bottle,240.00,delivered,Delhivery,DL808496105,2026-11-11,2026-11-13,2026-11-18
+ORD-1932,Varun Agarwal,9921155204,varun.agarwal308@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,Delhivery,DL378769656,2026-12-12,2026-12-14,2026-12-16
+ORD-1933,Neha Gupta,9994027897,neha.gupta267@example.com,Classic Cold Brew Bottle,240.00,shipped,DTDC,DT830874965,2026-11-02,2026-11-04,
+ORD-1934,Neha Gupta,9954942461,neha.gupta232@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,shipped,BlueDart,BD446817822,2026-11-05,2026-11-06,
+ORD-1935,Ishaan Sharma,9237039296,ishaan.sharma208@example.com,Classic Cold Brew Bottle,240.00,delivered,DTDC,DT655400377,2026-11-15,2026-11-15,2026-11-17
+ORD-1936,Priya Kapoor,9819595113,priya.kapoor24@example.com,Classic Cold Brew Bottle x3,720.00,delivered,BlueDart,BD520755279,2026-11-26,2026-11-26,2026-11-29
+ORD-1937,Diya Joshi,9950488739,diya.joshi41@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,delivered,XpressBees,XB179929734,2026-11-02,2026-11-02,2026-11-04
+ORD-1938,Tanvi Agarwal,9200140141,tanvi.agarwal84@example.com,Vanilla Sweet Cream Cold Brew,270.00,shipped,BlueDart,BD615360022,2026-12-10,2026-12-11,
+ORD-1939,Pranav Gupta,9199585092,pranav.gupta12@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,Delhivery,DL465933326,2026-11-16,2026-11-16,2026-11-19
+ORD-1940,Varun Verma,9740799178,varun.verma266@example.com,Swiss Water Decaf Espresso 250g x3,1620.00,packed,,,2026-11-07,,
+ORD-1941,Aarav Mehta,9637500247,aarav.mehta48@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD505224939,2026-12-13,2026-12-14,2026-12-15
+ORD-1942,Kavya Desai,9463016614,kavya.desai65@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,delivered,XpressBees,XB170641753,2026-11-27,2026-11-27,2026-11-28
+ORD-1943,Vikram Bhat,9754586204,vikram.bhat286@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,XpressBees,XB350302083,2026-12-10,2026-12-12,2026-12-16
+ORD-1944,Ananya Kapoor,9349817734,ananya.kapoor5@example.com,Dark Chocolate Mocha,270.00,packed,,,2026-11-07,,
+ORD-1945,Aditi Kulkarni,9610173760,aditi.kulkarni173@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,BlueDart,BD210262182,2026-12-04,2026-12-04,2026-12-09
+ORD-1946,Sanya Iyer,9384412919,sanya.iyer34@example.com,Swiss Water Decaf Espresso 250g x3,1620.00,delivered,DTDC,DT481598412,2026-11-14,2026-11-15,2026-11-19
+ORD-1947,Siddharth Menon,9811443654,siddharth.menon317@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD237096167,2026-12-14,2026-12-15,2026-12-16
+ORD-1948,Siddharth Gupta,9705557720,siddharth.gupta223@example.com,Iced Matcha Latte x3,870.00,shipped,Delhivery,DL258279275,2026-11-27,2026-11-28,
+ORD-1949,Arjun Menon,9644518647,arjun.menon158@example.com,Vanilla Sweet Cream Cold Brew,270.00,returned,Delhivery,DL161544356,2026-11-13,2026-11-13,2026-11-18
+ORD-1950,Vikram Bhat,9754586204,vikram.bhat286@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,Delhivery,DL943170597,2026-12-04,2026-12-04,2026-12-07
+ORD-1951,Sneha Desai,9299528037,sneha.desai96@example.com,Dark Chocolate Mocha x2,540.00,returned,DTDC,DT721063811,2026-11-08,2026-11-10,2026-11-13
+ORD-1952,Pranav Gupta,9272684373,pranav.gupta315@example.com,Classic Cold Brew Bottle,240.00,delivered,BlueDart,BD632501508,2026-11-17,2026-11-17,2026-11-18
+ORD-1953,Sneha Agarwal,9817112652,sneha.agarwal114@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT966800964,2026-11-16,2026-11-18,2026-11-22
+ORD-1954,Riya Iyer,9821221887,riya.iyer105@example.com,Cafe Latte + Almond Milk,290.00,returned,BlueDart,BD179168231,2026-11-23,2026-11-24,2026-11-25
+ORD-1955,Sanya Menon,9731924051,sanya.menon284@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT147142443,2026-11-06,2026-11-06,2026-11-08
+ORD-1956,Ananya Reddy,9805849060,ananya.reddy101@example.com,Classic Cold Brew Bottle,240.00,packed,Delhivery,DL291707402,2026-12-05,,
+ORD-1957,Vikram Bhat,9765055833,vikram.bhat100@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,BlueDart,BD992758059,2026-12-10,2026-12-12,2026-12-14
+ORD-1958,Diya Kulkarni,9511281012,diya.kulkarni194@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,Delhivery,DL496898624,2026-11-17,2026-11-18,2026-11-20
+ORD-1959,Priya Joshi,9424557359,priya.joshi269@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,Delhivery,DL953515359,2026-12-07,2026-12-07,2026-12-09
+ORD-1960,Neha Iyer,9784907325,neha.iyer272@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,Delhivery,DL149601706,2026-11-19,2026-11-21,2026-11-26
+ORD-1961,Sneha Desai,9299528037,sneha.desai96@example.com,Iced Matcha Latte,290.00,delivered,BlueDart,BD775876602,2026-12-01,2026-12-02,2026-12-04
+ORD-1962,Rohan Nair,9477753674,rohan.nair260@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD279780397,2026-11-16,2026-11-18,2026-11-22
+ORD-1963,Rohan Nair,9477753674,rohan.nair260@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,DTDC,DT664225204,2026-11-26,2026-11-28,2026-12-02
+ORD-1964,Kavya Singh,9793532952,kavya.singh253@example.com,Dark Chocolate Mocha,270.00,delivered,BlueDart,BD322478872,2026-11-09,2026-11-09,2026-11-11
+ORD-1965,Kavya Gupta,9848605284,kavya.gupta231@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,Delhivery,DL501694717,2026-11-22,2026-11-23,2026-11-28
+ORD-1966,Riya Sharma,9668132202,riya.sharma43@example.com,Chikmagalur Arabica Light 250g x2,960.00,delivered,DTDC,DT347151294,2026-11-13,2026-11-15,2026-11-16
+ORD-1967,Priya Sharma,9859466878,priya.sharma238@example.com,Iced Matcha Latte,290.00,delivered,XpressBees,XB539109702,2026-11-17,2026-11-18,2026-11-22
+ORD-1968,Riya Joshi,9760904107,riya.joshi162@example.com,Classic Cold Brew Bottle,240.00,delivered,DTDC,DT792944501,2026-12-02,2026-12-02,2026-12-05
+ORD-1969,Rohan Desai,9513140753,rohan.desai42@example.com,Classic Cold Brew Bottle x2,480.00,delivered,BlueDart,BD943825024,2026-11-05,2026-11-06,2026-11-08
+ORD-1970,Neha Verma,9753876785,neha.verma50@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,DTDC,DT311147379,2026-12-04,2026-12-06,2026-12-09
+ORD-1971,Diya Bhat,9996139578,diya.bhat128@example.com,Classic Cold Brew Bottle x2,480.00,shipped,Delhivery,DL857678011,2026-11-29,2026-12-01,
+ORD-1972,Sneha Kulkarni,9399012686,sneha.kulkarni70@example.com,Iced Matcha Latte x3,870.00,delivered,DTDC,DT982947411,2026-11-27,2026-11-28,2026-12-02
+ORD-1973,Pranav Rao,9877583839,pranav.rao207@example.com,Chikmagalur Arabica Medium 250g,480.00,delivered,XpressBees,XB344360546,2026-12-07,2026-12-07,2026-12-09
+ORD-1974,Rohan Mehta,9446071904,rohan.mehta242@example.com,Swiss Water Decaf Espresso 250g,540.00,packed,,,2026-11-17,,
+ORD-1975,Pranav Agarwal,9551034639,pranav.agarwal236@example.com,Vanilla Sweet Cream Cold Brew x2,540.00,delivered,XpressBees,XB926921933,2026-12-04,2026-12-06,2026-12-10
+ORD-1976,Ananya Agarwal,9592080329,ananya.agarwal107@example.com,Dark Chocolate Mocha,270.00,shipped,Delhivery,DL720094969,2026-11-23,2026-11-23,
+ORD-1977,Rohan Desai,9813219781,rohan.desai156@example.com,Chikmagalur Arabica Medium 250g,480.00,shipped,DTDC,DT342118734,2026-11-24,2026-11-25,
+ORD-1978,Ananya Singh,9120812641,ananya.singh217@example.com,Cafe Latte + Almond Milk x2,580.00,shipped,DTDC,DT730238228,2026-11-27,2026-11-27,
+ORD-1979,Ishaan Desai,9268075622,ishaan.desai290@example.com,Chikmagalur Arabica Medium 250g x3,1440.00,delivered,XpressBees,XB509437695,2026-11-25,2026-11-25,2026-11-29
+ORD-1980,Varun Nair,9328306011,varun.nair32@example.com,Iced Matcha Latte,290.00,delivered,XpressBees,XB786124569,2026-11-25,2026-11-26,2026-11-27
+ORD-1981,Riya Bhat,9276777762,riya.bhat87@example.com,Chikmagalur Arabica Dark 250g x2,980.00,delivered,XpressBees,XB128817630,2026-11-02,2026-11-02,2026-11-04
+ORD-1982,Diya Kulkarni,9899925830,diya.kulkarni35@example.com,Cafe Latte + Almond Milk,290.00,delivered,BlueDart,BD588191420,2026-11-04,2026-11-04,2026-11-07
+ORD-1983,Kabir Singh,9396889215,kabir.singh265@example.com,Chikmagalur Arabica Medium 250g,480.00,packed,BlueDart,BD238660514,2026-11-20,,
+ORD-1984,Varun Menon,9604011128,varun.menon274@example.com,Cafe Latte + Almond Milk,290.00,delivered,Delhivery,DL320844007,2026-12-03,2026-12-04,2026-12-08
+ORD-1985,Kavya Desai,9399496923,kavya.desai243@example.com,Chikmagalur Arabica Light 250g,480.00,returned,Delhivery,DL639528440,2026-11-09,2026-11-11,2026-11-15
+ORD-1986,Kabir Sharma,9475442872,kabir.sharma141@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,XpressBees,XB749451237,2026-12-12,2026-12-12,2026-12-16
+ORD-1987,Kabir Verma,9608079792,kabir.verma168@example.com,Dark Chocolate Mocha,270.00,shipped,DTDC,DT793958412,2026-12-11,2026-12-12,
+ORD-1988,Kavya Iyer,9804436922,kavya.iyer177@example.com,Classic Cold Brew Bottle,240.00,packed,,,2026-12-05,,
+ORD-1989,Kabir Menon,9333754555,kabir.menon91@example.com,Cafe Latte + Almond Milk,290.00,packed,,,2026-12-05,,
+ORD-1990,Aarav Mehta,9637500247,aarav.mehta48@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,DTDC,DT774399203,2026-12-06,2026-12-08,2026-12-11
+ORD-1991,Sanya Iyer,9384412919,sanya.iyer34@example.com,Swiss Water Decaf Espresso 250g x3,1620.00,delivered,BlueDart,BD495923044,2026-11-11,2026-11-11,2026-11-12
+ORD-1992,Varun Patel,9608159580,varun.patel258@example.com,Vanilla Sweet Cream Cold Brew,270.00,delivered,BlueDart,BD596248563,2026-12-03,2026-12-03,2026-12-04
+ORD-1993,Pranav Agarwal,9551034639,pranav.agarwal236@example.com,Cafe Latte + Almond Milk,290.00,delivered,XpressBees,XB140560232,2026-12-04,2026-12-04,2026-12-07
+ORD-1994,Tanvi Iyer,9237859287,tanvi.iyer58@example.com,Chikmagalur Arabica Light 250g,480.00,shipped,XpressBees,XB173269109,2026-11-15,2026-11-15,
+ORD-1995,Diya Menon,9191462297,diya.menon280@example.com,Swiss Water Decaf Espresso 250g x2,1080.00,delivered,DTDC,DT273265999,2026-11-16,2026-11-16,2026-11-17
+ORD-1996,Ishaan Singh,9657233178,ishaan.singh310@example.com,Chikmagalur Arabica Dark 250g,490.00,delivered,Delhivery,DL183306581,2026-11-21,2026-11-23,2026-11-24
+ORD-1997,Ishaan Gupta,9510751046,ishaan.gupta139@example.com,Chikmagalur Arabica Light 250g,480.00,delivered,BlueDart,BD824823116,2026-11-01,2026-11-03,2026-11-05
+ORD-1998,Vikram Gupta,9935147672,vikram.gupta226@example.com,Chikmagalur Arabica Medium 250g x2,960.00,packed,,,2026-11-05,,
+ORD-1999,Ishaan Verma,9100614068,ishaan.verma52@example.com,Cafe Latte + Almond Milk x2,580.00,delivered,BlueDart,BD152253317,2026-11-08,2026-11-09,2026-11-11
+ORD-2000,Aarav Gupta,9180792472,aarav.gupta127@example.com,Vanilla Sweet Cream Cold Brew x3,810.00,delivered,XpressBees,XB130004816,2026-12-15,2026-12-15,2026-12-16

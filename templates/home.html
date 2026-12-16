@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block title %}Daily Brew — Home{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>Welcome to Daily Brew</h1>
+    <p>Choose a module below to get started with customer support or order management.</p>
+</section>
+
+<section class="module-grid" aria-label="Application modules">
+    <article class="card">
+        <h2>Brew Buddy</h2>
+        <p>AI-powered customer support assistant backed by our coffee shop knowledge base.</p>
+        <a class="btn" href="{% url 'brew_buddy:index' %}">Open Brew Buddy</a>
+    </article>
+
+    <article class="card">
+        <h2>Order Tracking</h2>
+        <p>Search orders, review customer order history, and manage customer support requests.</p>
+        <a class="btn" href="{% url 'order_tracking:index' %}">Open Order Tracking</a>
+    </article>
+</section>
+{% endblock %}

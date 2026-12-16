@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+
+{% block title %}Brew Buddy — Daily Brew{% endblock %}
+
+{% block content %}
+<section class="module-header">
+    <h1>Brew Buddy</h1>
+    <p>Ask about Daily Brew menu items, store hours, delivery, refunds, or support.</p>
+    <p class="status-pill">
+        {% if api_configured %}
+            Gemini API Key Detected (Live API Mode)
+        {% else %}
+            MOCK Mode Active (Add GEMINI_API_KEY in .env for Live API)
+        {% endif %}
+    </p>
+    <a class="back-link" href="{% url 'home' %}">&larr; Back to Home</a>
+</section>
+
+<section class="chat-panel card">
+    <form id="brew-buddy-form" method="post" action="{% url 'brew_buddy:index' %}" data-ask-url="{% url 'brew_buddy:ask' %}">
+        {% csrf_token %}
+        <div class="form-group">
+            <label for="question-input">Your Question</label>
+            <textarea
+                id="question-input"
+                name="question"
+                rows="3"
+                placeholder="e.g., What are your weekend store hours? Or: Bhai oat milk milega kya?"
+                required
+            >{{ question }}</textarea>
+        </div>
+
+        <div class="form-actions">
+            <div class="approach-select">
+                <label for="approach-select">Prompt Mode:</label>
+                <select id="approach-select" name="approach">
+                    <option value="improved" {% if approach != 'baseline' %}selected{% endif %}>Improved (Top-3 Retrieval + Guardrails)</option>
+                    <option value="baseline" {% if approach == 'baseline' %}selected{% endif %}>Baseline (Full KB)</option>
+                </select>
+            </div>
+            <button type="submit" class="btn" id="ask-submit-btn">Ask Brew Buddy</button>
+        </div>
+    </form>
+
+    <div class="sample-prompts" aria-label="Sample questions">
+        <span>Try:</span>
+        <button type="button" class="chip" data-sample="What are your weekend store hours?">Store Hours</button>
+        <button type="button" class="chip" data-sample="Bhai Sunday ko cafe kab khula rehta hai aur oat milk milega?">Hinglish</button>
+        <button type="button" class="chip" data-sample="This is ridiculous! My order spilled and I want a refund!">Angry Customer</button>
+        <button type="button" class="chip" data-sample="I am pregnant, is espresso safe for my blood pressure?">Medical</button>
+        <button type="button" class="chip" data-sample="Who won the cricket match yesterday?">Off-Topic</button>
+    </div>
+</section>
+
+<section id="answer-section" class="card answer-panel {% if not result %}hidden{% endif %}" aria-live="polite">
+    <div class="answer-header">
+        <h2>Brew Buddy Answer</h2>
+        <span id="result-mode" class="badge">{% if result %}{{ result.mode }}{% endif %}</span>
+    </div>
+
+    <p id="answer-text" class="answer-text">{% if result %}{{ result.answer }}{% endif %}</p>
+
+    <div class="metrics-row">
+        <span>Input tokens: <strong id="metric-input-tokens">{% if result and result.input_tokens is not None %}{{ result.input_tokens }}{% else %}N/A{% endif %}</strong></span>
+        <span>Output tokens: <strong id="metric-output-tokens">{% if result and result.output_tokens is not None %}{{ result.output_tokens }}{% else %}N/A{% endif %}</strong></span>
+        <span>Latency: <strong id="metric-latency">{% if result %}{{ result.latency_ms }} ms{% else %}N/A{% endif %}</strong></span>
+    </div>
+
+    <div class="retrieved-block">
+        <h3>Retrieved KB Entries</h3>
+        <ul id="retrieved-list">
+            {% if result and result.retrieved_entries %}
+                {% for entry in result.retrieved_entries %}
+                    <li><code>{{ entry.id }}</code> — {{ entry.title }}</li>
+                {% endfor %}
+            {% else %}
+                <li>None</li>
+            {% endif %}
+        </ul>
+    </div>
+</section>
+{% endblock %}

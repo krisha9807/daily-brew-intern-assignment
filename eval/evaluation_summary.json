@@ -1,0 +1,40 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "configured_model": "gemini-3.5-flash-lite",
+  "api_configured": true,
+  "pricing_usd_per_1m_tokens": {
+    "input": 0.3,
+    "output": 2.5
+  },
+  "baseline": {
+    "total_questions": 15,
+    "api_calls": 14,
+    "guardrail_calls": 0,
+    "mock_calls": 0,
+    "error_calls": 1,
+    "llm_metrics_available": true,
+    "status": "Measured from live API responses",
+    "avg_input_tokens": 1256.67,
+    "avg_output_tokens": 56.53,
+    "estimated_cost_per_1000_questions_usd": 0.5183,
+    "avg_latency_ms": 2811.94,
+    "good_answers": null,
+    "graded_questions": 0
+  },
+  "improved": {
+    "total_questions": 15,
+    "api_calls": 11,
+    "guardrail_calls": 3,
+    "mock_calls": 0,
+    "error_calls": 1,
+    "llm_metrics_available": true,
+    "status": "Measured from live API responses",
+    "avg_input_tokens": 310.13,
+    "avg_output_tokens": 43.0,
+    "estimated_cost_per_1000_questions_usd": 0.2005,
+    "avg_latency_ms": 3367.68,
+    "good_answers": null,
+    "graded_questions": 0
+  },
+  "expected_rubric": "eval/expected.md"
+}

@@ -1,0 +1,9 @@
+ticket_id,order_id,customer_phone,subject,description,status,created_at
+TKT-2001,ORD-1001,9876543210,Package delayed in transit,Tracking has not moved since Dec 6.,open,2026-12-11T10:15:00
+TKT-2002,ORD-1002,9876543210,Missing invoice copy,Need GST invoice copy for order ORD-1002.,open,2026-12-13T14:30:00
+TKT-2003,ORD-1003,9820112233,Change grind preference,Requested French Press grind; please confirm.,open,2026-12-15T16:45:00
+TKT-2004,ORD-1005,9900112233,Refund status for returned bag,Returned unopened bag; checking refund timeline.,in_progress,2026-12-01T09:20:00
+TKT-2005,ORD-1006,9845098450,No tracking update on BlueDart,AWB BD554433221 still shows in transit.,open,2026-12-14T11:00:00
+TKT-2006,ORD-1006,9845098450,Address landmark update,Please share landmark with courier partner.,open,2026-12-15T08:10:00
+TKT-2007,ORD-1007,9739012345,Compliment on packaging,Beans arrived fresh and well sealed.,closed,2026-12-06T18:00:00
+TKT-2008,ORD-1009,9765432109,Order stuck for over a week,Please check DTDC shipment DT776655443.,open,2026-12-12T12:00:00

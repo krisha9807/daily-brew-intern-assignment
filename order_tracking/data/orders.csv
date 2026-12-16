@@ -1,0 +1,11 @@
+order_id,customer_name,customer_phone,customer_email,items_summary,total_amount,status,courier,awb,order_date,shipped_date,delivered_date
+ORD-1001,Aarav Sharma,9876543210,aarav.sharma@example.com,Chikmagalur Arabica Medium 250g x2,960.00,shipped,BlueDart,BD789012345,2026-12-03,2026-12-04,
+ORD-1002,Aarav Sharma,9876543210,aarav.sharma@example.com,Classic Cold Brew Bottle x2,480.00,delivered,Delhivery,DL456789012,2026-11-25,2026-11-26,2026-11-28
+ORD-1003,Meera Nair,9820112233,meera.nair@example.com,Dark Roast Arabica 250g + French Press Grind,520.00,packed,,,2026-12-15,,
+ORD-1004,Rohan Verma,9811223344,rohan.verma@example.com,Iced Caramel Macchiato + Oat Milk,330.00,shipped,Delhivery,DL998877665,2026-12-14,2026-12-15,
+ORD-1005,Priya Iyer,9900112233,priya.iyer@example.com,Light Roast Whole Bean 250g,480.00,returned,XpressBees,XB112233445,2026-11-18,2026-11-19,2026-11-22
+ORD-1006,Kabir Mehta,9845098450,kabir.mehta@example.com,Cafe Latte + Almond Milk Cookie Combo,410.00,shipped,BlueDart,BD554433221,2026-12-05,2026-12-06,
+ORD-1007,Ananya Rao,9739012345,ananya.rao@example.com,Swiss Water Decaf Espresso 250g,540.00,delivered,DTDC,DT334455667,2026-12-01,2026-12-02,2026-12-05
+ORD-1008,Vikram Singh,9880123456,vikram.singh@example.com,Dark Chocolate Mocha + Hazelnut Syrup,310.00,packed,Delhivery,DL102030405,2026-12-16,,
+ORD-1009,Sneha Kulkarni,9765432109,sneha.kulkarni@example.com,Chikmagalur Arabica Light + Pour Over Filter,650.00,shipped,DTDC,DT776655443,2026-12-02,2026-12-03,
+ORD-1010,Aarav Sharma,9876543210,aarav.sharma@example.com,Gift Card Rs. 1000,1000.00,delivered,Digital,DIGI-1010,2026-12-10,2026-12-10,2026-12-10

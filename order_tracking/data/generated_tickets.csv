@@ -1,0 +1,161 @@
+ticket_id,order_id,customer_phone,subject,description,status,created_at
+TKT-2001,ORD-1001,9876543210,Package delayed in transit,Tracking has not moved since Dec 6.,open,2026-12-11T10:15:00
+TKT-2002,ORD-1002,9876543210,Missing invoice copy,Need GST invoice copy for order ORD-1002.,open,2026-12-13T14:30:00
+TKT-2003,ORD-1003,9820112233,Change grind preference,Requested French Press grind; please confirm.,open,2026-12-15T16:45:00
+TKT-2004,ORD-1005,9900112233,Refund status for returned bag,Returned unopened bag; checking refund timeline.,in_progress,2026-12-01T09:20:00
+TKT-2005,ORD-1006,9845098450,No tracking update on BlueDart,AWB BD554433221 still shows in transit.,open,2026-12-14T11:00:00
+TKT-2006,ORD-1006,9845098450,Address landmark update,Please share landmark with courier partner.,open,2026-12-15T08:10:00
+TKT-2007,ORD-1007,9739012345,Compliment on packaging,Beans arrived fresh and well sealed.,closed,2026-12-06T18:00:00
+TKT-2008,ORD-1009,9765432109,Order stuck for over a week,Please check DTDC shipment DT776655443.,open,2026-12-12T12:00:00
+TKT-2009,ORD-1851,9185675980,Delivery status inquiry,Support inquiry regarding ORD-1851 (delivered).,open,2026-12-03T18:42:00
+TKT-2010,ORD-1827,9793532952,Damaged cup replacement request,Support inquiry regarding ORD-1827 (delivered).,open,2026-12-04T10:46:00
+TKT-2011,ORD-1535,9572309605,Grind customization request,Support inquiry regarding ORD-1535 (delivered).,in_progress,2026-11-03T13:20:00
+TKT-2012,ORD-1650,9612153089,Delivery status inquiry,Support inquiry regarding ORD-1650 (delivered).,closed,2026-11-20T16:25:00
+TKT-2013,ORD-1248,9199104722,Delivery status inquiry,Support inquiry regarding ORD-1248 (delivered).,open,2026-12-08T09:22:00
+TKT-2014,ORD-1422,9922286180,Damaged cup replacement request,Support inquiry regarding ORD-1422 (delivered).,open,2026-12-09T13:00:00
+TKT-2015,ORD-1236,9756783995,Invoice copy request,Support inquiry regarding ORD-1236 (shipped).,open,2026-11-02T18:52:00
+TKT-2016,ORD-1388,9484194737,Courier AWB update needed,Support inquiry regarding ORD-1388 (returned).,open,2026-11-30T09:56:00
+TKT-2017,ORD-1796,9604011128,Invoice copy request,Support inquiry regarding ORD-1796 (delivered).,resolved,2026-11-14T15:06:00
+TKT-2018,ORD-1186,9273497327,Refund processing question,Support inquiry regarding ORD-1186 (delivered).,open,2026-12-05T09:38:00
+TKT-2019,ORD-1724,9199104722,Refund processing question,Support inquiry regarding ORD-1724 (delivered).,closed,2026-11-12T18:59:00
+TKT-2020,ORD-1147,9567975319,Refund processing question,Support inquiry regarding ORD-1147 (delivered).,resolved,2026-11-03T10:40:00
+TKT-2021,ORD-1336,9461203124,Invoice copy request,Support inquiry regarding ORD-1336 (delivered).,open,2026-11-11T15:04:00
+TKT-2022,ORD-1944,9349817734,Refund processing question,Support inquiry regarding ORD-1944 (packed).,in_progress,2026-11-11T15:24:00
+TKT-2023,ORD-1249,9176428684,Grind customization request,Support inquiry regarding ORD-1249 (delivered).,closed,2026-11-16T17:45:00
+TKT-2024,ORD-1032,9472807202,Grind customization request,Support inquiry regarding ORD-1032 (delivered).,open,2026-11-20T20:57:00
+TKT-2025,ORD-1766,9392322121,Delivery status inquiry,Support inquiry regarding ORD-1766 (packed).,resolved,2026-12-16T20:15:00
+TKT-2026,ORD-1151,9274484941,Damaged cup replacement request,Support inquiry regarding ORD-1151 (shipped).,open,2026-12-08T15:18:00
+TKT-2027,ORD-1220,9910943524,Invoice copy request,Support inquiry regarding ORD-1220 (returned).,closed,2026-11-23T08:15:00
+TKT-2028,ORD-1979,9268075622,Courier AWB update needed,Support inquiry regarding ORD-1979 (delivered).,open,2026-11-28T19:56:00
+TKT-2029,ORD-1336,9461203124,Damaged cup replacement request,Support inquiry regarding ORD-1336 (delivered).,open,2026-11-11T20:48:00
+TKT-2030,ORD-1674,9131994523,Refund processing question,Support inquiry regarding ORD-1674 (delivered).,open,2026-12-12T20:01:00
+TKT-2031,ORD-1350,9624557080,Refund processing question,Support inquiry regarding ORD-1350 (returned).,in_progress,2026-11-25T11:13:00
+TKT-2032,ORD-1265,9497478786,Damaged cup replacement request,Support inquiry regarding ORD-1265 (packed).,open,2026-12-16T19:46:00
+TKT-2033,ORD-1544,9384412919,Delivery status inquiry,Support inquiry regarding ORD-1544 (delivered).,resolved,2026-12-16T10:28:00
+TKT-2034,ORD-1901,9351785565,Grind customization request,Support inquiry regarding ORD-1901 (delivered).,open,2026-12-10T09:12:00
+TKT-2035,ORD-1971,9996139578,Invoice copy request,Support inquiry regarding ORD-1971 (shipped).,open,2026-11-30T10:05:00
+TKT-2036,ORD-1862,9465830215,Refund processing question,Support inquiry regarding ORD-1862 (shipped).,open,2026-12-08T11:32:00
+TKT-2037,ORD-1489,9738923667,Damaged cup replacement request,Support inquiry regarding ORD-1489 (delivered).,open,2026-11-24T10:46:00
+TKT-2038,ORD-1191,9304451095,Damaged cup replacement request,Support inquiry regarding ORD-1191 (shipped).,open,2026-11-24T11:19:00
+TKT-2039,ORD-1661,9536383774,Delivery status inquiry,Support inquiry regarding ORD-1661 (shipped).,resolved,2026-11-28T12:55:00
+TKT-2040,ORD-1984,9604011128,Damaged cup replacement request,Support inquiry regarding ORD-1984 (delivered).,open,2026-12-05T14:24:00
+TKT-2041,ORD-1443,9561479973,Grind customization request,Support inquiry regarding ORD-1443 (shipped).,in_progress,2026-11-14T17:47:00
+TKT-2042,ORD-1850,9996478772,Delivery status inquiry,Support inquiry regarding ORD-1850 (packed).,open,2026-11-10T08:48:00
+TKT-2043,ORD-1788,9922050912,Refund processing question,Support inquiry regarding ORD-1788 (returned).,open,2026-11-09T17:34:00
+TKT-2044,ORD-1190,9327268503,Courier AWB update needed,Support inquiry regarding ORD-1190 (delivered).,open,2026-11-14T14:29:00
+TKT-2045,ORD-1395,9696776072,Grind customization request,Support inquiry regarding ORD-1395 (delivered).,open,2026-12-16T17:30:00
+TKT-2046,ORD-1743,9825449223,Delivery status inquiry,Support inquiry regarding ORD-1743 (delivered).,closed,2026-11-16T11:09:00
+TKT-2047,ORD-1024,9511281012,Damaged cup replacement request,Support inquiry regarding ORD-1024 (packed).,open,2026-11-19T19:46:00
+TKT-2048,ORD-1958,9511281012,Damaged cup replacement request,Support inquiry regarding ORD-1958 (delivered).,open,2026-11-20T14:47:00
+TKT-2049,ORD-1326,9604669821,Delivery status inquiry,Support inquiry regarding ORD-1326 (delivered).,in_progress,2026-11-20T17:04:00
+TKT-2050,ORD-1954,9821221887,Grind customization request,Support inquiry regarding ORD-1954 (returned).,in_progress,2026-11-23T14:59:00
+TKT-2051,ORD-1792,9126226563,Refund processing question,Support inquiry regarding ORD-1792 (delivered).,closed,2026-11-20T12:49:00
+TKT-2052,ORD-1367,9469106688,Courier AWB update needed,Support inquiry regarding ORD-1367 (packed).,resolved,2026-11-15T19:31:00
+TKT-2053,ORD-1724,9199104722,Refund processing question,Support inquiry regarding ORD-1724 (delivered).,closed,2026-11-09T18:24:00
+TKT-2054,ORD-1263,9328306011,Courier AWB update needed,Support inquiry regarding ORD-1263 (returned).,closed,2026-12-04T15:02:00
+TKT-2055,ORD-1657,9217734861,Refund processing question,Support inquiry regarding ORD-1657 (delivered).,resolved,2026-12-04T18:01:00
+TKT-2056,ORD-1162,9826600539,Grind customization request,Support inquiry regarding ORD-1162 (delivered).,closed,2026-11-07T17:29:00
+TKT-2057,ORD-1271,9399012686,Grind customization request,Support inquiry regarding ORD-1271 (shipped).,closed,2026-12-09T17:37:00
+TKT-2058,ORD-1023,9610173760,Damaged cup replacement request,Support inquiry regarding ORD-1023 (packed).,resolved,2026-11-03T20:05:00
+TKT-2059,ORD-1418,9807577342,Grind customization request,Support inquiry regarding ORD-1418 (delivered).,open,2026-11-17T17:57:00
+TKT-2060,ORD-1908,9754586204,Refund processing question,Support inquiry regarding ORD-1908 (shipped).,in_progress,2026-11-13T10:53:00
+TKT-2061,ORD-1320,9588999385,Invoice copy request,Support inquiry regarding ORD-1320 (packed).,closed,2026-11-30T16:42:00
+TKT-2062,ORD-1326,9604669821,Refund processing question,Support inquiry regarding ORD-1326 (delivered).,closed,2026-11-20T14:48:00
+TKT-2063,ORD-1901,9351785565,Courier AWB update needed,Support inquiry regarding ORD-1901 (delivered).,in_progress,2026-12-07T09:40:00
+TKT-2064,ORD-1844,9848605284,Refund processing question,Support inquiry regarding ORD-1844 (returned).,open,2026-11-11T12:47:00
+TKT-2065,ORD-1418,9807577342,Damaged cup replacement request,Support inquiry regarding ORD-1418 (delivered).,closed,2026-11-17T12:00:00
+TKT-2066,ORD-1012,9595744935,Invoice copy request,Support inquiry regarding ORD-1012 (delivered).,resolved,2026-11-15T09:49:00
+TKT-2067,ORD-1437,9164035859,Grind customization request,Support inquiry regarding ORD-1437 (delivered).,in_progress,2026-11-19T12:46:00
+TKT-2068,ORD-1394,9604669821,Grind customization request,Support inquiry regarding ORD-1394 (packed).,open,2026-12-09T19:08:00
+TKT-2069,ORD-1525,9844826434,Grind customization request,Support inquiry regarding ORD-1525 (shipped).,closed,2026-12-04T15:36:00
+TKT-2070,ORD-1216,9389854268,Grind customization request,Support inquiry regarding ORD-1216 (packed).,closed,2026-11-25T19:11:00
+TKT-2071,ORD-1276,9821221887,Delivery status inquiry,Support inquiry regarding ORD-1276 (delivered).,closed,2026-11-24T15:40:00
+TKT-2072,ORD-1900,9191969690,Damaged cup replacement request,Support inquiry regarding ORD-1900 (delivered).,open,2026-11-18T10:05:00
+TKT-2073,ORD-1138,9536019893,Grind customization request,Support inquiry regarding ORD-1138 (delivered).,open,2026-11-25T09:21:00
+TKT-2074,ORD-1500,9624557080,Delivery status inquiry,Support inquiry regarding ORD-1500 (shipped).,open,2026-11-26T18:48:00
+TKT-2075,ORD-1283,9705557720,Delivery status inquiry,Support inquiry regarding ORD-1283 (delivered).,resolved,2026-11-19T18:37:00
+TKT-2076,ORD-1110,9461203124,Invoice copy request,Support inquiry regarding ORD-1110 (delivered).,open,2026-11-18T16:50:00
+TKT-2077,ORD-1543,9932894596,Invoice copy request,Support inquiry regarding ORD-1543 (delivered).,resolved,2026-11-07T15:30:00
+TKT-2078,ORD-1450,9765055833,Courier AWB update needed,Support inquiry regarding ORD-1450 (shipped).,closed,2026-12-14T13:43:00
+TKT-2079,ORD-1847,9994310083,Invoice copy request,Support inquiry regarding ORD-1847 (shipped).,open,2026-11-06T13:42:00
+TKT-2080,ORD-1069,9379340713,Damaged cup replacement request,Support inquiry regarding ORD-1069 (delivered).,open,2026-11-26T13:51:00
+TKT-2081,ORD-1902,9819595113,Grind customization request,Support inquiry regarding ORD-1902 (delivered).,closed,2026-11-20T14:46:00
+TKT-2082,ORD-1037,9379340713,Refund processing question,Support inquiry regarding ORD-1037 (packed).,in_progress,2026-11-27T09:55:00
+TKT-2083,ORD-1780,9554814084,Refund processing question,Support inquiry regarding ORD-1780 (delivered).,resolved,2026-11-16T13:28:00
+TKT-2084,ORD-1901,9351785565,Delivery status inquiry,Support inquiry regarding ORD-1901 (delivered).,resolved,2026-12-10T16:26:00
+TKT-2085,ORD-1664,9484194737,Delivery status inquiry,Support inquiry regarding ORD-1664 (shipped).,open,2026-11-11T08:40:00
+TKT-2086,ORD-1837,9389854268,Invoice copy request,Support inquiry regarding ORD-1837 (delivered).,in_progress,2026-12-16T13:43:00
+TKT-2087,ORD-1507,9821218382,Courier AWB update needed,Support inquiry regarding ORD-1507 (returned).,resolved,2026-12-07T19:39:00
+TKT-2088,ORD-1449,9813219781,Delivery status inquiry,Support inquiry regarding ORD-1449 (delivered).,resolved,2026-11-11T18:54:00
+TKT-2089,ORD-1762,9384602384,Grind customization request,Support inquiry regarding ORD-1762 (delivered).,open,2026-11-30T12:38:00
+TKT-2090,ORD-1901,9351785565,Invoice copy request,Support inquiry regarding ORD-1901 (delivered).,closed,2026-12-11T17:50:00
+TKT-2091,ORD-1043,9384602384,Refund processing question,Support inquiry regarding ORD-1043 (delivered).,open,2026-11-16T15:50:00
+TKT-2092,ORD-1572,9735760237,Delivery status inquiry,Support inquiry regarding ORD-1572 (delivered).,in_progress,2026-11-15T10:57:00
+TKT-2093,ORD-1504,9113169872,Grind customization request,Support inquiry regarding ORD-1504 (delivered).,open,2026-11-16T16:15:00
+TKT-2094,ORD-1782,9959629660,Refund processing question,Support inquiry regarding ORD-1782 (delivered).,open,2026-12-16T19:05:00
+TKT-2095,ORD-1040,9710561240,Courier AWB update needed,Support inquiry regarding ORD-1040 (delivered).,open,2026-12-01T13:57:00
+TKT-2096,ORD-1236,9756783995,Refund processing question,Support inquiry regarding ORD-1236 (shipped).,in_progress,2026-11-07T12:42:00
+TKT-2097,ORD-1137,9530747414,Refund processing question,Support inquiry regarding ORD-1137 (delivered).,in_progress,2026-12-08T10:59:00
+TKT-2098,ORD-1514,9485451171,Grind customization request,Support inquiry regarding ORD-1514 (returned).,open,2026-12-10T20:44:00
+TKT-2099,ORD-1965,9848605284,Refund processing question,Support inquiry regarding ORD-1965 (delivered).,resolved,2026-11-26T20:59:00
+TKT-2100,ORD-1362,9429233929,Damaged cup replacement request,Support inquiry regarding ORD-1362 (shipped).,resolved,2026-12-01T19:47:00
+TKT-2101,ORD-1680,9162196678,Damaged cup replacement request,Support inquiry regarding ORD-1680 (delivered).,closed,2026-11-12T20:35:00
+TKT-2102,ORD-1838,9705557720,Delivery status inquiry,Support inquiry regarding ORD-1838 (returned).,open,2026-12-15T11:16:00
+TKT-2103,ORD-1125,9406284028,Grind customization request,Support inquiry regarding ORD-1125 (delivered).,in_progress,2026-12-04T13:47:00
+TKT-2104,ORD-1773,9740799178,Courier AWB update needed,Support inquiry regarding ORD-1773 (delivered).,open,2026-11-28T17:23:00
+TKT-2105,ORD-1987,9608079792,Delivery status inquiry,Support inquiry regarding ORD-1987 (shipped).,open,2026-12-14T17:47:00
+TKT-2106,ORD-1615,9379340713,Damaged cup replacement request,Support inquiry regarding ORD-1615 (delivered).,open,2026-11-10T11:54:00
+TKT-2107,ORD-1338,9772966010,Grind customization request,Support inquiry regarding ORD-1338 (delivered).,closed,2026-12-02T20:43:00
+TKT-2108,ORD-1543,9932894596,Damaged cup replacement request,Support inquiry regarding ORD-1543 (delivered).,open,2026-11-10T17:37:00
+TKT-2109,ORD-1020,9168965204,Courier AWB update needed,Support inquiry regarding ORD-1020 (packed).,open,2026-11-09T15:20:00
+TKT-2110,ORD-1868,9384602384,Invoice copy request,Support inquiry regarding ORD-1868 (shipped).,in_progress,2026-11-19T15:43:00
+TKT-2111,ORD-1301,9305718272,Refund processing question,Support inquiry regarding ORD-1301 (delivered).,closed,2026-11-21T19:42:00
+TKT-2112,ORD-1046,9527849588,Refund processing question,Support inquiry regarding ORD-1046 (delivered).,in_progress,2026-11-22T13:19:00
+TKT-2113,ORD-1137,9530747414,Grind customization request,Support inquiry regarding ORD-1137 (delivered).,in_progress,2026-12-05T19:36:00
+TKT-2114,ORD-1517,9191462297,Courier AWB update needed,Support inquiry regarding ORD-1517 (returned).,open,2026-11-14T19:24:00
+TKT-2115,ORD-1167,9404713332,Grind customization request,Support inquiry regarding ORD-1167 (shipped).,resolved,2026-11-06T11:54:00
+TKT-2116,ORD-1728,9790256940,Grind customization request,Support inquiry regarding ORD-1728 (delivered).,closed,2026-12-16T08:59:00
+TKT-2117,ORD-1888,9877583839,Refund processing question,Support inquiry regarding ORD-1888 (delivered).,open,2026-11-15T19:25:00
+TKT-2118,ORD-1945,9610173760,Damaged cup replacement request,Support inquiry regarding ORD-1945 (delivered).,open,2026-12-05T08:35:00
+TKT-2119,ORD-1705,9389854268,Delivery status inquiry,Support inquiry regarding ORD-1705 (delivered).,open,2026-11-28T13:48:00
+TKT-2120,ORD-1551,9475767056,Grind customization request,Support inquiry regarding ORD-1551 (delivered).,resolved,2026-11-26T12:18:00
+TKT-2121,ORD-1728,9790256940,Invoice copy request,Support inquiry regarding ORD-1728 (delivered).,open,2026-12-15T14:06:00
+TKT-2122,ORD-1897,9420632895,Grind customization request,Support inquiry regarding ORD-1897 (shipped).,in_progress,2026-11-18T19:19:00
+TKT-2123,ORD-1602,9333754555,Grind customization request,Support inquiry regarding ORD-1602 (delivered).,in_progress,2026-11-19T15:44:00
+TKT-2124,ORD-1225,9235528741,Refund processing question,Support inquiry regarding ORD-1225 (delivered).,open,2026-12-13T20:47:00
+TKT-2125,ORD-1020,9168965204,Refund processing question,Support inquiry regarding ORD-1020 (packed).,in_progress,2026-11-07T19:54:00
+TKT-2126,ORD-1815,9113169872,Grind customization request,Support inquiry regarding ORD-1815 (delivered).,resolved,2026-11-22T14:27:00
+TKT-2127,ORD-1959,9424557359,Grind customization request,Support inquiry regarding ORD-1959 (delivered).,closed,2026-12-07T09:22:00
+TKT-2128,ORD-1978,9120812641,Invoice copy request,Support inquiry regarding ORD-1978 (shipped).,resolved,2026-11-27T09:32:00
+TKT-2129,ORD-1455,9327761953,Delivery status inquiry,Support inquiry regarding ORD-1455 (shipped).,in_progress,2026-12-03T18:46:00
+TKT-2130,ORD-1132,9996139578,Invoice copy request,Support inquiry regarding ORD-1132 (shipped).,open,2026-12-09T14:31:00
+TKT-2131,ORD-1988,9804436922,Refund processing question,Support inquiry regarding ORD-1988 (packed).,open,2026-12-06T18:47:00
+TKT-2132,ORD-1825,9805849060,Refund processing question,Support inquiry regarding ORD-1825 (delivered).,resolved,2026-11-26T18:05:00
+TKT-2133,ORD-1402,9719927151,Delivery status inquiry,Support inquiry regarding ORD-1402 (packed).,in_progress,2026-11-10T18:41:00
+TKT-2134,ORD-1133,9587182120,Refund processing question,Support inquiry regarding ORD-1133 (shipped).,in_progress,2026-11-09T09:07:00
+TKT-2135,ORD-1941,9637500247,Invoice copy request,Support inquiry regarding ORD-1941 (delivered).,in_progress,2026-12-16T11:01:00
+TKT-2136,ORD-1502,9176228245,Invoice copy request,Support inquiry regarding ORD-1502 (shipped).,open,2026-12-03T19:47:00
+TKT-2137,ORD-1196,9932894596,Courier AWB update needed,Support inquiry regarding ORD-1196 (delivered).,resolved,2026-11-15T15:41:00
+TKT-2138,ORD-1596,9829627019,Invoice copy request,Support inquiry regarding ORD-1596 (delivered).,open,2026-12-14T09:20:00
+TKT-2139,ORD-1200,9608079792,Invoice copy request,Support inquiry regarding ORD-1200 (packed).,open,2026-11-18T19:01:00
+TKT-2140,ORD-1813,9812306873,Invoice copy request,Support inquiry regarding ORD-1813 (packed).,in_progress,2026-12-16T15:04:00
+TKT-2141,ORD-1562,9349817734,Grind customization request,Support inquiry regarding ORD-1562 (delivered).,open,2026-12-01T20:41:00
+TKT-2142,ORD-1999,9100614068,Refund processing question,Support inquiry regarding ORD-1999 (delivered).,closed,2026-11-13T09:11:00
+TKT-2143,ORD-1195,9825003955,Delivery status inquiry,Support inquiry regarding ORD-1195 (shipped).,closed,2026-12-01T16:28:00
+TKT-2144,ORD-1051,9571537429,Delivery status inquiry,Support inquiry regarding ORD-1051 (delivered).,resolved,2026-12-09T17:13:00
+TKT-2145,ORD-1586,9675770529,Delivery status inquiry,Support inquiry regarding ORD-1586 (delivered).,open,2026-11-22T20:02:00
+TKT-2146,ORD-1529,9902099969,Refund processing question,Support inquiry regarding ORD-1529 (delivered).,open,2026-12-02T13:34:00
+TKT-2147,ORD-1011,9561588882,Invoice copy request,Support inquiry regarding ORD-1011 (delivered).,closed,2026-11-15T12:02:00
+TKT-2148,ORD-1937,9950488739,Invoice copy request,Support inquiry regarding ORD-1937 (delivered).,in_progress,2026-11-04T18:34:00
+TKT-2149,ORD-1513,9996139578,Courier AWB update needed,Support inquiry regarding ORD-1513 (delivered).,closed,2026-12-15T13:33:00
+TKT-2150,ORD-1631,9699226355,Refund processing question,Support inquiry regarding ORD-1631 (returned).,resolved,2026-12-02T16:13:00
+TKT-2151,ORD-1850,9996478772,Courier AWB update needed,Support inquiry regarding ORD-1850 (packed).,open,2026-11-07T11:02:00
+TKT-2152,ORD-1887,9821221887,Invoice copy request,Support inquiry regarding ORD-1887 (shipped).,in_progress,2026-11-19T10:38:00
+TKT-2153,ORD-1378,9513600440,Delivery status inquiry,Support inquiry regarding ORD-1378 (delivered).,resolved,2026-11-15T10:46:00
+TKT-2154,ORD-1574,9424557359,Grind customization request,Support inquiry regarding ORD-1574 (delivered).,resolved,2026-12-06T12:24:00
+TKT-2155,ORD-1420,9129635852,Refund processing question,Support inquiry regarding ORD-1420 (delivered).,resolved,2026-11-06T09:16:00
+TKT-2156,ORD-1157,9760904107,Courier AWB update needed,Support inquiry regarding ORD-1157 (returned).,resolved,2026-12-03T11:04:00
+TKT-2157,ORD-1659,9371096600,Invoice copy request,Support inquiry regarding ORD-1659 (packed).,resolved,2026-11-17T18:12:00
+TKT-2158,ORD-1684,9371096600,Grind customization request,Support inquiry regarding ORD-1684 (returned).,open,2026-11-21T16:38:00
+TKT-2159,ORD-1334,9371096600,Grind customization request,Support inquiry regarding ORD-1334 (delivered).,closed,2026-12-13T14:01:00
+TKT-2160,ORD-1090,9424557359,Invoice copy request,Support inquiry regarding ORD-1090 (delivered).,open,2026-11-25T09:34:00
